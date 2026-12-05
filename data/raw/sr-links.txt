@@ -1,0 +1,13 @@
+https://www.sports-reference.com/cfb/years/2026-schedule.html#all_schedule schedule.csv
+https://www.sports-reference.com/cfb/years/2026-passing.html#all_passing_standard passing.csv
+https://www.sports-reference.com/cfb/years/2026-rushing.html#all_rushing_standard rushing.csv
+https://www.sports-reference.com/cfb/years/2026-receiving.html#all_receiving_standard receiving.csv
+https://www.sports-reference.com/cfb/years/2026-kicking.html#all_kicking_standard kicking.csv
+https://www.sports-reference.com/cfb/years/2026-punting.html#all_punting_standard punting.csv
+https://www.sports-reference.com/cfb/years/2026-scoring.html#all_scoring_standard scoring.csv
+https://www.sports-reference.com/cfb/years/2026-team-offense.html#all_offense team-offense.csv
+https://www.sports-reference.com/cfb/years/2026-team-defense.html#all_defense team-defense.csv
+https://www.sports-reference.com/cfb/years/2026-special-teams.html#all_special special-teams.csv
+https://www.sports-reference.com/cfb/years/2026-standings.html#all_standings standings.csv
+https://www.sports-reference.com/cfb/years/2026-ratings.html#all_ratings ratings.csv
+https://www.sports-reference.com/cfb/years/2026-polls.html#all_cfbplayoff polls.csv

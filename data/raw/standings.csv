@@ -1,0 +1,139 @@
+Rk,School,Conf,Overall W,Overall L,Overall Pct,Conference W,Conference L,Conference Pct,Points Per Game Off,Points Per Game Def,SRS,SOS,AP Curr,AP Pre,AP High,Notes,School-additional,Conf-additional
+1,Miami (FL),ACC,11,1,.917,9,0,1.000,42.8,19.1,18.21,2.87,4,7,1,,miami-fl,acc
+2,Wake Forest,ACC,11,1,.917,8,1,.889,43.3,15.5,18.11,0.44,7,,7,,wake-forest,acc
+3,Louisville,ACC,8,4,.667,7,2,.778,37.2,23.4,12.69,2.94,,24,16,,louisville,acc
+4,Clemson,ACC,8,4,.667,5,3,.625,20.9,19.4,5.20,2.86,,,,,clemson,acc
+5,SMU,ACC,7,5,.583,5,4,.556,31.4,26.2,5.03,1.87,,19,16,,southern-methodist,acc
+6,Stanford,ACC,7,5,.583,5,4,.556,25.2,35.0,0.92,3.50,,,,,stanford,acc
+7,Virginia,ACC,7,5,.583,5,4,.556,28.9,21.0,6.47,0.81,,,25,,virginia,acc
+8,Duke,ACC,7,5,.583,4,5,.444,28.3,17.0,7.83,2.42,,,,,duke,acc
+9,North Carolina,ACC,6,6,.500,3,5,.375,26.4,22.3,7.18,4.77,,,,,north-carolina,acc
+10,Boston College,ACC,5,7,.417,3,5,.375,20.2,28.7,-2.55,2.36,,,,,boston-college,acc
+11,Florida State,ACC,5,7,.417,3,5,.375,26.0,26.6,1.82,3.49,,,,,florida-state,acc
+12,Pitt,ACC,6,6,.500,3,6,.333,27.0,23.1,1.20,0.70,,,25,,pittsburgh,acc
+13,Virginia Tech,ACC,6,6,.500,3,6,.333,30.3,26.7,-1.24,-0.66,,,,,virginia-tech,acc
+14,North Carolina State,ACC,5,7,.417,3,6,.333,27.1,27.3,-1.01,2.07,,,,,north-carolina-state,acc
+15,Syracuse,ACC,5,7,.417,3,6,.333,27.5,28.3,0.31,2.56,,,,,syracuse,acc
+16,California,ACC,4,8,.333,3,6,.333,22.8,31.8,-5.14,2.36,,,,,california,acc
+17,Georgia Tech,ACC,3,9,.250,2,6,.250,22.0,34.1,-3.95,5.55,,,,,georgia-tech,acc
+18,UTSA,American,10,2,.833,7,1,.875,31.6,26.9,4.78,-1.39,,,,,texas-san-antonio,american
+19,North Texas,American,8,4,.667,6,2,.750,38.8,29.1,3.65,-2.27,,,,,north-texas,american
+20,Florida Atlantic,American,8,4,.667,5,3,.625,38.3,31.9,2.29,-3.29,,,,,florida-atlantic,american
+21,Memphis,American,8,4,.667,5,3,.625,37.9,27.2,2.58,-5.17,,,24,,memphis,american
+22,East Carolina,American,7,5,.583,5,3,.625,21.3,22.8,-4.74,-4.82,,,,,east-carolina,american
+23,Army,American,6,5,.545,5,3,.625,30.1,23.2,-0.33,-3.51,,,,,army,american
+24,Tulsa,American,7,5,.583,4,4,.500,33.3,22.3,2.73,-3.77,,,,,tulsa,american
+25,Tulane,American,6,6,.500,4,4,.500,21.8,28.2,-5.25,-1.92,,,,,tulane,american
+26,UAB,American,6,6,.500,4,4,.500,21.4,22.2,-5.26,-4.35,,,,,alabama-birmingham,american
+27,Navy,American,5,6,.455,4,4,.500,29.9,30.4,-1.69,-0.96,,,,,navy,american
+28,South Florida,American,7,5,.583,3,5,.375,26.8,20.6,-1.50,-5.67,,,,,south-florida,american
+29,Temple,American,3,9,.250,2,6,.250,24.7,29.4,-8.93,-3.85,,,,,temple,american
+30,Rice,American,2,10,.167,1,7,.125,21.3,32.3,-9.89,-0.39,,,,,rice,american
+31,Charlotte,American,1,11,.083,1,7,.125,19.4,36.0,-15.50,-2.25,,,,,charlotte,american
+32,Utah,Big 12,13,0,1.000,9,0,1.000,38.7,20.3,20.24,4.17,2,21,2,,utah,big-12
+33,Arizona,Big 12,9,3,.750,6,3,.667,35.3,22.3,12.95,1.61,14,,14,,arizona,big-12
+34,Houston,Big 12,9,3,.750,6,3,.667,34.6,24.3,11.24,4.33,16,23,14,,houston,big-12
+35,Arizona State,Big 12,6,6,.500,4,5,.444,27.5,27.6,1.68,3.68,,,,,arizona-state,big-12
+36,UCF,Big 12,6,6,.500,4,5,.444,30.0,27.0,2.95,3.12,,,,,central-florida,big-12
+37,Cincinnati,Big 12,6,6,.500,3,6,.333,29.6,31.3,2.07,4.82,,,,,cincinnati,big-12
+38,Colorado,Big 12,5,7,.417,3,6,.333,24.6,29.2,1.70,4.78,,,,,colorado,big-12
+39,Texas Tech,Big 12,11,2,.846,8,1,.889,37.8,24.2,15.64,3.25,8,12,8,,texas-tech,big-12
+40,BYU,Big 12,10,2,.833,7,2,.778,31.7,18.7,14.93,4.60,9,14,2,,brigham-young,big-12
+41,Oklahoma State,Big 12,8,4,.667,6,3,.667,41.8,30.9,9.39,3.30,,,18,,oklahoma-state,big-12
+42,Baylor,Big 12,6,6,.500,4,5,.444,27.6,19.3,8.56,4.65,,,,,baylor,big-12
+43,Iowa State,Big 12,6,6,.500,4,5,.444,29.9,28.4,5.44,4.61,,,,,iowa-state,big-12
+44,Texas Christian,Big 12,5,7,.417,3,6,.333,23.2,19.8,4.64,4.80,,,,,texas-christian,big-12
+45,West Virginia,Big 12,5,7,.417,2,7,.222,34.0,36.2,1.16,5.33,,,,,west-virginia,big-12
+46,Kansas,Big 12,4,8,.333,2,7,.222,31.5,26.4,3.85,4.02,,,,,kansas,big-12
+47,Kansas State,Big 12,4,8,.333,1,8,.111,28.3,27.8,-1.04,1.71,,,,,kansas-state,big-12
+48,Indiana,Big Ten,10,2,.833,7,2,.778,32.0,13.8,15.28,2.95,10,6,4,,indiana,big-ten
+49,Iowa,Big Ten,10,2,.833,7,2,.778,28.6,11.8,16.00,3.09,11,22,11,,iowa,big-ten
+50,UCLA,Big Ten,10,2,.833,7,2,.778,29.2,17.0,13.82,3.23,15,,4,,ucla,big-ten
+51,USC,Big Ten,9,3,.750,6,3,.667,32.1,23.0,13.48,6.31,12,14,12,,southern-california,big-ten
+52,Ohio State,Big Ten,8,4,.667,6,3,.667,35.2,17.9,16.54,7.12,20,1,1,,ohio-state,big-ten
+53,Oregon,Big Ten,8,4,.667,6,3,.667,34.2,20.5,14.39,7.06,21,2,2,,oregon,big-ten
+54,Wisconsin,Big Ten,8,4,.667,6,3,.667,25.9,15.5,11.69,3.44,,,25,,wisconsin,big-ten
+55,Washington,Big Ten,8,4,.667,5,4,.556,26.5,21.8,8.12,4.20,19,17,17,,washington,big-ten
+56,Nebraska,Big Ten,7,5,.583,4,5,.444,28.4,17.3,10.54,3.12,,,,,nebraska,big-ten
+57,Northwestern,Big Ten,7,5,.583,4,5,.444,28.8,19.9,10.70,3.62,,,20,,northwestern,big-ten
+58,Penn State,Big Ten,7,5,.583,4,5,.444,29.4,19.9,7.79,2.13,,18,13,,penn-state,big-ten
+59,Illinois,Big Ten,6,6,.500,4,5,.444,25.3,24.5,5.79,5.54,,,,,illinois,big-ten
+60,Minnesota,Big Ten,6,6,.500,4,5,.444,21.8,23.8,1.19,4.53,,,,,minnesota,big-ten
+61,Michigan,Big Ten,6,6,.500,3,6,.333,16.8,19.8,4.73,6.32,,16,16,,michigan,big-ten
+62,Maryland,Big Ten,4,8,.333,2,7,.222,26.7,30.4,0.03,4.53,,,,,maryland,big-ten
+63,Michigan State,Big Ten,4,8,.333,2,7,.222,18.3,24.9,1.45,7.45,,,,,michigan-state,big-ten
+64,Purdue,Big Ten,3,9,.250,2,7,.222,24.7,33.5,0.62,8.29,,,,,purdue,big-ten
+65,Rutgers,Big Ten,3,9,.250,2,7,.222,23.2,31.0,-4.56,3.69,,,,,rutgers,big-ten
+66,Liberty,CUSA,11,2,.846,8,0,1.000,34.0,16.0,6.72,-8.05,22,,21,,liberty,cusa
+67,Jacksonville State,CUSA,10,3,.769,7,1,.875,27.6,19.8,0.95,-5.97,,,,,jacksonville-state,cusa
+68,Middle Tennessee State,CUSA,7,5,.583,5,3,.625,28.8,30.8,-5.63,-6.55,,,,,middle-tennessee-state,cusa
+69,Kennesaw State,CUSA,6,6,.500,5,3,.625,26.8,25.4,-4.95,-5.03,,,,,kennesaw-state,cusa
+70,Delaware,CUSA,6,6,.500,4,4,.500,29.4,28.0,-4.23,-5.23,,,,,delaware,cusa
+71,Florida International,CUSA,5,7,.417,3,5,.375,20.2,21.5,-6.31,-5.81,,,,,florida-international,cusa
+72,Missouri State,CUSA,4,8,.333,3,5,.375,24.3,30.7,-10.63,-5.38,,,,,missouri-state,cusa
+73,Western Kentucky,CUSA,4,8,.333,3,5,.375,24.3,33.7,-9.49,-2.90,,,,,western-kentucky,cusa
+74,New Mexico State,CUSA,3,9,.250,2,6,.250,22.7,29.2,-13.06,-5.47,,,,,new-mexico-state,cusa
+75,Sam Houston,CUSA,1,11,.083,0,8,.000,17.4,27.8,-16.34,-4.59,,,,,sam-houston-state,cusa
+76,Notre Dame,Ind,11,1,.917,,,,39.3,13.2,21.77,3.85,3,4,2,,notre-dame,independent
+77,Connecticut,Ind,7,5,.583,,,,32.3,24.4,0.01,-4.65,,,,,connecticut,independent
+78,Toledo,MAC,10,2,.833,7,1,.875,33.0,20.9,2.51,-8.24,,,,,toledo,mac
+79,Buffalo,MAC,9,3,.750,7,1,.875,25.0,22.6,-3.25,-7.75,,,,,buffalo,mac
+80,Miami (OH),MAC,8,4,.667,6,2,.750,27.4,23.7,-1.73,-6.81,,,,,miami-oh,mac
+81,Ohio,MAC,8,4,.667,6,2,.750,29.0,24.3,-3.69,-7.53,,,,,ohio,mac
+82,Western Michigan,MAC,8,4,.667,6,2,.750,28.0,20.2,-0.68,-6.35,,,,,western-michigan,mac
+83,Central Michigan,MAC,6,6,.500,4,4,.500,20.3,22.6,-5.62,-5.53,,,,,central-michigan,mac
+84,Eastern Michigan,MAC,5,7,.417,4,4,.500,20.3,26.0,-10.14,-6.81,,,,,eastern-michigan,mac
+85,Massachusetts,MAC,6,6,.500,3,5,.375,24.3,22.5,-8.69,-9.69,,,,,massachusetts,mac
+86,Bowling Green,MAC,3,9,.250,3,5,.375,17.2,27.0,-11.77,-5.27,,,,,bowling-green-state,mac
+87,Ball State,MAC,3,9,.250,2,6,.250,20.9,32.8,-12.04,-4.20,,,,,ball-state,mac
+88,Kent State,MAC,3,9,.250,2,6,.250,14.3,28.8,-14.94,-6.11,,,,,kent-state,mac
+89,Akron,MAC,2,10,.167,1,7,.125,19.1,31.8,-16.25,-4.17,,,,,akron,mac
+90,Sacramento State,MAC,2,10,.167,1,7,.125,15.8,28.1,-18.80,-7.55,,,,,sacramento-state,mac
+91,New Mexico,MWC,11,2,.846,7,1,.875,32.6,14.0,7.70,-5.15,,,22,,new-mexico,mwc
+92,North Dakota State,MWC,10,3,.769,6,2,.750,28.5,15.8,3.87,-6.83,,,,,north-dakota-state,mwc
+93,Nevada-Las Vegas,MWC,8,4,.667,6,2,.750,26.2,23.7,-0.40,-4.32,,,,,nevada-las-vegas,mwc
+94,Wyoming,MWC,7,5,.583,6,2,.750,20.9,20.9,-5.61,-6.36,,,,,wyoming,mwc
+95,Air Force,MWC,9,3,.750,5,3,.625,29.4,20.1,1.49,-5.68,,,,,air-force,mwc
+96,Nevada,MWC,5,7,.417,4,4,.500,20.4,21.8,-7.26,-5.26,,,,,nevada,mwc
+97,San Jose State,MWC,5,8,.385,3,5,.375,20.4,23.5,-8.51,-4.82,,,,,san-jose-state,mwc
+98,Hawaii,MWC,4,8,.333,2,6,.250,18.3,21.7,-10.10,-6.27,,,,,hawaii,mwc
+99,Northern Illinois,MWC,1,11,.083,1,7,.125,17.7,34.5,-18.19,-3.36,,,,,northern-illinois,mwc
+100,UTEP,MWC,1,11,.083,0,8,.000,14.1,34.9,-17.56,-2.90,,,,,texas-el-paso,mwc
+101,Boise State,Pac-12,11,2,.846,6,1,.857,38.0,25.8,10.31,-1.92,23,,15,,boise-state,pac-12
+102,Texas State,Pac-12,7,5,.583,5,2,.714,38.1,30.3,5.83,0.08,,,,,texas-state,pac-12
+103,San Diego State,Pac-12,6,7,.462,5,2,.714,24.7,30.0,-2.17,0.53,,,,,san-diego-state,pac-12
+104,Oregon State,Pac-12,7,5,.583,4,3,.571,37.7,26.8,5.12,-1.30,,,,,oregon-state,pac-12
+105,Fresno State,Pac-12,6,6,.500,3,4,.429,27.9,25.2,0.20,-1.55,,,,,fresno-state,pac-12
+106,Utah State,Pac-12,5,7,.417,3,4,.429,18.8,23.1,-3.13,0.54,,,,,utah-state,pac-12
+107,Colorado State,Pac-12,3,9,.250,1,6,.143,33.3,47.8,-8.89,1.11,,,,,colorado-state,pac-12
+108,Washington State,Pac-12,3,9,.250,1,6,.143,23.2,25.8,-7.08,0.42,,,,,washington-state,pac-12
+109,Georgia,SEC,11,1,.917,8,1,.889,42.9,12.8,24.43,4.85,1,3,1,,georgia,sec
+110,Tennessee,SEC,10,2,.833,7,2,.778,30.6,14.0,18.42,5.51,6,20,6,,tennessee,sec
+111,Texas,SEC,10,2,.833,7,2,.778,30.3,15.6,21.47,10.30,5,5,1,,texas,sec
+112,Alabama,SEC,9,3,.750,6,3,.667,35.7,18.3,18.43,6.09,13,13,6,,alabama,sec
+113,Oklahoma,SEC,8,4,.667,6,3,.667,23.8,19.0,12.15,8.65,17,10,10,,oklahoma,sec
+114,Auburn,SEC,8,4,.667,5,4,.556,29.1,23.8,11.10,7.35,25,,25,,auburn,sec
+115,Florida,SEC,8,4,.667,5,4,.556,31.1,24.9,11.37,8.20,18,,8,,florida,sec
+116,Kentucky,SEC,8,4,.667,5,4,.556,26.8,25.2,10.38,7.47,,,8,,kentucky,sec
+117,Ole Miss,SEC,8,4,.667,5,4,.556,35.1,24.3,15.45,7.37,24,9,4,,mississippi,sec
+118,LSU,SEC,7,5,.583,4,5,.444,32.8,18.2,16.36,7.86,,11,7,,louisiana-state,sec
+119,Missouri,SEC,7,5,.583,4,5,.444,29.3,23.1,11.44,6.61,,25,13,,missouri,sec
+120,South Carolina,SEC,6,6,.500,4,5,.444,28.4,25.0,6.88,6.38,,,20,,south-carolina,sec
+121,Mississippi State,SEC,5,7,.417,2,7,.222,24.7,29.0,1.92,6.51,,,16,,mississippi-state,sec
+122,Arkansas,SEC,4,8,.333,2,7,.222,18.9,26.9,3.80,9.97,,,,,arkansas,sec
+123,Texas A&M,SEC,4,8,.333,1,8,.111,21.3,19.5,5.52,7.52,,8,8,,texas-am,sec
+124,Vanderbilt,SEC,4,8,.333,1,8,.111,21.0,28.8,1.16,7.50,,,,,vanderbilt,sec
+125,Georgia Southern,Sun Belt (East),9,4,.692,7,1,.875,30.8,17.0,6.24,-3.38,,,,,georgia-southern,sun-belt
+126,James Madison,Sun Belt (East),9,3,.750,6,2,.750,41.2,20.8,5.04,-6.05,,,,,james-madison,sun-belt
+127,Appalachian State,Sun Belt (East),7,5,.583,4,4,.500,23.9,22.7,-6.38,-7.22,,,,,appalachian-state,sun-belt
+128,Marshall,Sun Belt (East),7,5,.583,4,4,.500,22.7,29.3,-8.32,-5.99,,,,,marshall,sun-belt
+129,Coastal Carolina,Sun Belt (East),4,8,.333,3,5,.375,23.7,28.9,-7.82,-3.82,,,,,coastal-carolina,sun-belt
+130,Georgia State,Sun Belt (East),5,7,.417,2,6,.250,32.7,28.2,-5.04,-6.04,,,,,georgia-state,sun-belt
+131,Old Dominion,Sun Belt (East),3,9,.250,2,6,.250,16.6,26.2,-13.19,-4.27,,,,,old-dominion,sun-belt
+132,Louisiana Tech,Sun Belt (West),9,4,.692,7,1,.875,33.3,23.1,2.73,-3.74,,,,,louisiana-tech,sun-belt
+133,Louisiana,Sun Belt (West),9,3,.750,6,2,.750,32.4,23.3,0.93,-7.57,,,,,louisiana-lafayette,sun-belt
+134,South Alabama,Sun Belt (West),7,5,.583,5,3,.625,31.6,29.3,-4.69,-6.53,,,,,south-alabama,sun-belt
+135,Arkansas State,Sun Belt (West),5,7,.417,3,5,.375,24.3,26.7,-8.64,-5.97,,,,,arkansas-state,sun-belt
+136,Southern Mississippi,Sun Belt (West),4,8,.333,3,5,.375,27.6,34.6,-11.62,-5.03,,,,,southern-mississippi,sun-belt
+137,Troy,Sun Belt (West),4,8,.333,2,6,.250,19.1,27.4,-10.88,-4.63,,,,,troy,sun-belt
+138,Louisiana-Monroe,Sun Belt (West),2,10,.167,2,6,.250,19.6,33.3,-17.42,-5.67,,,,,louisiana-monroe,sun-belt

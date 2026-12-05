@@ -1,0 +1,537 @@
+Rk,Player,Team,Conf,G,Cmp,Att,Cmp%,Yds,TD,TD%,Int,Int%,Y/A,AY/A,Y/C,Y/G,Rate,Awards,Player-additional,Team-additional,Conf-additional
+1,Drew Mestemaker,Oklahoma State,Big 12,12,286,435,65.7,3926,34,7.8,11,2.5,9.0,9.45,13.7,327.2,162.3,,drew-mestemaker-1,oklahoma-state,big-12
+2,Darian Mensah,Miami (FL),ACC,12,296,394,75.1,3748,34,8.6,4,1.0,9.5,10.78,12.7,312.3,181.5,,darian-mensah-1,miami-fl,acc
+3,Caden Veltkamp,Florida Atlantic,American,12,326,467,69.8,3725,34,7.3,7,1.5,8.0,8.76,11.4,310.4,157.8,,caden-veltkamp-1,florida-atlantic,american
+4,Noah Fifita,Arizona,Big 12,12,293,410,71.5,3705,29,7.1,6,1.5,9.0,9.79,12.6,308.8,167.8,,noah-fifita-1,arizona,big-12
+5,Kevin Jennings,SMU,ACC,12,281,402,69.9,3514,28,7.0,8,2.0,8.7,9.24,12.5,292.8,162.3,,kevin-jennings-2,southern-methodist,acc
+6,Devon Dampier,Utah,Big 12,13,243,367,66.2,3329,33,9.0,9,2.5,9.1,9.77,13.7,256.1,167.2,,devon-dampier-1,utah,big-12
+7,Marcus Stokes,Memphis,American,12,225,342,65.8,3307,30,8.8,9,2.6,9.7,10.24,14.7,275.6,170.7,,marcus-stokes-1,memphis,american
+8,Jayden Maiava,USC,Big Ten,12,261,395,66.1,3251,25,6.3,9,2.3,8.2,8.47,12.5,270.9,151.5,,jayden-maiava-1,southern-california,big-ten
+9,Sam Leavitt,LSU,SEC,12,292,413,70.7,3250,21,5.1,12,2.9,7.9,7.58,11.1,270.8,147.8,,sam-leavitt-1,louisiana-state,sec
+10,Braden Atkinson,Oregon State,Pac-12,9,242,368,65.8,3169,25,6.8,3,0.8,8.6,9.60,13.1,352.1,158.9,,braden-atkinson-1,oregon-state,pac-12
+11,Max Johnson,Georgia Southern,Sun Belt,13,283,408,69.4,3110,22,5.4,4,1.0,7.6,8.26,11.0,239.2,149.2,,max-johnson-2,georgia-southern,sun-belt
+12,Ethan Grunkemeyer,Virginia Tech,ACC,12,278,412,67.5,3090,23,5.6,7,1.7,7.5,7.85,11.1,257.5,145.5,,ethan-grunkemeyer-1,virginia-tech,acc
+13,Trinidad Chambliss,Ole Miss,SEC,12,263,413,63.7,3090,26,6.3,9,2.2,7.5,7.76,11.7,257.5,142.9,,trinidad-chambliss-1,mississippi,sec
+14,Austin Simmons,Missouri,SEC,12,228,357,63.9,3078,28,7.8,6,1.7,8.6,9.43,13.5,256.5,158.8,,austin-simmons-2,missouri,sec
+15,Brad Jackson,Texas State,Pac-12,12,235,349,67.3,3018,26,7.4,7,2.0,8.6,9.23,12.8,251.5,160.5,,brad-jackson-2,texas-state,pac-12
+16,Davis Warren,Stanford,ACC,12,247,410,60.2,3009,19,4.6,5,1.2,7.3,7.72,12.2,250.8,134.7,,davis-warren-1,stanford,acc
+17,Tayven Jackson,North Texas,American,10,221,318,69.5,3005,23,7.2,6,1.9,9.4,10.05,13.6,300.5,169.0,,tayven-jackson-1,north-texas,american
+18,CJ Carr,Notre Dame,Ind,12,231,342,67.5,2966,27,7.9,4,1.2,8.7,9.73,12.8,247.2,164.1,,cj-carr-1,notre-dame,independent
+19,Gio Lopez,Wake Forest,ACC,11,197,297,66.3,2917,23,7.7,1,0.3,9.8,11.22,14.8,265.2,173.7,,gio-lopez-1,wake-forest,acc
+20,John Alan Richter,Toledo,MAC,12,227,353,64.3,2903,22,6.2,3,0.8,8.2,9.09,12.8,241.9,152.3,,john-alan-richter-1,toledo,mac
+21,Lincoln Kienholz,Louisville,ACC,12,229,341,67.2,2889,21,6.2,4,1.2,8.5,9.18,12.6,240.8,156.3,,lincoln-kienholz-1,louisville,acc
+22,Caden Creel,Jacksonville State,CUSA,13,241,355,67.9,2852,19,5.4,9,2.5,8.0,7.96,11.8,219.4,148.0,,caden-creel-1,jacksonville-state,cusa
+23,Maddux Madsen,Boise State,Pac-12,12,229,345,66.4,2847,21,6.1,5,1.4,8.3,8.82,12.4,237.3,152.9,,maddux-madsen-1,boise-state,pac-12
+24,J.J. Kohl,Florida International,CUSA,12,244,389,62.7,2817,16,4.1,14,3.6,7.2,6.44,11.5,234.8,129.9,,jj-kohl-1,florida-international,cusa
+25,Micah Alejado,Hawaii,MWC,11,271,444,61.0,2815,10,2.3,9,2.0,6.3,5.88,10.4,255.9,117.7,,micah-alejado-1,hawaii,mwc
+26,Kalieb Osborne,Connecticut,Ind,12,187,313,59.7,2809,20,6.4,6,1.9,9.0,9.39,15.0,234.1,152.4,,kalieb-osborne-1,connecticut,independent
+27,Nick Minicucci,Delaware,CUSA,10,234,341,68.6,2795,23,6.7,5,1.5,8.2,8.89,11.9,279.5,156.8,,nick-minicucci-1,delaware,cusa
+28,CJ Bailey,North Carolina State,ACC,12,231,368,62.8,2747,17,4.6,8,2.2,7.5,7.41,11.9,228.9,136.4,,cj-bailey-2,north-carolina-state,acc
+29,Malachi Singleton,Appalachian State,Sun Belt,12,230,352,65.3,2715,13,3.7,9,2.6,7.7,7.30,11.8,226.3,137.2,,malachi-singleton-1,appalachian-state,sun-belt
+30,Ashton Daniels,Florida State,ACC,12,195,332,58.7,2698,14,4.2,16,4.8,8.1,6.80,13.8,224.8,131.3,,ashton-daniels-1,florida-state,acc
+31,Keelon Russell,Alabama,SEC,11,206,309,66.7,2696,22,7.1,7,2.3,8.7,9.13,13.1,245.1,158.9,,keelon-russell-1,alabama,sec
+32,John Mateer,Oklahoma,SEC,12,240,363,66.1,2680,19,5.2,10,2.8,7.4,7.19,11.2,223.3,139.9,,john-mateer-1,oklahoma,sec
+33,Ryan Browne,Purdue,Big Ten,12,223,367,60.8,2667,12,3.3,9,2.5,7.3,6.82,12.0,222.3,127.7,,ryan-browne-1,purdue,big-ten
+34,Jaden Craig,Texas Christian,Big 12,10,223,344,64.8,2664,13,3.8,7,2.0,7.7,7.58,11.9,266.4,138.3,,jaden-craig-1,texas-christian,big-12
+35,Anthony Colandrea,Nebraska,Big Ten,12,246,385,63.9,2650,21,5.5,8,2.1,6.9,7.04,10.8,220.8,135.6,,anthony-colandrea-1,nebraska,big-ten
+36,Rocco Becht,Penn State,Big Ten,12,209,332,63.0,2635,21,6.3,6,1.8,7.9,8.39,12.6,219.6,146.9,,rocco-becht-1,penn-state,big-ten
+37,Bear Bachmeier,BYU,Big 12,12,206,327,63.0,2631,17,5.2,8,2.4,8.0,7.98,12.8,219.3,142.8,,bear-bachmeier-1,brigham-young,big-12
+38,Arch Manning,Texas,SEC,12,226,348,64.9,2628,22,6.3,11,3.2,7.6,7.39,11.6,219.0,142.9,,arch-manning-1,texas,sec
+39,Gunner Stockton,Georgia,SEC,12,196,269,72.9,2623,26,9.7,4,1.5,9.8,11.01,13.4,218.6,183.7,,gunner-stockton-1,georgia,sec
+40,Roman Gagliano,Middle Tennessee State,CUSA,12,235,380,61.8,2595,24,6.3,6,1.6,6.8,7.38,11.0,216.3,136.9,,roman-gagliano-1,middle-tennessee-state,cusa
+41,Trey Owens,Arkansas State,Sun Belt,12,222,338,65.7,2595,12,3.6,11,3.3,7.7,6.92,11.7,216.3,135.4,,trey-owens-1,arkansas-state,sun-belt
+42,Deshawn Purdie,Liberty,CUSA,13,172,265,64.9,2586,16,6.0,1,0.4,9.8,10.80,15.0,198.9,166.0,,deshawn-purdie-1,liberty,cusa
+43,Malik Washington,Maryland,Big Ten,11,233,376,62.0,2574,13,3.5,10,2.7,6.8,6.34,11.0,234.0,125.6,,malik-washington-2,maryland,big-ten
+44,Kenny Minchey,Kentucky,SEC,12,238,350,68.0,2572,16,4.6,4,1.1,7.3,7.75,10.8,214.3,142.5,,kenny-minchey-1,kentucky,sec
+45,Owen McCown,UTSA,American,12,238,354,67.2,2566,15,4.2,7,2.0,7.2,7.21,10.8,213.8,138.1,,owen-mccown-1,texas-san-antonio,american
+46,DJ Lagway,Baylor,Big 12,10,216,394,54.8,2561,17,4.3,6,1.5,6.5,6.68,11.9,256.1,120.6,,dj-lagway-1,baylor,big-12
+47,Conner Weigman,Houston,Big 12,10,196,299,65.6,2552,25,8.4,3,1.0,8.5,9.76,13.0,255.2,162.8,,conner-weigman-1,houston,big-12
+48,Taron Dickens,Northern Illinois,MWC,12,244,382,63.9,2539,16,4.2,12,3.1,6.6,6.07,10.4,211.6,127.2,,taron-dickens-1,northern-illinois,mwc
+49,Deuce Bailey,Coastal Carolina,Sun Belt,11,185,321,57.6,2517,21,6.5,11,3.4,7.8,7.61,13.6,228.8,138.2,,deuce-bailey-1,coastal-carolina,sun-belt
+50,Luke Weaver,San Jose State,MWC,11,212,356,59.6,2504,15,4.2,12,3.4,7.0,6.36,11.8,227.6,125.8,,luke-weaver-1,san-jose-state,mwc
+51,Baylor Hayes,Tulsa,American,10,207,312,66.3,2493,22,7.1,4,1.3,8.0,8.82,12.0,249.3,154.2,,baylor-hayes-1,tulsa,american
+52,Jayden Mandal,Fresno State,Pac-12,12,207,332,62.3,2485,16,4.8,3,0.9,7.5,8.04,12.0,207.1,139.3,,jayden-mandal-1,fresno-state,pac-12
+53,Demond Williams Jr.,Washington,Big Ten,11,216,333,64.9,2452,17,5.1,5,1.5,7.4,7.71,11.4,222.9,140.6,,demond-williams-jr-1,washington,big-ten
+54,Katin Houser,Illinois,Big Ten,10,199,325,61.2,2449,20,6.2,10,3.1,7.5,7.38,12.3,244.9,138.7,,katin-houser-1,illinois,big-ten
+55,KJ Jackson,Arkansas,SEC,12,213,366,58.2,2434,10,2.7,8,2.2,6.7,6.21,11.4,202.8,118.7,,kj-jackson-1,arkansas,sec
+56,Blake Baker,Louisiana Tech,Sun Belt,12,190,264,72.0,2418,22,8.3,4,1.5,9.2,10.14,12.7,201.5,173.4,,blake-baker-1,louisiana-tech,sun-belt
+57,JC French,Cincinnati,Big 12,12,205,308,66.6,2395,19,6.2,4,1.3,7.8,8.43,11.7,199.6,149.6,,jc-french-1,cincinnati,big-12
+58,Jackson Arnold,Nevada-Las Vegas,MWC,12,179,305,58.7,2370,20,6.6,7,2.3,7.8,8.05,13.2,197.5,141.0,,jackson-arnold-1,nevada-las-vegas,mwc
+59,Jaron-Keawe Sagapolutele,California,ACC,11,239,357,66.9,2366,14,3.9,10,2.8,6.6,6.15,9.9,215.1,130.0,,jaron-keawe-sagapolutele-1,california,acc
+60,LaNorris Sellers,South Carolina,SEC,11,199,321,62.0,2312,18,5.6,8,2.5,7.2,7.20,11.6,210.2,136.0,,lanorris-sellers-1,south-carolina,sec
+61,Drake Lindsey,Minnesota,Big Ten,12,233,391,59.6,2310,15,3.8,7,1.8,5.9,5.87,9.9,192.5,118.3,,drake-lindsey-1,minnesota,big-ten
+62,Nathan Hayes,North Dakota State,MWC,12,189,307,61.6,2268,19,6.2,10,3.3,7.4,7.16,12.0,189.0,137.5,,nathan-hayes-1,north-dakota-state,mwc
+63,Josh Hoover,Indiana,Big Ten,11,148,241,61.4,2265,23,9.5,2,0.8,9.4,10.93,15.3,205.9,170.2,,josh-hoover-1,indiana,big-ten
+64,Michael Hawkins Jr.,West Virginia,Big 12,11,133,233,57.1,2258,14,6.0,3,1.3,9.7,10.31,17.0,205.3,155.7,,michael-hawkins-jr-1,west-virginia,big-12
+65,Jared Curtis,Vanderbilt,SEC,11,199,325,61.2,2251,10,3.1,8,2.5,6.9,6.43,11.3,204.6,124.6,,jared-curtis-1,vanderbilt,sec
+66,Isaiah Marshall,Kansas,Big 12,11,176,298,59.1,2250,13,4.4,10,3.4,7.6,6.91,12.8,204.5,130.2,,isaiah-marshall-1,kansas,big-12
+67,Billy Edwards Jr.,North Carolina,ACC,11,188,288,65.3,2247,18,6.3,6,2.1,7.8,8.11,12.0,204.3,147.3,,billy-edwards-jr-1,north-carolina,acc
+68,Hauss Hejny,Colorado State,Pac-12,9,168,258,65.1,2247,20,7.8,5,1.9,8.7,9.39,13.4,249.7,160.0,,hauss-hejny-1,colorado-state,pac-12
+69,Walker Eget,Duke,ACC,12,203,337,60.2,2243,11,3.3,5,1.5,6.7,6.64,11.0,186.9,124.0,,walker-eget-1,duke,acc
+70,Jaylen Raynor,Iowa State,Big 12,12,171,286,59.8,2239,14,4.9,7,2.4,7.8,7.71,13.1,186.6,136.8,,jaylen--raynor-1,iowa-state,big-12
+71,Byrum Brown,Auburn,SEC,12,210,319,65.8,2169,16,5.0,9,2.8,6.8,6.53,10.3,180.8,133.9,,byrum-brown-1,auburn,sec
+72,Dylan Raiola,Oregon,Big Ten,10,183,282,64.9,2143,17,6.0,2,0.7,7.6,8.49,11.7,214.3,147.2,,dylan-raiola-1,oregon,big-ten
+73,Beau Pribula,Virginia,ACC,12,185,282,65.6,2135,19,6.7,3,1.1,7.6,8.44,11.5,177.9,149.3,,beau-pribula-1,virginia,acc
+74,Alberto Mendoza,Georgia Tech,ACC,11,194,287,67.6,2123,11,3.8,7,2.4,7.4,7.07,10.9,193.0,137.5,,alberto-mendoza-1,georgia-tech,acc
+75,Isaac Wilson,Colorado,Big 12,10,155,247,62.8,2057,13,5.3,12,4.9,8.3,7.19,13.3,205.7,140.4,,isaac-wilson-1,colorado,big-12
+76,Dru DeShields,Kent State,MAC,11,167,304,54.9,2053,11,3.6,10,3.3,6.8,6.00,12.3,186.6,117.0,,dru-deshields-1,kent-state,mac
+77,Julian Sayin,Ohio State,Big Ten,7,131,192,68.2,2007,19,9.9,4,2.1,10.5,11.49,15.3,286.7,184.5,,julian-sayin-1,ohio-state,big-ten
+78,D'Wanyé Winfield,Louisiana,Sun Belt,12,173,259,66.8,2006,13,5.0,6,2.3,7.7,7.71,11.6,167.2,143.8,,dwanye-winfield-1,louisiana-lafayette,sun-belt
+79,Keldric Luster,Ball State,MAC,11,204,336,60.7,1982,12,3.6,8,2.4,5.9,5.54,9.7,180.2,117.3,,keldric-luster-1,ball-state,mac
+80,Henry Belin IV,Missouri State,CUSA,11,166,267,62.2,1912,12,4.5,6,2.2,7.2,7.05,11.5,173.8,132.7,,henry-belvin-iv-1,missouri-state,cusa
+81,Aidan Chiles,Northwestern,Big Ten,8,139,202,68.8,1898,13,6.4,1,0.5,9.4,10.46,13.7,237.3,168.0,,aidan-chiles-1,northwestern,big-ten
+82,Steve Angeli,Syracuse,ACC,8,156,275,56.7,1886,10,3.6,6,2.2,6.9,6.60,12.1,235.8,122.0,,steve-angeli-1,syracuse,acc
+83,Camden Coleman,James Madison,Sun Belt,11,155,248,62.5,1882,17,6.9,4,1.6,7.6,8.23,12.1,171.1,145.6,,camden-coleman-2,james-madison,sun-belt
+84,Landyn Locke,Sam Houston,CUSA,10,174,276,63.0,1869,14,5.1,6,2.2,6.8,6.81,10.7,186.9,132.3,,landyn-locke-1,sam-houston-state,cusa
+85,Mason McKenzie,Boston College,ACC,12,160,293,54.6,1865,12,4.1,11,3.8,6.4,5.49,11.7,155.4,114.1,,mason-mckenzie-1,boston-college,acc
+86,Ryder Burton,UAB,American,12,153,291,52.6,1857,7,2.4,9,3.1,6.4,5.47,12.1,154.8,107.9,,ryder-burton-1,alabama-birmingham,american
+87,Aaron Philo,Florida,SEC,11,155,218,71.1,1854,9,4.1,5,2.3,8.5,8.30,12.0,168.5,151.6,,aaron-philo-1,florida,sec
+88,Hank Brown,Iowa,Big Ten,11,171,263,65.0,1815,11,4.2,4,1.5,6.9,7.05,10.6,165.0,133.7,,hank-brown-1,iowa,big-ten
+89,Broc Lowry,Western Michigan,MAC,12,157,249,63.1,1766,13,5.2,5,2.0,7.1,7.23,11.2,147.2,135.8,,broc-lowry-1,western-michigan,mac
+90,Trey Hedden,New Mexico State,CUSA,9,129,243,53.1,1727,15,6.2,12,4.9,7.1,6.12,13.4,191.9,123.3,,trey-hedden-1,new-mexico-state,cusa
+91,Marcel Reed,Texas A&M,SEC,12,160,287,55.7,1712,8,2.8,9,3.1,6.0,5.11,10.7,142.7,108.8,,marcel-reed-1,texas-am,sec
+92,Colton Joseph,Wisconsin,Big Ten,11,130,225,57.8,1699,12,5.3,7,3.1,7.6,7.22,13.1,154.5,132.6,,colton-joseph-1,wisconsin,big-ten
+93,Rickie Collins,Kennesaw State,CUSA,9,165,236,69.9,1687,7,3.0,7,3.0,7.1,6.41,10.2,187.4,133.8,,rickie-collins-1,kennesaw-state,cusa
+94,Noah Kim,Eastern Michigan,MAC,8,169,285,59.3,1678,11,3.9,4,1.4,5.9,6.03,9.9,209.8,118.7,,noah-kim-1,eastern-michigan,mac
+95,Will Crowder,Troy,Sun Belt,11,157,275,57.1,1660,11,4.0,8,2.9,6.0,5.53,10.6,150.9,115.2,,will-crowder-1,troy,sun-belt
+96,Brock Glenn,Western Kentucky,CUSA,12,161,279,57.7,1659,11,3.9,4,1.4,5.9,6.09,10.3,138.3,117.8,,brock-glenn-1,western-kentucky,cusa
+97,Jason Wright,Buffalo,MAC,11,133,276,48.2,1633,12,4.3,6,2.2,5.9,5.81,12.3,148.5,107.9,,jason-wright-3,buffalo,mac
+98,Ty Dieffenbach,UCLA,Big Ten,8,117,201,58.2,1602,9,4.5,7,3.5,8.0,7.30,13.7,200.3,133.0,,ty-dieffenbach-1,ucla,big-ten
+99,Conner Harrell,Charlotte,American,9,141,221,63.8,1571,10,4.5,4,1.8,7.1,7.20,11.1,174.6,134.8,,conner-harrell-1,charlotte,american
+100,Will Hammond,Texas Tech,Big 12,9,141,207,68.1,1570,6,2.9,6,2.9,7.6,6.86,11.1,174.4,135.6,,will-hammond-1,texas-tech,big-12
+101,Jay Kastantin,Bowling Green,MAC,9,150,225,66.7,1567,11,4.9,8,3.6,7.0,6.34,10.4,174.1,134.2,,jay-kastantin-1,bowling-green-state,mac
+102,Thomas Castellanos,Texas Tech,Big 12,11,91,153,59.5,1565,20,13.1,3,2.0,10.2,11.96,17.2,142.3,184.6,,thomas-castellanos-1,texas-tech,big-12
+103,Alessio Milivojevic,Michigan State,Big Ten,9,149,229,65.1,1559,7,3.1,3,1.3,6.8,6.83,10.5,173.2,129.7,,alessio-milivojevic-1,michigan-state,big-ten
+104,Luke Fahey,Ohio State,Big Ten,9,121,196,61.7,1536,13,6.6,5,2.6,7.8,8.02,12.7,170.7,144.3,,luke-fahey-1,ohio-state,big-ten
+105,Trace Johnson,Tulane,American,8,133,220,60.5,1527,9,4.1,10,4.5,6.9,5.71,11.5,190.9,123.2,,trace-johnson-1,tulane,american
+106,Carlos Del Rio-Wilson,Marshall,Sun Belt,10,128,211,60.7,1495,9,4.3,5,2.4,7.1,6.87,11.7,149.5,129.5,,carlos-del-rio-wilson-1,marshall,sun-belt
+107,Aidan Armenta,Louisiana-Monroe,Sun Belt,11,137,221,62.0,1490,10,4.5,5,2.3,6.7,6.63,10.9,135.5,129.0,,aiden-armenta-1,louisiana-monroe,sun-belt
+108,Jackson Sharman,Sacramento State,MAC,9,144,257,56.0,1476,9,3.5,6,2.3,5.7,5.39,10.3,164.0,111.2,,jackson-sharman-1,sacramento-state,mac
+109,Kamario Taylor,Mississippi State,SEC,6,104,159,65.4,1460,17,10.7,4,2.5,9.2,10.19,14.0,243.3,172.8,,kamario-taylor-1,mississippi-state,sec
+110,Tait Reynolds,Clemson,ACC,10,156,241,64.7,1449,3,1.2,4,1.7,6.0,5.51,9.3,144.9,116.0,,tait-reynolds-1,clemson,acc
+111,Nick Poulos,Ohio,MAC,9,103,178,57.9,1366,9,5.1,2,1.1,7.7,8.18,13.3,151.8,136.8,,nick-poulos-1,ohio,mac
+112,Cutter Boley,Arizona State,Big 12,7,105,173,60.7,1360,13,7.5,5,2.9,7.9,8.06,13.0,194.3,145.7,,cutter-boley-1,arizona-state,big-12
+113,Cameran Brown,Georgia State,Sun Belt,8,110,168,65.5,1356,14,8.3,6,3.6,8.1,8.13,12.3,169.5,153.6,,cameran-brown-1,georgia-state,sun-belt
+114,Alonza Barnett III,UCF,Big 12,7,106,171,62.0,1354,10,5.8,4,2.3,7.9,8.04,12.8,193.4,143.1,,alonza-barnett-iii-1,central-florida,big-12
+115,William Watson III,Massachusetts,MAC,8,115,167,68.9,1349,9,5.4,2,1.2,8.1,8.62,11.7,168.6,152.1,,william-watson-iii-1,massachusetts,mac
+116,Brayden Roggow,Akron,MAC,9,112,191,58.6,1343,7,3.7,9,4.7,7.0,5.64,12.0,149.2,120.4,,brayden-roggow-1,akron,mac
+117,Ajani Sheppard,Temple,American,9,96,170,56.5,1330,9,5.3,3,1.8,7.8,8.09,13.9,147.8,136.1,,ajani-sheppard-1,temple,american
+118,Landry Lyddy,Southern Mississippi,Sun Belt,8,116,200,58.0,1326,8,4.0,4,2.0,6.6,6.53,11.4,165.8,122.9,,landry-lyddy-1,southern-mississippi,sun-belt
+119,Mason Heintschel,Pitt,ACC,5,98,148,66.2,1304,14,9.5,1,0.7,8.8,10.40,13.3,260.8,170.1,,mason-heintschel-1,pittsburgh,acc
+120,Avery Johnson,Kansas State,Big 12,6,118,187,63.1,1301,10,5.3,3,1.6,7.0,7.30,11.0,216.8,136.0,,avery-johnson-2,kansas-state,big-12
+121,Michael Van Buren Jr.,South Florida,American,8,116,181,64.1,1273,6,3.3,0,0.0,7.0,7.70,11.0,159.1,134.1,,michael-van-buren-jr-1,south-florida,american
+122,Bishop Davenport,South Alabama,Sun Belt,6,100,155,64.5,1260,6,3.9,2,1.3,8.1,8.32,12.6,210.0,143.0,,bishop-davenport-1,south-alabama,sun-belt
+123,McCae Hillstead,Utah State,Pac-12,7,98,171,57.3,1257,6,3.5,5,2.9,7.4,6.74,12.8,179.6,124.8,,mccae-hillstead-1,utah-state,pac-12
+124,Emory Williams,East Carolina,American,10,133,214,62.1,1240,9,4.2,5,2.3,5.8,5.58,9.3,124.0,120.0,,emory-williams-1,east-carolina,american
+125,Tyler Hughes,Wyoming,MWC,9,113,181,62.4,1238,6,3.3,7,3.9,6.8,5.76,11.0,137.6,123.1,,tyler-hughes-2,wyoming,mwc
+126,Keyone Jenkins,UCF,Big 12,9,125,184,67.9,1237,12,6.5,4,2.2,6.7,7.05,9.9,137.4,141.6,,keyone-jenkins-1,central-florida,big-12
+127,Ayden Pereira,Georgia State,Sun Belt,12,105,176,59.7,1232,14,8.0,5,2.8,7.0,7.31,11.7,102.7,139.0,,ayden-pereira-1,georgia-state,sun-belt
+128,Jake Fette,Arizona State,Big 12,7,108,187,57.8,1224,7,3.7,1,0.5,6.5,7.05,11.3,174.9,124.0,,jake-fette-1,arizona-state,big-12
+129,AJ Surace,Rutgers,Big Ten,10,96,182,52.7,1207,12,6.6,8,4.4,6.6,5.97,12.6,120.7,121.4,,aj-surace-1,rutgers,big-ten
+130,George MacIntyre,Tennessee,SEC,11,122,184,66.3,1206,5,2.7,4,2.2,6.6,6.12,9.9,109.6,126.0,,george-macintyre-2,tennessee,sec
+131,Stone Saunders,San Diego State,Pac-12,8,95,190,50.0,1206,4,2.1,7,3.7,6.3,5.11,12.7,150.8,102.9,,stone-saunders-1,san-diego-state,pac-12
+132,Jared Hollins,South Alabama,Sun Belt,8,82,156,52.6,1195,9,5.8,4,2.6,7.7,7.66,14.6,149.4,130.8,,jared-hollins-1,south-alabama,sun-belt
+133,Jaxon Potter,Old Dominion,Sun Belt,6,119,195,61.0,1172,2,1.0,9,4.6,6.0,4.14,9.8,195.3,105.7,,jaxon-potter-1,old-dominion,sun-belt
+134,Bryce Underwood,Michigan,Big Ten,10,94,173,54.3,1163,6,3.5,7,4.0,6.7,5.60,12.4,116.3,114.2,,bryce-underwood-1,michigan,big-ten
+135,Cibastian Broughton,Akron,MAC,7,108,159,67.9,1142,8,5.0,3,1.9,7.2,7.34,10.6,163.1,141.1,,cibastian-broughton-1,akron,mac
+136,David McComb,Miami (OH),MAC,4,65,103,63.1,1121,7,6.8,1,1.0,10.9,11.81,17.2,280.3,175.0,,david-mccomb-1,miami-oh,mac
+137,Grady Brosterhous,Utah State,Pac-12,8,99,178,55.6,1120,7,3.9,6,3.4,6.3,5.56,11.3,140.0,114.7,,grady-brosterhous-1,utah-state,pac-12
+138,Landon Varnes,Kennesaw State,CUSA,7,99,155,63.9,1119,7,4.5,1,0.6,7.2,7.83,11.3,159.9,138.1,,landon-varnes-1,kennesaw-state,cusa
+139,Luke Kromenhoek,South Florida,American,10,103,156,66.0,1111,5,3.2,1,0.6,7.1,7.47,10.8,111.1,135.1,,luke-kromenhoek-1,south-florida,american
+140,Rodney Tisdale Jr.,Western Kentucky,CUSA,9,108,155,69.7,1108,5,3.2,3,1.9,7.1,6.92,10.3,123.1,136.5,,rodney-tisdale-jr-1,western-kentucky,cusa
+141,Jackson Gutierrez,Navy,American,11,53,104,51.0,1095,10,9.6,2,1.9,10.5,11.59,20.7,99.5,167.3,,jackson-gutierrez-1,navy,american
+142,Maalik Murphy,Oregon State,Pac-12,10,87,113,77.0,1086,7,6.2,3,2.7,9.6,9.65,12.5,108.6,172.9,,maalik-murphy-1,oregon-state,pac-12
+143,Toa Fa'avae,New Mexico,MWC,11,79,135,58.5,1081,8,5.9,8,5.9,8.0,6.53,13.7,98.3,133.5,,toa-faavae-1,new-mexico,mwc
+144,John White,Southern Mississippi,Sun Belt,5,85,148,57.4,1069,7,4.7,5,3.4,7.2,6.65,12.6,213.8,127.0,,john-white-14,southern-mississippi,sun-belt
+145,Dylan Lonergan,Rutgers,Big Ten,6,74,127,58.3,1066,10,7.9,6,4.7,8.4,7.84,14.4,177.7,145.3,,dylan-lonergan-1,rutgers,big-ten
+146,Owen Eshelman,Washington State,Pac-12,7,117,179,65.4,1064,4,2.2,3,1.7,5.9,5.64,9.1,152.0,119.3,,owen-eshelman-1,washington-state,pac-12
+147,JC Evans,James Madison,Sun Belt,8,89,125,71.2,1056,11,8.8,2,1.6,8.4,9.49,11.9,132.0,168.0,,jc-evans-1,james-madison,sun-belt
+148,Jadyn Glasser,Central Michigan,MAC,11,90,152,59.2,992,7,4.6,5,3.3,6.5,5.97,11.0,90.2,122.7,,jadyn-glasser-1,central-michigan,mac
+149,Ksaan Farrar,Colorado State,Pac-12,9,93,153,60.8,984,6,3.9,2,1.3,6.4,6.63,10.6,109.3,125.1,,ksaan-farrar-1,colorado-state,pac-12
+150,Nico Iamaleava,UCLA,Big Ten,5,72,116,62.1,982,4,3.4,4,3.4,8.5,7.60,13.6,196.4,137.7,,nico-iamaleava-1,ucla,big-ten
+151,Luke Moga,New Mexico,MWC,9,89,150,59.3,973,8,5.3,2,1.3,6.5,6.95,10.9,108.1,128.8,,luke-moga-1,new-mexico,mwc
+152,Mitch Griffis,East Carolina,American,10,90,166,54.2,970,6,3.6,5,3.0,5.8,5.21,10.8,97.0,109.2,,mitch-griffis-1,east-carolina,american
+153,Holden Geriner,Pitt,ACC,7,89,152,58.6,966,4,2.6,4,2.6,6.4,5.70,10.9,138.0,115.4,,holden-geriner-1,pittsburgh,acc
+154,Caden Pinnick,Washington State,Pac-12,6,110,178,61.8,952,3,1.7,5,2.8,5.3,4.42,8.7,158.7,106.7,,caden-pinnick-1,washington-state,pac-12
+155,Malachi Nelson,Syracuse,ACC,5,66,119,55.5,945,4,3.4,5,4.2,7.9,6.72,14.3,189.0,124.9,,malachi-nelson-1,syracuse,acc
+156,Dante Moore,Oregon,Big Ten,4,69,99,69.7,926,9,9.1,0,0.0,9.4,11.17,13.4,231.5,178.3,,dante-moore-1,oregon,big-ten
+157,Raymond Moore III,UTEP,MWC,12,96,168,57.1,920,5,3.0,5,3.0,5.5,4.73,9.6,76.7,107.0,,raymond-moore-iii-1,texas-el-paso,mwc
+158,Jayden Denegal,San Diego State,Pac-12,9,83,151,55.0,899,7,4.6,5,3.3,6.0,5.39,10.8,99.9,113.7,,jayden-denegal-1,san-diego-state,pac-12
+159,Parker Puckett,Mississippi State,SEC,8,93,140,66.4,891,4,2.9,4,2.9,6.4,5.65,9.6,111.4,123.6,,parker-puckett-1,mississippi-state,sec
+160,Quinn Henicle,Old Dominion,Sun Belt,9,73,126,57.9,869,7,5.6,4,3.2,6.9,6.58,11.9,96.6,127.9,,quinn-henicle-1,old-dominion,sun-belt
+161,AJ Bianco,Nevada,MWC,11,81,157,51.6,867,5,3.2,5,3.2,5.5,4.73,10.7,78.8,102.1,,aj-bianco-1,nevada,mwc
+162,Zion Turner,Marshall,Sun Belt,8,73,123,59.3,810,3,2.4,5,4.1,6.6,5.24,11.1,101.3,114.6,,zion-turner-1,marshall,sun-belt
+163,Caleb Heavner,Miami (OH),MAC,9,69,133,51.9,808,4,3.0,4,3.0,6.1,5.32,11.7,89.8,106.8,,caleb-heavner-1,miami-oh,mac
+164,Kadin Semonza,Tulane,American,5,64,119,53.8,804,4,3.4,2,1.7,6.8,6.67,12.6,160.8,118.3,,kadin-semonza-1,tulane,american
+165,Cole Gonzales,Charlotte,American,5,79,127,62.2,802,3,2.4,7,5.5,6.3,4.31,10.2,160.4,112.0,,cole-gonzales-1,charlotte,american
+166,Skyler Locklear,Missouri State,CUSA,5,71,108,65.7,788,4,3.7,2,1.9,7.3,7.20,11.1,157.6,135.5,,skyler-locklear-1,missouri-state,cusa
+167,Travis Burgess,North Carolina,ACC,3,53,88,60.2,786,4,4.5,3,3.4,8.9,8.31,14.8,262.0,143.4,,travis-burgess-1,north-carolina,acc
+168,Austin Carlisle,Louisiana-Monroe,Sun Belt,10,89,132,67.4,780,6,4.5,6,4.5,5.9,4.77,8.8,78.0,123.0,,austin-carlisle-1,louisiana-monroe,sun-belt
+169,Jackson Brousseau,California,ACC,8,83,132,62.9,765,4,3.0,0,0.0,5.8,6.40,9.2,95.6,121.6,,jackson-brousseau-1,california,acc
+170,Trey Kukuk,Louisiana Tech,Sun Belt,12,70,107,65.4,735,6,5.6,2,1.9,6.9,7.15,10.5,61.3,137.9,,trey-kukuk-1,louisiana-tech,sun-belt
+171,Julian Lewis,Colorado,Big 12,4,61,95,64.2,733,6,6.3,2,2.1,7.7,8.03,12.0,183.3,145.7,,julian-lewis-2,colorado,big-12
+172,Faizon Brandon,Tennessee,SEC,9,64,109,58.7,732,9,8.3,2,1.8,6.7,7.54,11.4,81.3,138.7,,faizon-brandon-1,tennessee,sec
+173,Tramell Jones Jr.,Florida,SEC,9,75,115,65.2,721,4,3.5,6,5.2,6.3,4.62,9.6,80.1,118.9,,tramell-jones-jr-1,florida,sec
+174,Elijah Brown,Washington,Big Ten,5,70,99,70.7,714,7,7.1,3,3.0,7.2,7.26,10.2,142.8,148.6,,elijah-brown-5,washington,big-ten
+175,Nicco Marchiol,Northwestern,Big Ten,8,69,107,64.5,708,5,4.7,1,0.9,6.6,7.13,10.3,88.5,133.6,,nicco-marchiol-1,northwestern,big-ten
+176,EJ Colson,UTEP,MWC,7,66,99,66.7,687,7,7.1,5,5.1,6.9,6.08,10.4,98.1,138.2,,ej-colson-1,texas-el-paso,mwc
+177,Tommy Carr,Michigan,Big Ten,6,67,106,63.2,686,2,1.9,3,2.8,6.5,5.58,10.2,114.3,118.1,,tommy-carr-1,michigan,big-ten
+178,Corey Dailey,Pitt,ACC,7,51,104,49.0,675,5,4.8,7,6.7,6.5,4.42,13.2,96.4,106.0,,corey-dailey-1,pittsburgh,acc
+179,Adam Damante,New Mexico State,CUSA,6,69,119,58.0,660,6,5.0,4,3.4,5.5,5.04,9.6,110.0,114.5,,adam-damante-1,new-mexico-state,cusa
+180,Carter Jones,Nevada,MWC,4,53,89,59.6,654,3,3.4,2,2.2,7.3,7.01,12.3,163.5,127.9,,carter-jones-1,nevada,mwc
+181,Grant Wilson,Indiana,Big Ten,9,38,65,58.5,654,6,9.2,1,1.5,10.1,11.22,17.2,72.7,170.4,,grant-wilson-1,indiana,big-ten
+182,Landon Sims,Wyoming,MWC,7,57,88,64.8,620,3,3.4,1,1.1,7.0,7.22,10.9,88.6,132.9,,landon-sims-2,wyoming,mwc
+183,Keisean Henderson,Houston,Big 12,4,44,66,66.7,616,4,6.1,1,1.5,9.3,9.86,14.0,154.0,162.0,,keisean-henderson-1,houston,big-12
+184,Jaxon Smolik,Temple,American,8,57,104,54.8,612,7,6.7,4,3.8,5.9,5.50,10.7,76.5,118.8,,jaxon-smolik-1,temple,american
+185,Nate Bennett,Baylor,Big 12,5,47,62,75.8,581,6,9.7,2,3.2,9.4,9.85,12.4,116.2,180.0,,nate-bennett-4,baylor,big-12
+186,Cale Hellums,Army,American,11,56,107,52.3,574,4,3.7,4,3.7,5.4,4.43,10.3,52.2,102.3,,cale-hellums-1,army,american
+187,Blake Barnett,Kansas State,Big 12,4,43,68,63.2,569,5,7.4,2,2.9,8.4,8.51,13.2,142.3,151.9,,blake-barnett-3,kansas-state,big-12
+188,Steele Pizzella,Wake Forest,ACC,12,33,42,78.6,565,3,7.1,0,0.0,13.5,14.88,17.1,47.1,215.1,,steele-pizzella-1,wake-forest,acc
+189,Levi Davis,Ohio,MAC,10,41,62,66.1,551,3,4.8,1,1.6,8.9,9.13,13.4,55.1,153.5,,levi-davis-1,ohio,mac
+190,Gael Ochoa,Rice,American,9,35,66,53.0,538,5,7.6,2,3.0,8.2,8.30,15.4,59.8,140.4,,gael-ochoa-1,rice,american
+191,Logan Inagawa,Massachusetts,MAC,8,50,102,49.0,525,4,3.9,3,2.9,5.1,4.61,10.5,65.6,99.3,,logan-inagawa-1,massachusetts,mac
+192,Brogan McCaughey,Eastern Michigan,MAC,5,65,103,63.1,504,2,1.9,2,1.9,4.9,4.41,7.8,100.8,106.7,,brogan-mccaughey-1,eastern-michigan,mac
+193,Brady Hart,Texas A&M,SEC,7,44,79,55.7,497,3,3.8,3,3.8,6.3,5.34,11.3,71.0,113.5,,brady-hart-1,texas-am,sec
+194,Evan Medders,Air Force,MWC,10,28,51,54.9,491,5,9.8,1,2.0,9.6,10.71,17.5,49.1,164.2,,evan-medders-1,air-force,mwc
+195,AJ Swann,Mississippi State,SEC,3,41,64,64.1,489,3,4.7,1,1.6,7.6,7.88,11.9,163.0,140.6,,aj-swann-1,mississippi-state,sec
+196,Jacurri Brown,Rice,American,11,40,83,48.2,478,3,3.6,2,2.4,5.8,5.40,12.0,43.5,103.7,,jacurri-brown-1,rice,american
+197,Angel Flores,Central Michigan,MAC,7,54,92,58.7,475,2,2.2,2,2.2,5.2,4.62,8.8,67.9,104.9,,angel-flores-1,central-michigan,mac
+198,Tristan Ti'a,Auburn,SEC,6,29,35,82.9,475,4,11.4,0,0.0,13.6,15.86,16.4,79.2,234.6,,tristan-tia-1,auburn,sec
+199,Jeremy Hecklinski,Iowa,Big Ten,6,41,67,61.2,472,4,6.0,2,3.0,7.0,6.90,11.5,78.7,134.1,,jeremy-hecklinski-1,iowa,big-ten
+200,Tucker Kilcrease,Troy,Sun Belt,6,41,78,52.6,467,1,1.3,1,1.3,6.0,5.67,11.4,77.8,104.5,,tucker-kilcrease-1,troy,sun-belt
+201,Austin Novosad,Bowling Green,MAC,6,37,67,55.2,464,3,4.5,0,0.0,6.9,7.82,12.5,77.3,128.2,,austin-novosad-1,bowling-green-state,mac
+202,Dillon Duff,Kansas State,Big 12,4,40,66,60.6,450,3,4.5,2,3.0,6.8,6.36,11.3,112.5,126.8,,dillon-duff-1,kansas-state,big-12
+203,Max Cutforth,Boise State,Pac-12,5,24,32,75.0,448,7,21.9,0,0.0,14.0,18.38,18.7,89.6,264.8,,max-cutforth-1,boise-state,pac-12
+204,Mikey Keene,Arizona State,Big 12,6,39,61,63.9,448,2,3.3,0,0.0,7.3,8.00,11.5,74.7,136.4,,mikey-keene-1,arizona-state,big-12
+205,Trent Pearman,Clemson,ACC,5,44,73,60.3,447,2,2.7,2,2.7,6.1,5.44,10.2,89.4,115.3,,trent-pearman-1,clemson,acc
+206,Matt Vezza,Ohio,MAC,6,41,62,66.1,445,4,6.5,3,4.8,7.2,6.29,10.9,74.2,138.0,,matt-vezza-1,ohio,mac
+207,Drew Bellisari,Miami (OH),MAC,4,28,53,52.8,437,2,3.8,0,0.0,8.2,9.00,15.6,109.3,134.5,,drew-bellisari-1,miami-oh,mac
+208,Daniel Rolovich,San Jose State,MWC,4,30,57,52.6,435,2,3.5,0,0.0,7.6,8.33,14.5,108.8,128.3,,daniel-rolovich-1,san-jose-state,mwc
+209,Ethan Hampton,Southern Mississippi,Sun Belt,4,45,75,60.0,419,2,2.7,4,5.3,5.6,3.72,9.3,104.8,105.1,,ethan-hampton-1,southern-mississippi,sun-belt
+210,Brian Salazar Jr,Sacramento State,MAC,7,41,76,53.9,411,1,1.3,1,1.3,5.4,5.08,10.0,58.7,101.1,,brian-salazar-jr-1,sacramento-state,mac
+211,Ryan Hopkins,Wisconsin,Big Ten,5,37,59,62.7,411,3,5.1,1,1.7,7.0,7.22,11.1,82.2,134.6,,ryan-hopkins-1,wisconsin,big-ten
+212,Ryan Huff,Old Dominion,Sun Belt,4,32,62,51.6,400,2,3.2,1,1.6,6.5,6.37,12.5,100.0,113.2,,ryan-huff-1,old-dominion,sun-belt
+213,Amari Odom,Syracuse,ACC,3,37,48,77.1,398,6,12.5,2,4.2,8.3,8.92,10.8,132.7,179.7,,amari-odom-1,syracuse,acc
+214,Kayd Coffman,Michigan State,Big Ten,5,38,64,59.4,397,4,6.3,5,7.8,6.2,3.94,10.4,79.4,116.5,,kayd-coffman-1,michigan-state,big-ten
+215,Blaze Berlowitz,Vanderbilt,SEC,5,28,53,52.8,386,1,1.9,1,1.9,7.3,6.81,13.8,77.2,116.5,,blaze-berlowitz-1,vanderbilt,sec
+216,Cole Ballard,Kansas,Big 12,6,25,43,58.1,381,1,2.3,1,2.3,8.9,8.28,15.2,63.5,135.6,,cole-ballard-1,kansas,big-12
+217,Ryan Puglisi,Georgia,SEC,9,32,44,72.7,380,3,6.8,0,0.0,8.6,10.00,11.9,42.2,167.8,,ryan-puglisi-1,georgia,sec
+218,Tyler Bell,Delaware,CUSA,4,28,49,57.1,373,3,6.1,1,2.0,7.6,7.92,13.3,93.3,137.2,,tyler-bell-4,delaware,cusa
+219,Cutter Woods,South Carolina,SEC,7,35,60,58.3,371,1,1.7,4,6.7,6.2,3.52,10.6,53.0,102.4,,cutter-woods-1,south-carolina,sec
+220,Eli Holstein,Virginia,ACC,7,29,43,67.4,359,3,7.0,0,0.0,8.3,9.74,12.4,51.3,160.6,,eli-holstein-1,virginia,acc
+221,Bjorn Jurgensen,Hawaii,MWC,7,45,73,61.6,347,1,1.4,1,1.4,4.8,4.41,7.7,49.6,103.4,,bjorn-jurgensen-1,hawaii,mwc
+222,Dexter Williams II,Tulsa,American,8,34,60,56.7,340,3,5.0,0,0.0,5.7,6.67,10.0,42.5,120.8,,dexter-williams-ii-1,tulsa,american
+223,DJ Bailey,Sam Houston,CUSA,4,28,53,52.8,339,1,1.9,1,1.9,6.4,5.92,12.1,84.8,109.0,,dj-bailey-1,sam-houston-state,cusa
+224,Adam Schobel,Texas Christian,Big 12,5,39,69,56.5,324,3,4.3,2,2.9,4.7,4.26,8.3,64.8,104.5,,adam-schobel-1,texas-christian,big-12
+225,Turner Helton,Georgia Southern,Sun Belt,5,30,42,71.4,315,1,2.4,1,2.4,7.5,6.90,10.5,63.0,137.5,,turner-helton-1,georgia-southern,sun-belt
+226,Dan Mahan,Duke,ACC,11,27,44,61.4,299,3,6.8,2,4.5,6.8,6.11,11.1,27.2,131.9,,dan-mahan-1,duke,acc
+227,Liam Szarka,Air Force,MWC,4,19,38,50.0,296,1,2.6,4,10.5,7.8,3.58,15.6,74.0,103.1,,liam-szarka-1,air-force,mwc
+228,Grady Adamson,Georgia Tech,ACC,7,31,55,56.4,286,2,3.6,1,1.8,5.2,5.11,9.2,40.9,108.4,,grady-adamson-1,georgia-tech,acc
+229,Osiris Lopez,Coastal Carolina,Sun Belt,2,15,38,39.5,284,2,5.3,2,5.3,7.5,6.16,18.9,142.0,109.1,,osiris-lopez-1,coastal-carolina,sun-belt
+230,Scotty Fox Jr.,West Virginia,Big 12,4,17,33,51.5,280,2,6.1,0,0.0,8.5,9.70,16.5,70.0,142.8,,scotty-fox-jr-1,west-virginia,big-12
+231,Austin Mack,Alabama,SEC,6,23,29,79.3,277,4,13.8,0,0.0,9.6,12.31,12.0,46.2,205.1,,austin-mack-2,alabama,sec
+232,Luke Duncan,Nevada,MWC,5,26,55,47.3,265,2,3.6,5,9.1,4.8,1.45,10.2,53.0,81.6,,luke-duncan-1,nevada,mwc
+233,Preston Brown,North Dakota State,MWC,8,16,30,53.3,263,1,3.3,1,3.3,8.8,7.93,16.4,32.9,131.3,,preston-brown-7,north-dakota-state,mwc
+234,Tyler Mizzell,Ball State,MAC,7,23,38,60.5,260,1,2.6,0,0.0,6.8,7.37,11.3,37.1,126.7,,tyler-mizzell-1,ball-state,mac
+235,Elijah Holmes,Buffalo,MAC,2,35,61,57.4,250,3,4.9,0,0.0,4.1,5.08,7.1,125.0,108.0,,elijah-holmes-2,buffalo,mac
+236,Ethan Thanthanavong,Kent State,MAC,3,17,29,58.6,250,1,3.4,2,6.9,8.6,6.21,14.7,83.3,128.6,,ethan-thanthanavong-1,kent-state,mac
+237,Chris Jimerson Jr.,North Texas,American,7,17,31,54.8,249,2,6.5,1,3.2,8.0,7.87,14.6,35.6,137.1,,chris-jimerson-jr-1,north-texas,american
+238,Cardell Williams,Maryland,Big Ten,6,27,31,87.1,246,2,6.5,1,3.2,7.9,7.77,9.1,41.0,168.6,,cardell-williams-1,maryland,big-ten
+239,Christopher Vizzina,Clemson,ACC,3,26,50,52.0,235,1,2.0,3,6.0,4.7,2.40,9.0,78.3,86.1,,christopher-vizzina-1,clemson,acc
+240,Landen Clark,LSU,SEC,9,14,32,43.8,235,1,3.1,0,0.0,7.3,7.97,16.8,26.1,115.8,,landen-clark-1,louisiana-state,sec
+241,Brock Thomas,Oregon,Big Ten,3,23,40,57.5,226,1,2.5,1,2.5,5.7,5.03,9.8,75.3,108.2,,brock-thomas-1,oregon,big-ten
+242,Carson Conklin,Sacramento State,MAC,1,25,46,54.3,222,0,0.0,1,2.2,4.8,3.85,8.9,222.0,90.5,,carson-conklin-1,sacramento-state,mac
+243,Byrd Ficklin,Utah,Big 12,13,14,30,46.7,219,2,6.7,0,0.0,7.3,8.63,15.6,16.8,130.0,,byrd-ficklin-1,utah,big-12
+244,Noah Grubbs,Notre Dame,Ind,6,18,29,62.1,207,1,3.4,0,0.0,7.1,7.83,11.5,34.5,133.4,,noah-grubbs-1,notre-dame,independent
+245,Luke Nickel,Miami (FL),ACC,4,15,20,75.0,204,3,15.0,1,5.0,10.2,10.95,13.6,51.0,200.2,,luke-nickel-1,miami-fl,acc
+246,Evans Chubba,Purdue,Big Ten,6,19,28,67.9,202,2,7.1,0,0.0,7.2,8.64,10.6,33.7,152.0,,evans-chubba-1,purdue,big-ten
+247,Jacob Knuth,Kansas State,Big 12,4,27,42,64.3,201,1,2.4,0,0.0,4.8,5.26,7.4,50.3,112.3,,jacob-knuth-1,kansas-state,big-12
+248,Mason Holtzclaw,Sam Houston,CUSA,3,19,32,59.4,201,3,9.4,0,0.0,6.3,8.16,10.6,67.0,143.1,,mason-holtzclaw-1,sam-houston-state,cusa
+249,Aedan McCarthy,Massachusetts,MAC,4,19,37,51.4,200,0,0.0,0,0.0,5.4,5.41,10.5,50.0,96.8,,aedan-mccarthy-1,massachusetts,mac
+250,Cam Fancher,Michigan State,Big Ten,7,22,33,66.7,193,1,3.0,2,6.1,5.8,3.73,8.8,27.6,113.7,,cam-fancher-1,michigan-state,big-ten
+251,Deuce Knight,Ole Miss,SEC,7,12,18,66.7,191,1,5.6,1,5.6,10.6,9.22,15.9,27.3,163.0,,deuce-knight-1,mississippi,sec
+252,James Tyre,North Texas,American,4,13,17,76.5,185,1,5.9,1,5.9,10.9,9.41,14.2,46.3,175.5,,james-tyre-1,north-texas,american
+253,Henry Hasselbeck,Appalachian State,Sun Belt,12,21,29,72.4,184,2,6.9,1,3.4,6.3,6.17,8.8,15.3,141.6,,henry-hasselbeck-1,appalachian-state,sun-belt
+254,AJ Hill,Arkansas,SEC,4,16,28,57.1,181,1,3.6,0,0.0,6.5,7.18,11.3,45.3,123.2,,aj-hill-1,arkansas,sec
+255,Drew Dickey,Arkansas State,Sun Belt,4,10,13,76.9,179,2,15.4,0,0.0,13.8,16.85,17.9,44.8,243.4,,drew-dickey-1,arkansas-state,sun-belt
+256,Braden Streeter,Delaware,CUSA,4,12,35,34.3,175,1,2.9,3,8.6,5.0,1.71,14.6,43.8,68.6,,braden-streeter-1,delaware,cusa
+257,Michael Clayton II,Illinois,Big Ten,3,17,26,65.4,172,4,15.4,0,0.0,6.6,9.69,10.1,57.3,171.7,,michael-clayton-ii-1,illinois,big-ten
+258,Brett Holloway,Sam Houston,CUSA,9,11,19,57.9,169,3,15.8,1,5.3,8.9,9.68,15.4,18.8,174.2,,brett-holloway-1,sam-houston-state,cusa
+259,Kalani McLeod,New Mexico State,CUSA,2,10,17,58.8,163,1,5.9,1,5.9,9.6,8.12,16.3,81.5,147.0,,kalani-mcleod-1,new-mexico-state,cusa
+260,Chaston Ditta,North Texas,American,4,14,19,73.7,159,1,5.3,0,0.0,8.4,9.42,11.4,39.8,161.3,,chaston-ditta-1,north-texas,american
+261,Patrick Crayton Jr.,Rice,American,5,9,22,40.9,159,1,4.5,0,0.0,7.2,8.14,17.7,31.8,116.6,,patrick-crayton-jr-1,rice,american
+262,Bryce Baker,Virginia Tech,ACC,3,14,17,82.4,156,1,5.9,0,0.0,9.2,10.35,11.1,52.0,178.8,,bryce-baker-2,virginia-tech,acc
+263,Weston Bryan,Georgia Southern,Sun Belt,13,16,21,76.2,153,4,19.0,0,0.0,7.3,11.10,9.6,11.8,200.2,,weston-bryan-1,georgia-southern,sun-belt
+264,Braxton Woodson,Navy,American,10,10,25,40.0,152,0,0.0,1,4.0,6.1,4.28,15.2,15.2,83.1,,braxton-woodson-1,navy,american
+265,Khristian Martin,Fresno State,Pac-12,5,10,22,45.5,148,1,4.5,1,4.5,6.7,5.59,14.8,29.6,107.9,,khristian-martin-1,fresno-state,pac-12
+266,Alex Manske,Penn State,Big Ten,4,11,16,68.8,140,1,6.3,0,0.0,8.8,10.00,12.7,35.0,162.9,,alex-manske-1,penn-state,big-ten
+267,Dane Eisenmenger,Illinois,Big Ten,1,10,13,76.9,140,2,15.4,1,7.7,10.8,10.38,14.0,140.0,202.8,,dane-eisenmenger-1,illinois,big-ten
+268,Kaneal Sweetwyne,Colorado,Big 12,6,15,23,65.2,140,0,0.0,0,0.0,6.1,6.09,9.3,23.3,116.3,,kaneal-sweetwyne-1,colorado,big-12
+269,EJ Archield Jr.,Delaware,CUSA,1,10,19,52.6,137,0,0.0,0,0.0,7.2,7.21,13.7,137.0,113.2,,ej-archield-jr-1,delaware,cusa
+270,Marcus Calwise Jr.,Louisiana Tech,Sun Belt,13,3,4,75.0,137,2,50.0,0,0.0,34.3,44.25,45.7,10.5,527.7,,marcus-calwise-jr-1,louisiana-tech,sun-belt
+271,Jaylen Henderson,Liberty,CUSA,7,9,18,50.0,131,2,11.1,0,0.0,7.3,9.50,14.6,18.7,147.8,,jaylen-henderson-1,liberty,cusa
+272,Khalil Wilkins,Marshall,Sun Belt,10,9,19,47.4,130,0,0.0,0,0.0,6.8,6.84,14.4,13.0,104.8,,khalil-wilkins-1,marshall,sun-belt
+273,Jonas Williams,USC,Big Ten,6,12,15,80.0,126,0,0.0,1,6.7,8.4,5.40,10.5,21.0,137.2,,jonas-williams-2,southern-california,big-ten
+274,Tucker McDonald,Connecticut,Ind,4,9,11,81.8,118,1,9.1,1,9.1,10.7,8.45,13.1,29.5,183.7,,tucker-mcdonald-1,connecticut,independent
+275,Ty Hawkins,SMU,ACC,3,12,14,85.7,117,2,14.3,0,0.0,8.4,11.21,9.8,39.0,203.1,,ty-hawkins-1,southern-methodist,acc
+276,Gavin Parkhurst,Texas State,Pac-12,4,8,9,88.9,114,1,11.1,0,0.0,12.7,14.89,14.3,28.5,232.0,,gavin-parkhurst-1,texas-state,pac-12
+277,Husan Longstreet,LSU,SEC,5,8,13,61.5,112,0,0.0,0,0.0,8.6,8.62,14.0,22.4,133.9,,husan-longstreet-1,louisiana-state,sec
+278,Sawyer Anderson,Arizona,Big 12,4,10,15,66.7,112,0,0.0,2,13.3,7.5,1.47,11.2,28.0,102.7,,sawyer-anderson-1,arizona,big-12
+279,Arrington Maiden,James Madison,Sun Belt,2,7,9,77.8,111,2,22.2,0,0.0,12.3,16.78,15.9,55.5,254.7,,arrington-maiden-1,james-madison,sun-belt
+280,Zach Marker,Florida International,CUSA,6,8,15,53.3,109,0,0.0,0,0.0,7.3,7.27,13.6,18.2,114.4,,zach-marker-1,florida-international,cusa
+281,Bailen George,New Mexico,MWC,13,3,4,75.0,108,0,0.0,0,0.0,27.0,27.00,36.0,8.3,301.8,,bailen-george-1,new-mexico,mwc
+282,"Karle ""KJ"" Lacey Jr.",Texas,SEC,5,11,12,91.7,108,0,0.0,0,0.0,9.0,9.00,9.8,21.6,167.3,,karle-kj-lacey-jr-1,texas,sec
+283,Broderick Vehrs,Oklahoma State,Big 12,4,11,16,68.8,105,1,6.3,0,0.0,6.6,7.81,9.5,26.3,144.5,,broderick-vehrs-1,oklahoma-state,big-12
+284,Matt Zollers,Missouri,SEC,4,9,18,50.0,96,0,0.0,0,0.0,5.3,5.33,10.7,24.0,94.8,,matt-zollers-1,missouri,sec
+285,Daniel Beale,Louisiana,Sun Belt,4,7,10,70.0,90,0,0.0,1,10.0,9.0,4.50,12.9,22.5,125.6,,daniel-beale-1,louisiana-lafayette,sun-belt
+286,Gannon Jones,Wake Forest,ACC,1,2,3,66.7,89,1,33.3,0,0.0,29.7,36.33,44.5,89.0,425.9,,gannon-jones-1,wake-forest,acc
+287,Walker Howard,Ole Miss,SEC,2,6,9,66.7,88,1,11.1,0,0.0,9.8,12.00,14.7,44.0,185.5,,walker-howard-1,mississippi,sec
+288,TJ Lateef,Nebraska,Big Ten,4,9,13,69.2,86,1,7.7,0,0.0,6.6,8.15,9.6,21.5,150.2,,tj-lateef-1,nebraska,big-ten
+289,Aiden Flora,Iowa State,Big 12,12,4,4,100.0,85,2,50.0,0,0.0,21.3,31.25,21.3,7.1,443.5,,aiden-flora-1,iowa-state,big-12
+290,Air Noland,Memphis,American,4,7,9,77.8,83,2,22.2,1,11.1,9.2,8.67,11.9,20.8,206.4,,air-noland-1,memphis,american
+291,Connor Moberly,Iowa State,Big 12,5,9,19,47.4,83,0,0.0,0,0.0,4.4,4.37,9.2,16.6,84.1,,connor-moberly-1,iowa-state,big-12
+292,Drew Devillier,Florida Atlantic,American,7,8,15,53.3,83,0,0.0,0,0.0,5.5,5.53,10.4,11.9,99.8,,drew-devillier-1,florida-atlantic,american
+293,Zach Mundell,Army,American,11,2,3,66.7,82,0,0.0,0,0.0,27.3,27.33,41.0,7.5,296.3,,zach-mundell-1,army,american
+294,Leo Hannan,Michigan State,Big Ten,2,11,19,57.9,81,0,0.0,1,5.3,4.3,1.89,7.4,40.5,83.2,,leo-hannan-1,michigan-state,big-ten
+295,Howard Fisher,Air Force,MWC,7,5,12,41.7,79,0,0.0,0,0.0,6.6,6.58,15.8,11.3,97.0,,howard-fisher-1,air-force,mwc
+296,Dominic Ingrassia,California,ACC,7,7,7,100.0,77,0,0.0,0,0.0,11.0,11.00,11.0,11.0,192.4,,dominic-ingrassia-1,california,acc
+297,Rhys Brush,Auburn,SEC,1,10,12,83.3,76,1,8.3,1,8.3,6.3,4.25,7.6,76.0,147.4,,rhys-brush-1,auburn,sec
+298,Alex Orji,Nevada-Las Vegas,MWC,10,4,11,36.4,75,0,0.0,2,18.2,6.8,-1.36,18.8,7.5,57.3,,alex-orji-1,nevada-las-vegas,mwc
+299,Anthony Garcia,Utah State,Pac-12,12,3,4,75.0,75,2,50.0,1,25.0,18.8,17.50,25.0,6.3,347.5,,anthony-garcia-1,utah-state,pac-12
+300,Jace Stuckey,Eastern Michigan,MAC,5,15,20,75.0,75,1,5.0,1,5.0,3.8,2.50,5.0,15.0,113.0,,jace-stuckey-1,eastern-michigan,mac
+301,Marcus Beamon,Central Michigan,MAC,4,10,15,66.7,75,0,0.0,0,0.0,5.0,5.00,7.5,18.8,108.7,,marcus-beamon-1,central-michigan,mac
+302,Mario Sanders II,Southern Mississippi,Sun Belt,12,1,1,100.0,75,1,100.0,0,0.0,75.0,95.00,75.0,6.3,1060.0,,mario-sanders-ii-1,southern-mississippi,sun-belt
+303,Viron Ellison Jr.,Delaware,CUSA,12,1,2,50.0,75,1,50.0,0,0.0,37.5,47.50,75.0,6.3,530.0,,viron-ellison-jr-1,delaware,cusa
+304,Danny Lauter,Syracuse,ACC,2,5,11,45.5,74,1,9.1,0,0.0,6.7,8.55,14.8,37.0,132.0,,danny-lauter-2,syracuse,acc
+305,Nolan Good,Kent State,MAC,6,6,19,31.6,71,0,0.0,2,10.5,3.7,-1.00,11.8,11.8,41.9,,nolan-good-1,kent-state,mac
+306,Darius Curry,Colorado State,Pac-12,1,6,8,75.0,70,1,12.5,0,0.0,8.8,11.25,11.7,70.0,189.8,,darius-curry-2,colorado-state,pac-12
+307,Sean Ashenfelder,Rutgers,Big Ten,5,6,14,42.9,68,0,0.0,1,7.1,4.9,1.64,11.3,13.6,69.4,,sean-ashenfelder-1,rutgers,big-ten
+308,Shaan Patel,Sam Houston,CUSA,1,6,13,46.2,68,0,0.0,2,15.4,5.2,-1.69,11.3,68.0,59.3,,shaan-patel-1,sam-houston-state,cusa
+309,Draiden Trudeau,San Diego State,Pac-12,3,8,14,57.1,66,1,7.1,1,7.1,4.7,2.93,8.3,22.0,106.0,,draiden-trudeau-1,san-diego-state,pac-12
+310,Ryan Montgomery,Georgia,SEC,2,3,6,50.0,66,1,16.7,0,0.0,11.0,14.33,22.0,33.0,197.4,,ryan-montgomery-2,georgia,sec
+311,Chase Jenkins,Kansas,Big 12,5,3,3,100.0,65,0,0.0,0,0.0,21.7,21.67,21.7,13.0,282.0,,chase-jenkins-1,kansas,big-12
+312,Zeon Chriss,Tulane,American,1,6,9,66.7,64,0,0.0,0,0.0,7.1,7.11,10.7,64.0,126.4,,zeon-chriss-1,tulane,american
+313,Hank Hendrix,Arkansas,SEC,1,6,10,60.0,63,0,0.0,1,10.0,6.3,1.80,10.5,63.0,92.9,,hank-hendrix-1,arkansas,sec
+314,Tad Hudson,North Carolina State,ACC,2,3,7,42.9,62,0,0.0,0,0.0,8.9,8.86,20.7,31.0,117.3,,tad-hudson-1,north-carolina-state,acc
+315,Jack Moran,Jacksonville State,CUSA,3,4,4,100.0,61,0,0.0,0,0.0,15.3,15.25,15.3,20.3,228.1,,jack-moran-2,jacksonville-state,cusa
+316,Trey Petty,Western Michigan,MAC,3,5,8,62.5,59,1,12.5,0,0.0,7.4,9.88,11.8,19.7,165.7,,trey-petty-1,western-michigan,mac
+317,Dezmen Roebuck,Washington,Big Ten,12,3,3,100.0,58,1,33.3,0,0.0,19.3,26.00,19.3,4.8,372.4,,dezmen-roebuck-1,washington,big-ten
+318,Mason Reynolds,Western Michigan,MAC,2,7,8,87.5,57,2,25.0,0,0.0,7.1,12.13,8.1,28.5,229.9,,mason-reynolds-1,western-michigan,mac
+319,Will Wilson,North Carolina State,ACC,9,10,14,71.4,57,2,14.3,0,0.0,4.1,6.93,5.7,6.3,152.8,,will-wilson-2,north-carolina-state,acc
+320,Chris Lofton,Appalachian State,Sun Belt,12,1,2,50.0,56,1,50.0,0,0.0,28.0,38.00,56.0,4.7,450.2,,chris-lofton-1,appalachian-state,sun-belt
+321,Dagan Bruno,Tulane,American,8,5,9,55.6,53,1,11.1,1,11.1,5.9,3.11,10.6,6.6,119.5,,dagan-bruno-1,tulane,american
+322,Tavien St. Clair,Ohio State,Big Ten,2,5,7,71.4,52,1,14.3,1,14.3,7.4,3.86,10.4,26.0,152.4,,tavien-st-clair-1,ohio-state,big-ten
+323,DJ Riles,Georgia State,Sun Belt,12,1,1,100.0,50,1,100.0,0,0.0,50.0,70.00,50.0,4.2,850.0,,dj-riles-1,georgia-state,sun-belt
+324,Max Shikenjanski,Minnesota,Big Ten,2,3,3,100.0,50,0,0.0,0,0.0,16.7,16.67,16.7,25.0,240.0,,max-shikenjanski-1,minnesota,big-ten
+325,Joseph Williams,Colorado,Big 12,12,2,3,66.7,49,0,0.0,1,33.3,16.3,1.33,24.5,4.1,137.2,,joseph-williams-3,colorado,big-12
+326,Kahleil Jackson,Florida,SEC,12,1,1,100.0,48,0,0.0,0,0.0,48.0,48.00,48.0,4.0,503.2,,kahleil-jackson-1,florida,sec
+327,Robert McDaniel,San Jose State,MWC,1,6,13,46.2,48,0,0.0,0,0.0,3.7,3.69,8.0,48.0,77.2,,robert-mcdaniel-1,san-jose-state,mwc
+328,Dylan Drennan,Purdue,Big Ten,12,1,1,100.0,47,0,0.0,0,0.0,47.0,47.00,47.0,3.9,494.8,,dylan-drennan-1,purdue,big-ten
+329,Mike Mitchell Jr.,Stanford,ACC,4,7,10,70.0,46,0,0.0,0,0.0,4.6,4.60,6.6,11.5,108.6,,mike-mitchell-jr-1,stanford,acc
+330,Cole Geer,Virginia,ACC,3,3,7,42.9,45,1,14.3,0,0.0,6.4,9.29,15.0,15.0,144.0,,cole-geer-1,virginia,acc
+331,David Amador II,UTSA,American,12,1,2,50.0,44,1,50.0,0,0.0,22.0,32.00,44.0,3.7,399.8,,david-amador-ii-1,texas-san-antonio,american
+332,Nate Sheppard,Duke,ACC,12,3,3,100.0,44,1,33.3,0,0.0,14.7,21.33,14.7,3.7,333.2,,nate-sheppard-1,duke,acc
+333,Terry Walker III,Duke,ACC,2,2,4,50.0,44,0,0.0,0,0.0,11.0,11.00,22.0,22.0,142.4,,terry-walker-iii-1,duke,acc
+334,Davin Wydner,Louisville,ACC,4,4,5,80.0,42,1,20.0,0,0.0,8.4,12.40,10.5,10.5,216.6,,davin-wydner-1,louisville,acc
+335,Femi Babalola,Boston College,ACC,4,5,10,50.0,42,0,0.0,0,0.0,4.2,4.20,8.4,10.5,85.3,,femi-babalola-1,boston-college,acc
+336,Julian Dugger,Washington State,Pac-12,4,7,8,87.5,42,0,0.0,0,0.0,5.3,5.25,6.0,10.5,131.6,,julian-dugger-1,washington-state,pac-12
+337,Terrence Smith,Colorado State,Pac-12,12,2,4,50.0,42,0,0.0,1,25.0,10.5,-0.75,21.0,3.5,88.2,,terrence-smith-1,colorado-state,pac-12
+338,Jackson Harris,LSU,SEC,12,1,1,100.0,41,1,100.0,0,0.0,41.0,61.00,41.0,3.4,774.4,,jackson-harris-3,louisiana-state,sec
+339,Carson Boyd,Illinois,Big Ten,7,8,15,53.3,40,0,0.0,2,13.3,2.7,-3.33,5.0,5.7,49.1,,carson-boyd-1,illinois,big-ten
+340,Jakob Anderson,Rutgers,Big Ten,12,1,1,100.0,40,0,0.0,0,0.0,40.0,40.00,40.0,3.3,436.0,,jakob-anderson-1,rutgers,big-ten
+341,Rich Belin,Syracuse,ACC,6,3,5,60.0,40,0,0.0,0,0.0,8.0,8.00,13.3,6.7,127.2,,rich-belin-1,syracuse,acc
+342,Walter Moses,Toledo,MAC,2,1,1,100.0,40,1,100.0,0,0.0,40.0,60.00,40.0,20.0,766.0,,walter-moses-1,toledo,mac
+343,Cash Herrera,Boise State,Pac-12,2,1,1,100.0,39,0,0.0,0,0.0,39.0,39.00,39.0,19.5,427.6,,cash-herrera-1,boise-state,pac-12
+344,Colin Chase,Temple,American,12,2,4,50.0,39,1,25.0,0,0.0,9.8,14.75,19.5,3.3,214.4,,colin-chase-1,temple,american
+345,Riley Trujillo,Delaware,CUSA,1,1,3,33.3,38,0,0.0,0,0.0,12.7,12.67,38.0,38.0,139.7,,riley-trujillo-1,delaware,cusa
+346,Liam O'Brien,Cincinnati,Big 12,3,7,7,100.0,37,0,0.0,0,0.0,5.3,5.29,5.3,12.3,144.4,,liam-obrien-1,cincinnati,big-12
+347,Trey Burke,East Carolina,American,2,3,6,50.0,37,0,0.0,0,0.0,6.2,6.17,12.3,18.5,101.8,,trey-burke-1,east-carolina,american
+348,Bryant Wesco Jr.,Clemson,ACC,12,1,2,50.0,36,0,0.0,1,50.0,18.0,-4.50,36.0,3.0,101.2,,bryant-wesco-jr-1,clemson,acc
+349,Jett Thomalla,Alabama,SEC,1,3,5,60.0,36,1,20.0,0,0.0,7.2,11.20,12.0,36.0,186.5,,jett-thomalla-1,alabama,sec
+350,Jack Capaldi,Maryland,Big Ten,1,2,2,100.0,35,0,0.0,0,0.0,17.5,17.50,17.5,35.0,247.0,,jack-capaldi-1,maryland,big-ten
+351,Maguire Martin,Air Force,MWC,2,1,1,100.0,35,1,100.0,0,0.0,35.0,55.00,35.0,17.5,724.0,,maguire-martin-1,air-force,mwc
+352,Trey Drake,North Dakota State,MWC,2,3,4,75.0,35,0,0.0,0,0.0,8.8,8.75,11.7,17.5,148.5,,trey-drake-1,north-dakota-state,mwc
+353,Brady Palmer,Minnesota,Big Ten,1,4,6,66.7,34,0,0.0,0,0.0,5.7,5.67,8.5,34.0,114.3,,brady-palmer-1,minnesota,big-ten
+354,Kyler Kasper,BYU,Big 12,12,2,2,100.0,34,1,50.0,0,0.0,17.0,27.00,17.0,2.8,407.8,,kyler-kasper-1,brigham-young,big-12
+355,Rocco Marriott,UCF,Big 12,7,3,6,50.0,33,1,16.7,0,0.0,5.5,8.83,11.0,4.7,151.2,,rocco-marriott-1,central-florida,big-12
+356,Jason Dickerson,East Carolina,American,12,2,2,100.0,32,2,100.0,0,0.0,16.0,36.00,16.0,2.7,564.4,,jason-dickerson-2,east-carolina,american
+357,Marshaun Brown,Nevada,MWC,12,1,2,50.0,32,1,50.0,0,0.0,16.0,26.00,32.0,2.7,349.4,,marshaun-brown-1,nevada,mwc
+358,Taylor Bradshaw,Georgia Southern,Sun Belt,8,1,1,100.0,32,0,0.0,0,0.0,32.0,32.00,32.0,4.0,368.8,,taylor-bradshaw-1,georgia-southern,sun-belt
+359,Akili Smith Jr.,Oregon,Big Ten,1,2,4,50.0,31,0,0.0,0,0.0,7.8,7.75,15.5,31.0,115.1,,akili-smith-jr-1,oregon,big-ten
+360,Bryson Luter,Army,American,8,3,5,60.0,31,0,0.0,1,20.0,6.2,-2.80,10.3,3.9,72.1,,bryson-luter-1,army,american
+361,Dereon Coleman,Miami (FL),ACC,1,5,6,83.3,30,0,0.0,0,0.0,5.0,5.00,6.0,30.0,125.3,,dereon-coleman-1,miami-fl,acc
+362,Kevin Sperry,Florida State,ACC,5,5,7,71.4,30,1,14.3,0,0.0,4.3,7.14,6.0,6.0,154.6,,kevin-sperry-2,florida-state,acc
+363,Teitum Tuioti,Oregon,Big Ten,9,1,1,100.0,30,0,0.0,0,0.0,30.0,30.00,30.0,3.3,352.0,,teitum-tuioti-1,oregon,big-ten
+364,Christian Neptune,Auburn,SEC,11,2,2,100.0,29,2,100.0,0,0.0,14.5,34.50,14.5,2.6,551.8,,christian-neptune-1,auburn,sec
+365,Creed Whittemore,Utah,Big 12,13,1,1,100.0,29,0,0.0,0,0.0,29.0,29.00,29.0,2.2,343.6,,creed-whittemore-1,utah,big-12
+366,Da'Realyst Clark,Kent State,MAC,11,1,1,100.0,29,0,0.0,0,0.0,29.0,29.00,29.0,2.6,343.6,,darealyst-clark-1,kent-state,mac
+367,Luke Slater,Sacramento State,MAC,12,1,1,100.0,29,0,0.0,0,0.0,29.0,29.00,29.0,2.4,343.6,,luke-slater-1,sacramento-state,mac
+368,Mason Hayes,Air Force,MWC,12,1,1,100.0,29,1,100.0,0,0.0,29.0,49.00,29.0,2.4,673.6,,mason-hayes-1,air-force,mwc
+369,Teddy Jarrard,Notre Dame,Ind,2,2,2,100.0,29,0,0.0,0,0.0,14.5,14.50,14.5,14.5,221.8,,teddy-jarrard-1,notre-dame,independent
+370,Derek Eusebio,Arizona State,Big 12,10,1,1,100.0,28,0,0.0,0,0.0,28.0,28.00,28.0,2.8,335.2,,derek-eusebio-1,arizona-state,big-12
+371,Brady Davidson,Northern Illinois,MWC,1,4,6,66.7,27,0,0.0,0,0.0,4.5,4.50,6.8,27.0,104.5,,brady-davidson-1,northern-illinois,mwc
+372,Eelijah Singleton,Southern Mississippi,Sun Belt,11,1,2,50.0,27,0,0.0,1,50.0,13.5,-9.00,27.0,2.5,63.4,,eelijah-singleton-1,southern-mississippi,sun-belt
+373,Kamari Williams,West Virginia,Big 12,2,1,2,50.0,27,1,50.0,0,0.0,13.5,23.50,27.0,13.5,328.4,,kamari-williams-2,west-virginia,big-12
+374,Mark Wiepert,UTSA,American,6,1,1,100.0,27,0,0.0,0,0.0,27.0,27.00,27.0,4.5,326.8,,mark-wiepert-1,texas-san-antonio,american
+375,Ryan Staub,Tennessee,SEC,1,3,3,100.0,27,0,0.0,0,0.0,9.0,9.00,9.0,27.0,175.6,,ryan-staub-1,tennessee,sec
+376,Alex Taylor,Georgia Southern,Sun Belt,13,1,1,100.0,26,0,0.0,0,0.0,26.0,26.00,26.0,2.0,318.4,,alex-taylor-3,georgia-southern,sun-belt
+377,Mason Mini,California,ACC,12,1,2,50.0,26,0,0.0,1,50.0,13.0,-9.50,26.0,2.2,59.2,,mason-mini-1,california,acc
+378,Cooper Heimbach,Marshall,Sun Belt,12,1,1,100.0,25,0,0.0,0,0.0,25.0,25.00,25.0,2.1,310.0,,cooper-heimbach-1,marshall,sun-belt
+379,Grant Lawless,Wake Forest,ACC,1,2,2,100.0,25,0,0.0,0,0.0,12.5,12.50,12.5,25.0,205.0,,grant-lawless-1,wake-forest,acc
+380,Ty Clark,Wake Forest,ACC,11,1,1,100.0,25,0,0.0,0,0.0,25.0,25.00,25.0,2.3,310.0,,ty-clark-1,wake-forest,acc
+381,Briggs Cherry,Louisville,ACC,1,2,2,100.0,24,0,0.0,0,0.0,12.0,12.00,12.0,24.0,200.8,,briggs-cherry-1,louisville,acc
+382,Lucian Anderson III,South Carolina,SEC,2,2,2,100.0,24,0,0.0,0,0.0,12.0,12.00,12.0,12.0,200.8,,lucian-anderson-iii-1,south-carolina,sec
+383,Nate Rogers,UAB,American,10,2,5,40.0,24,0,0.0,0,0.0,4.8,4.80,12.0,2.4,80.3,,nate-rogers-1,alabama-birmingham,american
+384,Graham Knowles,Georgia Tech,ACC,3,3,12,25.0,23,0,0.0,0,0.0,1.9,1.92,7.7,7.7,41.1,,graham-knowles-1,georgia-tech,acc
+385,Braesen Leon,UTEP,MWC,2,1,1,100.0,22,0,0.0,0,0.0,22.0,22.00,22.0,11.0,284.8,,braesen-leon-1,texas-el-paso,mwc
+386,Jaylen White,Charlotte,American,7,4,8,50.0,22,0,0.0,0,0.0,2.8,2.75,5.5,3.1,73.1,,jaylen-white-1,charlotte,american
+387,Miles O'Neil,North Carolina,ACC,1,3,6,50.0,22,0,0.0,0,0.0,3.7,3.67,7.3,22.0,80.8,,miles-oneil-1,north-carolina,acc
+388,Jordan Malau’ulu,Fresno State,Pac-12,12,1,1,100.0,21,0,0.0,0,0.0,21.0,21.00,21.0,1.8,276.4,,jordan-malauulu-1,fresno-state,pac-12
+389,Khamoni Robinson,Toledo,MAC,4,2,6,33.3,21,0,0.0,1,16.7,3.5,-4.00,10.5,5.3,29.4,,khamoni-robinson-1,toledo,mac
+390,Madden Iamaleava,UCLA,Big Ten,6,3,9,33.3,21,0,0.0,0,0.0,2.3,2.33,7.0,3.5,52.9,,madden-iamaleava-1,ucla,big-ten
+391,Tre Guerra,Coastal Carolina,Sun Belt,4,4,11,36.4,21,0,0.0,1,9.1,1.9,-2.18,5.3,5.3,34.2,,tre-guerra-1,coastal-carolina,sun-belt
+392,Braylon Staley,Tennessee,SEC,12,1,1,100.0,20,0,0.0,0,0.0,20.0,20.00,20.0,1.7,268.0,,braylon-staley-1,tennessee,sec
+393,Cooper DiLeva,San Diego State,Pac-12,13,1,1,100.0,20,1,100.0,0,0.0,20.0,40.00,20.0,1.5,598.0,,cooper-dileva-1,san-diego-state,pac-12
+394,Gavin Nuckolls,Georgia State,Sun Belt,1,3,3,100.0,20,0,0.0,0,0.0,6.7,6.67,6.7,20.0,156.0,,gavin-nuckolls-1,georgia-state,sun-belt
+395,Jalen Macon,Northern Illinois,MWC,6,5,13,38.5,20,0,0.0,1,7.7,1.5,-1.92,4.0,3.3,36.0,,jalen-macon-1,northern-illinois,mwc
+396,Josh Johnson,Air Force,MWC,6,2,8,25.0,20,0,0.0,0,0.0,2.5,2.50,10.0,3.3,46.0,,josh-johnson-10,air-force,mwc
+397,Malachi Henry,Cincinnati,Big 12,10,2,2,100.0,20,1,50.0,0,0.0,10.0,20.00,10.0,2.0,349.0,,malachi-henry-1,cincinnati,big-12
+398,TJ Pride,New Mexico State,CUSA,12,1,1,100.0,20,0,0.0,0,0.0,20.0,20.00,20.0,1.7,268.0,,tj-pride-1,new-mexico-state,cusa
+399,Tommy Ulatowski,Appalachian State,Sun Belt,1,4,5,80.0,20,0,0.0,0,0.0,4.0,4.00,5.0,20.0,113.6,,tommy-ulatowski-1,appalachian-state,sun-belt
+400,Carson Gulker,Michigan State,Big Ten,10,1,1,100.0,19,0,0.0,0,0.0,19.0,19.00,19.0,1.9,259.6,,carson-gulker-1,michigan-state,big-ten
+401,Dylone Brooks,Louisiana Tech,Sun Belt,10,1,1,100.0,19,0,0.0,0,0.0,19.0,19.00,19.0,1.9,259.6,,dylone-brooks-1,louisiana-tech,sun-belt
+402,Edward Griffin,Baylor,Big 12,1,2,6,33.3,19,0,0.0,1,16.7,3.2,-4.33,9.5,19.0,26.6,,edward-griffin-1,baylor,big-12
+403,JoJo Stone,Florida International,CUSA,12,1,1,100.0,19,1,100.0,0,0.0,19.0,39.00,19.0,1.6,589.6,,jojo-stone-1,florida-international,cusa
+404,Jordan Magwood,Florida Atlantic,American,5,2,6,33.3,19,0,0.0,0,0.0,3.2,3.17,9.5,3.8,59.9,,jordan-magwood-1,florida-atlantic,american
+405,Tate Nagy,Kansas,Big 12,11,1,2,50.0,19,0,0.0,0,0.0,9.5,9.50,19.0,1.7,129.8,,tate-nagy-1,kansas,big-12
+406,TJ Stanley,Georgia State,Sun Belt,2,2,3,66.7,19,0,0.0,0,0.0,6.3,6.33,9.5,9.5,119.9,,tj-stanley-1,georgia-state,sun-belt
+407,Luke Reynolds,Virginia Tech,ACC,12,2,2,100.0,18,0,0.0,0,0.0,9.0,9.00,9.0,1.5,175.6,,luke-reynolds-1,virginia-tech,acc
+408,Nick Evers,Missouri,SEC,1,1,2,50.0,18,0,0.0,0,0.0,9.0,9.00,18.0,18.0,125.6,,nick-evers-1,missouri,sec
+409,Sam West,Mississippi State,SEC,12,1,1,100.0,18,1,100.0,0,0.0,18.0,38.00,18.0,1.5,581.2,,sam-west-1,mississippi-state,sec
+410,Whit Muschamp,Vanderbilt,SEC,2,2,2,100.0,18,0,0.0,0,0.0,9.0,9.00,9.0,9.0,175.6,,whit-muschamp-1,vanderbilt,sec
+411,Hezekiah Millender,Georgia,SEC,2,1,1,100.0,17,0,0.0,0,0.0,17.0,17.00,17.0,8.5,242.8,,hezekiah-millender-1,georgia,sec
+412,Joshua Brantley,Louisiana Tech,Sun Belt,4,1,1,100.0,16,1,100.0,0,0.0,16.0,36.00,16.0,4.0,564.4,,joshua-brantley-1,louisiana-tech,sun-belt
+413,Tanner Vibabul,James Madison,Sun Belt,1,1,1,100.0,16,0,0.0,0,0.0,16.0,16.00,16.0,16.0,234.4,,tanner-vibabul-1,james-madison,sun-belt
+414,Bryson Graves,Delaware,CUSA,12,1,1,100.0,15,1,100.0,0,0.0,15.0,35.00,15.0,1.3,556.0,,bryson-graves-1,delaware,cusa
+415,Scoop Smith,Miami (OH),MAC,12,1,2,50.0,15,1,50.0,0,0.0,7.5,17.50,15.0,1.3,278.0,,scoop-smith-1,miami-oh,mac
+416,Treyson Bourguet,BYU,Big 12,3,1,3,33.3,15,0,0.0,1,33.3,5.0,-10.00,15.0,5.0,8.7,,treyson-bourguet-1,brigham-young,big-12
+417,Easton Messer,Florida Atlantic,American,12,1,3,33.3,14,1,33.3,0,0.0,4.7,11.33,14.0,1.2,182.5,,easton-messer-1,florida-atlantic,american
+418,Jamill Williams,Jacksonville State,CUSA,13,1,1,100.0,14,0,0.0,0,0.0,14.0,14.00,14.0,1.1,217.6,,jamill-williams-1,jacksonville-state,cusa
+419,Ethan Washington,Army,American,2,2,2,100.0,13,0,0.0,0,0.0,6.5,6.50,6.5,6.5,154.6,,ethan-washington-2,army,american
+420,Eugene Hilton Jr.,Wisconsin,Big Ten,12,1,1,100.0,13,1,100.0,0,0.0,13.0,33.00,13.0,1.1,539.2,,eugene-hilton-jr-1,wisconsin,big-ten
+421,Jimmy Sullivan,Iowa,Big Ten,2,2,4,50.0,13,0,0.0,0,0.0,3.3,3.25,6.5,6.5,77.3,,jimmy-sullivan-2,iowa,big-ten
+422,Nathan Tiyce,Penn State,Big Ten,12,1,1,100.0,13,0,0.0,0,0.0,13.0,13.00,13.0,1.1,209.2,,nathan-tiyce-1,penn-state,big-ten
+423,Dusty Zimmer,Southern Mississippi,Sun Belt,12,1,1,100.0,12,0,0.0,0,0.0,12.0,12.00,12.0,1.0,200.8,,dusty-zimmer-1,southern-mississippi,sun-belt
+424,Edward Phillipson,Massachusetts,MAC,12,1,1,100.0,12,0,0.0,0,0.0,12.0,12.00,12.0,1.0,200.8,,edward-phillipson-1,massachusetts,mac
+425,Jimmy Gregg,Syracuse,ACC,12,1,1,100.0,12,0,0.0,0,0.0,12.0,12.00,12.0,1.0,200.8,,jimmy-gregg-1,syracuse,acc
+426,Skyler Williams,Kennesaw State,CUSA,5,2,4,50.0,12,0,0.0,1,25.0,3.0,-8.25,6.0,2.4,25.2,,skyler-williams-1,kennesaw-state,cusa
+427,Hamish Adams,Sacramento State,MAC,12,1,1,100.0,11,0,0.0,0,0.0,11.0,11.00,11.0,0.9,192.4,,hamish-adams-1,sacramento-state,mac
+428,Jarvse Dickerson,UTSA,American,12,1,1,100.0,11,0,0.0,0,0.0,11.0,11.00,11.0,0.9,192.4,,jarvse-dickerson-1,texas-san-antonio,american
+429,Brodie McWhorter,Mississippi State,SEC,2,1,1,100.0,10,0,0.0,0,0.0,10.0,10.00,10.0,5.0,184.0,,brodie-mcwhorter-1,mississippi-state,sec
+430,Dorian Patterson,New Mexico,MWC,9,1,1,100.0,10,0,0.0,0,0.0,10.0,10.00,10.0,1.1,184.0,,dorian-patterson-1,new-mexico,mwc
+431,Jamari Johnson,Oregon,Big Ten,10,1,1,100.0,10,1,100.0,0,0.0,10.0,30.00,10.0,1.0,514.0,,jamari-johnson-1,oregon,big-ten
+432,Javarius Green,Boston College,ACC,12,1,1,100.0,10,0,0.0,0,0.0,10.0,10.00,10.0,0.8,184.0,,javarius-green-1,boston-college,acc
+433,Mason Atkins,Ball State,MAC,1,1,1,100.0,10,0,0.0,0,0.0,10.0,10.00,10.0,10.0,184.0,,mason-atkins-1,ball-state,mac
+434,Oran Singleton,Tulsa,American,12,1,3,33.3,10,1,33.3,0,0.0,3.3,10.00,10.0,0.8,171.3,,oran-singleton-1,tulsa,american
+435,Tyler Cherry,Indiana,Big Ten,1,1,3,33.3,10,0,0.0,0,0.0,3.3,3.33,10.0,10.0,61.3,,tyler-cherry-1,indiana,big-ten
+436,Bert Emanuel Jr.,San Diego State,Pac-12,9,2,2,100.0,9,2,100.0,0,0.0,4.5,24.50,4.5,1.0,467.8,,bert-emanuel-jr-1,san-diego-state,pac-12
+437,Cardae Mack,Arizona State,Big 12,12,2,3,66.7,9,1,33.3,0,0.0,3.0,9.67,4.5,0.8,201.9,,cardae-mack-1,arizona-state,big-12
+438,Samaj Jones,Cincinnati,Big 12,4,2,2,100.0,9,0,0.0,0,0.0,4.5,4.50,4.5,2.3,137.8,,samaj-jones-1,cincinnati,big-12
+439,Charlie Fiser,SMU,ACC,2,1,2,50.0,8,0,0.0,0,0.0,4.0,4.00,8.0,4.0,83.6,,charlie-fiser-1,southern-methodist,acc
+440,Connor Barry,Penn State,Big Ten,2,2,2,100.0,8,0,0.0,0,0.0,4.0,4.00,4.0,4.0,133.6,,connor-barry-1,penn-state,big-ten
+441,Jaden Smith,UTEP,MWC,12,1,1,100.0,8,0,0.0,0,0.0,8.0,8.00,8.0,0.7,167.2,,jaden-smith-4,texas-el-paso,mwc
+442,Joe Jackson,Kansas State,Big 12,12,2,2,100.0,8,0,0.0,0,0.0,4.0,4.00,4.0,0.7,133.6,,joe-jackson-4,kansas-state,big-12
+443,"Bart Edmiston, Jr.",Wyoming,MWC,12,1,1,100.0,7,0,0.0,0,0.0,7.0,7.00,7.0,0.6,158.8,,bart-edmiston-jr-1,wyoming,mwc
+444,Brandon Tennison,UTSA,American,3,1,4,25.0,7,0,0.0,0,0.0,1.8,1.75,7.0,2.3,39.7,,brandon-tennison-1,texas-san-antonio,american
+445,Carter Lewis,Jacksonville State,CUSA,5,1,1,100.0,7,0,0.0,0,0.0,7.0,7.00,7.0,1.4,158.8,,carter-lewis-1,jacksonville-state,cusa
+446,Elijah Leonard,Missouri State,CUSA,1,1,1,100.0,7,0,0.0,0,0.0,7.0,7.00,7.0,7.0,158.8,,elijah-leonard-1,missouri-state,cusa
+447,Gracen Harris,Mississippi State,SEC,9,1,1,100.0,7,1,100.0,0,0.0,7.0,27.00,7.0,0.8,488.8,,gracen-harris-1,mississippi-state,sec
+448,Reeve Slone,Nevada,MWC,4,2,6,33.3,7,0,0.0,2,33.3,1.2,-13.83,3.5,1.8,-23.5,,reeve-slone-1,nevada,mwc
+449,Tama Uiliata,Hawaii,MWC,12,1,2,50.0,7,1,50.0,0,0.0,3.5,13.50,7.0,0.6,244.4,,tama-uiliata-1,hawaii,mwc
+450,Ethan Vasko,Liberty,CUSA,12,1,3,33.3,6,1,33.3,0,0.0,2.0,8.67,6.0,0.5,160.1,,ethan-vasko-1,liberty,cusa
+451,Jeremiah Daoud,Florida Atlantic,American,1,1,4,25.0,6,0,0.0,0,0.0,1.5,1.50,6.0,6.0,37.6,,jeremiah-daoud-1,florida-atlantic,american
+452,Kaleb Annett,UCF,Big 12,2,2,3,66.7,6,0,0.0,0,0.0,2.0,2.00,3.0,3.0,83.5,,kaleb-annett-1,central-florida,big-12
+453,Kyson Brown,Arizona State,Big 12,12,1,1,100.0,6,0,0.0,0,0.0,6.0,6.00,6.0,0.5,150.4,,kyson-brown-1,arizona-state,big-12
+454,Whitt Newbauer,Oklahoma,SEC,1,1,1,100.0,6,0,0.0,0,0.0,6.0,6.00,6.0,6.0,150.4,,whitt-newbauer-1,oklahoma,sec
+455,Brady Jones,Oregon State,Pac-12,4,1,3,33.3,5,0,0.0,0,0.0,1.7,1.67,5.0,1.3,47.3,,brady-jones-3,oregon-state,pac-12
+456,Cole Leinart,SMU,ACC,1,1,1,100.0,5,0,0.0,0,0.0,5.0,5.00,5.0,5.0,142.0,,cole-leinart-1,southern-methodist,acc
+457,Joshisa Trader,North Carolina State,ACC,10,2,2,100.0,5,0,0.0,0,0.0,2.5,2.50,2.5,0.5,121.0,,joshisa-trader-1,north-carolina-state,acc
+458,Wyatt Young,Oklahoma State,Big 12,12,1,1,100.0,5,1,100.0,0,0.0,5.0,25.00,5.0,0.4,472.0,,wyatt-young-2,oklahoma-state,big-12
+459,AJ Newberry,Oregon State,Pac-12,12,1,1,100.0,4,1,100.0,0,0.0,4.0,24.00,4.0,0.3,463.6,,aj-newberry-1,oregon-state,pac-12
+460,Cameron Flowers,Western Kentucky,CUSA,12,1,1,100.0,4,0,0.0,0,0.0,4.0,4.00,4.0,0.3,133.6,,cameron-flowers-1,western-kentucky,cusa
+461,Bodey Weaver,UTEP,MWC,3,1,1,100.0,3,0,0.0,0,0.0,3.0,3.00,3.0,1.0,125.2,,bodey-weaver-1,texas-el-paso,mwc
+462,Caleb McMickle,Western Kentucky,CUSA,3,1,2,50.0,3,0,0.0,0,0.0,1.5,1.50,3.0,1.0,62.6,,caleb-mcmickle-1,western-kentucky,cusa
+463,Jackson Bradley,Louisiana Tech,Sun Belt,2,2,5,40.0,3,0,0.0,1,20.0,0.6,-8.40,1.5,1.5,5.0,,jackson-bradley-1,louisiana-tech,sun-belt
+464,Jmariyae Robinson,Missouri State,CUSA,11,1,1,100.0,3,0,0.0,0,0.0,3.0,3.00,3.0,0.3,125.2,,jmariyae-robinson-1,missouri-state,cusa
+465,Markell Holman,Wyoming,MWC,12,1,1,100.0,3,1,100.0,0,0.0,3.0,23.00,3.0,0.3,455.2,,markell-holman-1,wyoming,mwc
+466,Jackson Verdugo,Florida International,CUSA,12,1,1,100.0,2,0,0.0,0,0.0,2.0,2.00,2.0,0.2,116.8,,jackson-verdugo-1,florida-international,cusa
+467,Sergio Snider,Louisiana Tech,Sun Belt,12,1,1,100.0,2,0,0.0,0,0.0,2.0,2.00,2.0,0.2,116.8,,sergio-snider-1,louisiana-tech,sun-belt
+468,Anthony Woods,UCLA,Big Ten,12,1,1,100.0,1,1,100.0,0,0.0,1.0,21.00,1.0,0.1,438.4,,anthony-woods-1,ucla,big-ten
+469,Micah Ford,Stanford,ACC,12,1,1,100.0,1,1,100.0,0,0.0,1.0,21.00,1.0,0.1,438.4,,micah-ford-1,stanford,acc
+470,Alex Honig,Northwestern,Big Ten,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,alex-honig-1,northwestern,big-ten
+471,Angus Davies,California,ACC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,angus-davies-1,california,acc
+472,Bowe Bentley,Oklahoma,SEC,1,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,bowe-bentley-1,oklahoma,sec
+473,Brandon Rose,Utah,Big 12,2,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,brandon-rose-1,utah,big-12
+474,Brennan Ridley,Bowling Green,MAC,12,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,brennan-ridley-1,bowling-green-state,mac
+475,Brock Bradley,Clemson,ACC,1,1,1,100.0,0,0,0.0,0,0.0,0.0,0.00,0.0,0.0,100.0,,brock-bradley-1,clemson,acc
+476,Brooks Moore,Tulane,American,3,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,brooks-moore-1,tulane,american
+477,Bryson Rodgers,South Florida,American,11,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,bryson-rodgers-1,south-florida,american
+478,Callum Wither,Kentucky,SEC,2,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,callum-wither-1,kentucky,sec
+479,Calvin Russell III,Syracuse,ACC,9,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,calvin-russell-iii-1,syracuse,acc
+480,Carson Clark,San Jose State,MWC,13,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,carson-clark-1,san-jose-state,mwc
+481,Carter Nelson,Nebraska,Big Ten,9,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,carter-nelson-1,nebraska,big-ten
+482,Charlie Mirer,Stanford,ACC,2,0,2,0.0,0,0,0.0,1,50.0,0.0,-22.50,,0.0,-100.0,,charlie-mirer-1,stanford,acc
+483,Chris Denson,Clemson,ACC,9,0,2,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,chris-denson-1,clemson,acc
+484,Coy Eakin,Texas Tech,Big 12,11,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,coy-eakin-1,texas-tech,big-12
+485,Damarion Witten,Miami (OH),MAC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,damarion-witten-1,miami-oh,mac
+486,Davis Bryson,Kennesaw State,CUSA,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,davis-bryson-1,kennesaw-state,cusa
+487,Deondre Johnson,Jacksonville State,CUSA,13,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,deondre-johnson-2,jacksonville-state,cusa
+488,Donovan Olugbode,Missouri,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,donovan-olugbode-1,missouri,sec
+489,Drew Miller,Georgia,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,drew-miller-4,georgia,sec
+490,Ed Small,Texas Christian,Big 12,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,ed-small-2,texas-christian,big-12
+491,Egypt Nelson,Western Michigan,MAC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,egypt-nelson-1,western-michigan,mac
+492,Eli Finley,Louisiana Tech,Sun Belt,13,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,eli-finley-1,louisiana-tech,sun-belt
+493,Eugene Wilson III,LSU,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,eugene-wilson-iii-1,louisiana-state,sec
+494,Evan Crenshaw,Troy,Sun Belt,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,evan-crenshaw-1,troy,sun-belt
+495,Evan Stewart,Oregon,Big Ten,10,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,evan-stewart-2,oregon,big-ten
+496,Jackson Harper,Colorado State,Pac-12,11,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,jackson-harper-1,colorado-state,pac-12
+497,Jacob Ulrich,Oklahoma,SEC,12,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,jacob-ulrich-1,oklahoma,sec
+498,Ja'Corian Norris,Louisiana,Sun Belt,10,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,jacorian-norris-1,louisiana-lafayette,sun-belt
+499,James Laubstein,New Mexico,MWC,6,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,james-laubstein-1,new-mexico,mwc
+500,Javon Tracy,Minnesota,Big Ten,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,javon-tracy-1,minnesota,big-ten
+501,Jordan Clark,Rice,American,11,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,jordan-clark-2,rice,american
+502,Jordan Gant,Akron,MAC,12,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,jordan-gant-1,akron,mac
+503,Joshua Porter,South Florida,American,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,joshua-porter-1,south-florida,american
+504,Kade Reynoldson,Duke,ACC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,kade-reynoldson-1,duke,acc
+505,Kam Davis,Liberty,CUSA,13,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,kam-davis-1,liberty,cusa
+506,Kemper Hodges,Air Force,MWC,11,0,3,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,kemper-hodges-1,air-force,mwc
+507,Kirk Francis,Texas Tech,Big 12,2,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,kirk-francis-1,texas-tech,big-12
+508,Landon Graves,Louisiana-Monroe,Sun Belt,6,0,3,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,landon-graves-1,louisiana-monroe,sun-belt
+509,Liam Thorpe,Stanford,ACC,11,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,liam-thorpe-1,stanford,acc
+510,Luke Hasz,Ole Miss,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,luke-hasz-1,mississippi,sec
+511,Magnus Haines,Ohio,MAC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,magnus-haines-1,ohio,mac
+512,Matt Byrnes,Nevada-Las Vegas,MWC,12,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,matt-byrnes-1,nevada-las-vegas,mwc
+513,Max Tulen,Tulsa,American,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,max-tulen-1,tulsa,american
+514,Nick McLarty,Arizona State,Big 12,11,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,nick-mclarty-1,arizona-state,big-12
+515,Owen Sweeney,Marshall,Sun Belt,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,owen-sweeney-1,marshall,sun-belt
+516,Peter Costelli,Middle Tennessee State,CUSA,4,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,peter-costelli-1,middle-tennessee-state,cusa
+517,Samari Howard,Army,American,11,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,samari-howard-1,army,american
+518,Semaj Beals,Akron,MAC,4,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,semaj-beals-1,akron,mac
+519,Semaj Morgan,UCLA,Big Ten,12,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,semaj-morgan-1,ucla,big-ten
+520,Taeo Todd,Georgia Southern,Sun Belt,13,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,taeo-todd-1,georgia-southern,sun-belt
+521,Tama Amisone,San Jose State,MWC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,tama-amisone-1,san-jose-state,mwc
+522,Terrell Washington Jr.,New Mexico State,CUSA,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,terrell-washington-jr-1,new-mexico-state,cusa
+523,Traylon Ray,Ole Miss,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,traylon-ray-1,mississippi,sec
+524,Tucker Cusano,Texas State,Pac-12,11,0,1,0.0,0,0,0.0,1,100.0,0.0,-45.00,,0.0,-200.0,,tucker-cusano-1,texas-state,pac-12
+525,Tyler Ebel,Vanderbilt,SEC,12,0,1,0.0,0,0,0.0,0,0.0,0.0,0.00,,0.0,0.0,,tyler-ebel-1,vanderbilt,sec
+526,Cameron Seldon,South Florida,American,11,1,1,100.0,-1,0,0.0,0,0.0,-1.0,-1.00,-1.0,-0.1,91.6,,cameron-seldon-1,south-florida,american
+527,Daniel Kaelin,Nebraska,Big Ten,1,1,2,50.0,-1,0,0.0,0,0.0,-0.5,-0.50,-1.0,-1.0,45.8,,daniel-kaelin-1,nebraska,big-ten
+528,Deante Ruffin,Kent State,MAC,1,1,3,33.3,-1,0,0.0,0,0.0,-0.3,-0.33,-1.0,-1.0,30.5,,deante-ruffin-1,kent-state,mac
+529,Ryan Zimmerman,Louisville,ACC,12,1,1,100.0,-1,0,0.0,0,0.0,-1.0,-1.00,-1.0,-0.1,91.6,,ryan-zimmerman-2,louisville,acc
+530,Kyler Pearson,East Carolina,American,11,1,1,100.0,-2,0,0.0,0,0.0,-2.0,-2.00,-2.0,-0.2,83.2,,kyler-pearson-1,east-carolina,american
+531,Zachary Waters,Florida International,CUSA,1,1,2,50.0,-4,0,0.0,0,0.0,-2.0,-2.00,-4.0,-4.0,33.2,,zachary-waters-1,florida-international,cusa
+532,Grayson Wilson,Boston College,ACC,4,3,8,37.5,-5,0,0.0,1,12.5,-0.6,-6.25,-1.7,-1.3,7.3,,grayson-wilson-1,boston-college,acc
+533,Monte Harrison,Arkansas,SEC,12,1,1,100.0,-5,0,0.0,0,0.0,-5.0,-5.00,-5.0,-0.4,58.0,,monte-harrison-1,arkansas,sec
+534,J'Koby Williams,Texas Tech,Big 12,13,1,1,100.0,-6,0,0.0,0,0.0,-6.0,-6.00,-6.0,-0.5,49.6,,jkoby-williams-1,texas-tech,big-12
+535,Jordan Napier,San Diego State,Pac-12,13,1,1,100.0,-11,0,0.0,0,0.0,-11.0,-11.00,-11.0,-0.8,7.6,,jordan-napier-1,san-diego-state,pac-12
+,League Average,,,,,,62.6,,,5.3,,2.3,7.5,7.47,11.9,87.4,138.1,,,,

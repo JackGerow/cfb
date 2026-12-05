@@ -1,0 +1,903 @@
+Rk,Wk,Date,Time,Day,Winner,Winner Pts,game_location,Loser,Loser Pts,Notes,Winner-additional,Loser-additional
+1,1,"Aug 29, 2026",6:30 PM,Sat,Eastern Michigan,28,,Sacramento State,17,,eastern-michigan,sacramento-state
+2,1,"Aug 29, 2026",7:00 PM,Sat,Florida State,34,,New Mexico State,17,,florida-state,new-mexico-state
+3,1,"Aug 29, 2026",10:00 PM,Sat,Memphis,27,@,Nevada-Las Vegas,21,,memphis,nevada-las-vegas
+4,1,"Aug 29, 2026",12:00 PM,Sat,North Carolina,15,N,Texas Christian,10,,north-carolina,texas-christian
+5,1,"Aug 29, 2026",5:30 PM,Sat,North Dakota State,33,,Jacksonville State,7,,north-dakota-state,jacksonville-state
+6,1,"Aug 29, 2026",3:00 PM,Sat,(14) Southern California,42,,San Jose State,26,,southern-california,san-jose-state
+7,1,"Aug 29, 2026",7:00 PM,Sat,Stanford,37,,Hawaii,27,,stanford,hawaii
+8,1,"Aug 29, 2026",3:30 PM,Sat,Virginia,34,,North Carolina State,8,,virginia,north-carolina-state
+9,2,"Sep 3, 2026",7:00 PM,Thu,Buffalo,21,,Albany,17,,buffalo,
+10,2,"Sep 3, 2026",7:00 PM,Thu,Central Florida,73,,Bethune-Cookman,6,,central-florida,
+11,2,"Sep 3, 2026",8:00 PM,Thu,Colorado,14,@,Georgia Tech,13,,colorado,georgia-tech
+12,2,"Sep 3, 2026",7:00 PM,Thu,Delaware,42,,Merrimack,7,,delaware,
+13,2,"Sep 3, 2026",9:00 PM,Thu,Illinois,42,,Alabama-Birmingham,23,,illinois,alabama-birmingham
+14,2,"Sep 3, 2026",7:00 PM,Thu,Kennesaw State,47,,West Georgia,0,,kennesaw-state,
+15,2,"Sep 3, 2026",6:00 PM,Thu,Massachusetts,37,@,Rutgers,21,,massachusetts,rutgers
+16,2,"Sep 3, 2026",8:00 PM,Thu,Minnesota,59,,Eastern Illinois,7,,minnesota,
+17,2,"Sep 3, 2026",8:00 PM,Thu,(25) Missouri,54,,Arkansas-Pine Bluff,14,,missouri,
+18,2,"Sep 3, 2026",9:00 PM,Thu,(21) Utah,66,,Idaho,14,,utah,
+19,2,"Sep 3, 2026",7:00 PM,Thu,Wake Forest,38,,Akron,16,,wake-forest,akron
+20,2,"Sep 4, 2026",7:00 PM,Fri,Georgia State,59,,North Carolina A&T,10,,georgia-state,
+21,2,"Sep 4, 2026",8:00 PM,Fri,Kansas,51,,Long Island,6,,kansas,
+22,2,"Sep 4, 2026",9:00 PM,Fri,(7) Miami (FL),45,@,Stanford,6,,miami-fl,stanford
+23,2,"Sep 4, 2026",8:00 PM,Fri,Michigan State,30,,Toledo,20,,michigan-state,toledo
+24,2,"Sep 4, 2026",8:00 PM,Fri,(10) Oklahoma,51,,Texas-El Paso,0,,oklahoma,texas-el-paso
+25,2,"Sep 4, 2026",7:00 PM,Fri,Purdue,44,,Indiana State,19,,purdue,
+26,2,"Sep 4, 2026",6:30 PM,Fri,San Jose State,27,@,Eastern Michigan,21,,san-jose-state,eastern-michigan
+27,2,"Sep 4, 2026",9:00 PM,Fri,(14) Southern California,39,,Fresno State,0,,southern-california,fresno-state
+28,2,"Sep 5, 2026",1:00 PM,Sat,Air Force,34,,Duquesne,0,,air-force,
+29,2,"Sep 5, 2026",12:00 PM,Sat,(13) Alabama,48,,East Carolina,10,,alabama,east-carolina
+30,2,"Sep 5, 2026",3:30 PM,Sat,Appalachian State,55,,Maine,3,,appalachian-state,
+31,2,"Sep 5, 2026",9:30 PM,Sat,Arizona,35,,Northern Arizona,7,,arizona,
+32,2,"Sep 5, 2026",9:00 PM,Sat,Arizona State,70,,Morgan State,7,,arizona-state,
+33,2,"Sep 5, 2026",4:15 PM,Sat,Arkansas,31,,North Alabama,14,,arkansas,
+34,2,"Sep 5, 2026",12:00 PM,Sat,Army,59,,Bryant,3,,army,
+35,2,"Sep 5, 2026",3:30 PM,Sat,Auburn,17,N,Baylor,16,,auburn,baylor
+36,2,"Sep 5, 2026",8:00 PM,Sat,(14) Brigham Young,63,,Utah Tech,7,,brigham-young,
+37,2,"Sep 5, 2026",3:30 PM,Sat,Cincinnati,34,,Boston College,15,,cincinnati,boston-college
+38,2,"Sep 5, 2026",3:30 PM,Sat,Citadel,43,@,Charlotte,41,,,charlotte
+39,2,"Sep 5, 2026",6:00 PM,Sat,Colorado State,35,,Wyoming,13,,colorado-state,wyoming
+40,2,"Sep 5, 2026",12:00 PM,Sat,Connecticut,56,,Lafayette,7,,connecticut,
+41,2,"Sep 5, 2026",3:30 PM,Sat,Duke,17,,Tulane,3,,duke,tulane
+42,2,"Sep 5, 2026",7:45 PM,Sat,Florida,66,,Florida Atlantic,21,,florida,florida-atlantic
+43,2,"Sep 5, 2026",3:00 PM,Sat,(3) Georgia,63,,Tennessee State,3,,georgia,
+44,2,"Sep 5, 2026",7:00 PM,Sat,Georgia Southern,31,,Charleston Southern,0,,georgia-southern,
+45,2,"Sep 5, 2026",12:00 PM,Sat,(23) Houston,33,,Oregon State,20,,houston,oregon-state
+46,2,"Sep 5, 2026",7:00 PM,Sat,Idaho State,29,@,Utah State,17,,,utah-state
+47,2,"Sep 5, 2026",12:00 PM,Sat,(6) Indiana,52,,North Texas,16,,indiana,north-texas
+48,2,"Sep 5, 2026",4:16 PM,Sat,(22) Iowa,40,,Northern Illinois,0,,iowa,northern-illinois
+49,2,"Sep 5, 2026",1:00 PM,Sat,Iowa State,38,,Southeast Missouri State,10,,iowa-state,
+50,2,"Sep 5, 2026",6:00 PM,Sat,Jacksonville State,49,,Eastern Kentucky,7,,jacksonville-state,
+51,2,"Sep 5, 2026",12:00 PM,Sat,James Madison,20,,Liberty,13,,james-madison,liberty
+52,2,"Sep 5, 2026",7:00 PM,Sat,Kansas State,71,,Nicholls State,3,,kansas-state,
+53,2,"Sep 5, 2026",1:00 PM,Sat,Kentucky,45,,Youngstown State,13,,kentucky,
+54,2,"Sep 5, 2026",8:00 PM,Sat,Louisiana,38,,Lamar,7,,louisiana-lafayette,
+55,2,"Sep 5, 2026",7:30 PM,Sat,(11) Louisiana State,51,,Clemson,10,,louisiana-state,clemson
+56,2,"Sep 5, 2026",7:30 PM,Sat,Louisiana Tech,80,,Northwestern State,6,,louisiana-tech,
+57,2,"Sep 5, 2026",8:00 PM,Sat,Maryland,62,,Hampton,0,,maryland,
+58,2,"Sep 5, 2026",7:00 PM,Sat,Memphis,42,,Arkansas State,24,,memphis,arkansas-state
+59,2,"Sep 5, 2026",7:30 PM,Sat,(16) Michigan,13,,Western Michigan,12,,michigan,western-michigan
+60,2,"Sep 5, 2026",7:00 PM,Sat,Middle Tennessee State,38,,Murray State,14,,middle-tennessee-state,
+61,2,"Sep 5, 2026",7:30 PM,Sat,Mississippi State,62,,Louisiana-Monroe,13,,mississippi-state,louisiana-monroe
+62,2,"Sep 5, 2026",3:30 PM,Sat,Navy,42,,Towson,15,,navy,
+63,2,"Sep 5, 2026",12:00 PM,Sat,Nebraska,49,,Ohio,21,,nebraska,ohio
+64,2,"Sep 5, 2026",10:30 PM,Sat,Nevada,49,,Western Kentucky,14,,nevada,western-kentucky
+65,2,"Sep 5, 2026",10:00 PM,Sat,Nevada-Las Vegas,21,@,Hawaii,6,,nevada-las-vegas,hawaii
+66,2,"Sep 5, 2026",10:00 PM,Sat,New Mexico,38,,Central Michigan,7,,new-mexico,central-michigan
+67,2,"Sep 5, 2026",9:00 PM,Sat,New Mexico State,51,,Mercyhurst,14,,new-mexico-state,
+68,2,"Sep 5, 2026",3:30 PM,Sat,North Dakota State,38,,Fordham,0,,north-dakota-state,
+69,2,"Sep 5, 2026",8:00 PM,Sat,Northwestern,34,,South Dakota State,18,,northwestern,
+70,2,"Sep 5, 2026",12:30 PM,Sat,(1) Ohio State,56,,Ball State,3,,ohio-state,ball-state
+71,2,"Sep 5, 2026",7:00 PM,Sat,Old Dominion,31,,Norfolk State,10,,old-dominion,
+72,2,"Sep 5, 2026",3:30 PM,Sat,(2) Oregon,34,,Boise State,27,,oregon,boise-state
+73,2,"Sep 5, 2026",3:30 PM,Sat,(18) Penn State,45,,Marshall,0,,penn-state,marshall
+74,2,"Sep 5, 2026",12:30 PM,Sat,Pittsburgh,59,,Miami (OH),14,,pittsburgh,miami-oh
+75,2,"Sep 5, 2026",7:00 PM,Sat,Rice,31,,Houston Baptist,3,,rice,
+76,2,"Sep 5, 2026",8:00 PM,Sat,Sacramento State,52,,Mississippi Valley State,0,,sacramento-state,
+77,2,"Sep 5, 2026",9:30 PM,Sat,San Diego State,53,,Portland State,20,,san-diego-state,
+78,2,"Sep 5, 2026",7:00 PM,Sat,South Alabama,39,,Southeastern Louisiana,14,,south-alabama,
+79,2,"Sep 5, 2026",12:45 PM,Sat,South Carolina,57,,Kent State,0,,south-carolina,kent-state
+80,2,"Sep 5, 2026",7:00 PM,Sat,South Florida,19,,Florida International,9,,south-florida,florida-international
+81,2,"Sep 5, 2026",5:00 PM,Sat,Southern Mississippi,49,,Alcorn State,3,,southern-mississippi,
+82,2,"Sep 5, 2026",12:00 PM,Sat,Syracuse,66,,New Hampshire,3,,syracuse,
+83,2,"Sep 5, 2026",12:00 PM,Sat,Tarleton State,20,@,Bowling Green,13,,,bowling-green-state
+84,2,"Sep 5, 2026",2:00 PM,Sat,Temple,38,,Rhode Island,14,,temple,
+85,2,"Sep 5, 2026",3:30 PM,Sat,(20) Tennessee,56,,Furman,9,,tennessee,
+86,2,"Sep 5, 2026",3:30 PM,Sat,(5) Texas,59,,Texas State,7,,texas,texas-state
+87,2,"Sep 5, 2026",7:00 PM,Sat,(8) Texas A&M,50,,Missouri State,0,,texas-am,missouri-state
+88,2,"Sep 5, 2026",7:00 PM,Sat,(12) Texas Tech,33,,Abilene Christian,10,,texas-tech,
+89,2,"Sep 5, 2026",3:30 PM,Sat,Texas-San Antonio,45,,UTRGV,16,,texas-san-antonio,
+90,2,"Sep 5, 2026",7:00 PM,Sat,Troy,24,,Sam Houston,21,,troy,sam-houston-state
+91,2,"Sep 5, 2026",3:45 PM,Sat,Tulsa,24,,Oklahoma State,10,,tulsa,oklahoma-state
+92,2,"Sep 5, 2026",10:30 PM,Sat,UCLA,45,@,California,24,,ucla,california
+93,2,"Sep 5, 2026",7:00 PM,Sat,Vanderbilt,28,,Austin Peay,9,,vanderbilt,
+94,2,"Sep 5, 2026",7:30 PM,Sat,Virginia Tech,73,,Virginia Military Institute,3,,virginia-tech,
+95,2,"Sep 5, 2026",12:00 PM,Sat,West Virginia,31,,Coastal Carolina,24,,west-virginia,coastal-carolina
+96,2,"Sep 6, 2026",7:30 PM,Sun,(9) Mississippi,41,N,(24) Louisville,38,,mississippi,louisville
+97,2,"Sep 6, 2026",7:30 PM,Sun,(4) Notre Dame,41,N,Wisconsin,13,,notre-dame,wisconsin
+98,2,"Sep 6, 2026",4:00 PM,Sun,(17) Washington,24,,Washington State,10,,washington,washington-state
+99,2,"Sep 7, 2026",7:30 PM,Mon,(19) Southern Methodist,27,@,Florida State,24,,southern-methodist,florida-state
+100,3,"Sep 10, 2026",8:00 PM,Thu,(7) Miami (FL),77,,Florida A&M,7,,miami-fl,
+101,3,"Sep 11, 2026",7:30 PM,Fri,Boston College,28,,Rutgers,21,,boston-college,rutgers
+102,3,"Sep 11, 2026",7:00 PM,Fri,(24) Louisville,59,,Villanova,13,,louisville,
+103,3,"Sep 11, 2026",8:00 PM,Fri,(23) Missouri,38,@,Kansas,21,,missouri,kansas
+104,3,"Sep 11, 2026",7:00 PM,Fri,North Carolina State,73,,Richmond,0,,north-carolina-state,
+105,3,"Sep 11, 2026",7:00 PM,Fri,(25) Virginia,59,,Norfolk State,3,,virginia,
+106,3,"Sep 12, 2026",3:30 PM,Sat,Akron,45,,Robert Morris,10,,akron,
+107,3,"Sep 12, 2026",3:30 PM,Sat,(12) Alabama,45,@,Kentucky,17,,alabama,kentucky
+108,3,"Sep 12, 2026",3:30 PM,Sat,Alabama-Birmingham,26,,Louisiana-Monroe,20,,alabama-birmingham,louisiana-monroe
+109,3,"Sep 12, 2026",12:00 PM,Sat,Appalachian State,27,@,East Carolina,24,,appalachian-state,east-carolina
+110,3,"Sep 12, 2026",7:00 PM,Sat,Arkansas State,52,,West Georgia,7,,arkansas-state,
+111,3,"Sep 12, 2026",7:30 PM,Sat,Auburn,43,,Southern Mississippi,8,,auburn,southern-mississippi
+112,3,"Sep 12, 2026",2:00 PM,Sat,Ball State,41,,Stony Brook,17,,ball-state,
+113,3,"Sep 12, 2026",8:00 PM,Sat,Baylor,44,,Prairie View A&M,3,,baylor,
+114,3,"Sep 12, 2026",6:00 PM,Sat,Boise State,38,,Memphis,20,,boise-state,memphis
+115,3,"Sep 12, 2026",3:30 PM,Sat,(15) Brigham Young,28,,Arizona,17,,brigham-young,arizona
+116,3,"Sep 12, 2026",3:30 PM,Sat,California,21,@,Syracuse,18,,california,syracuse
+117,3,"Sep 12, 2026",1:00 PM,Sat,Central Michigan,13,,Colgate,10,,central-michigan,
+118,3,"Sep 12, 2026",7:00 PM,Sat,Cincinnati,62,,Western Carolina,10,,cincinnati,
+119,3,"Sep 12, 2026",7:30 PM,Sat,Clemson,22,,Georgia Southern,7,,clemson,georgia-southern
+120,3,"Sep 12, 2026",7:30 PM,Sat,Coastal Carolina,45,,Fordham,7,,coastal-carolina,
+121,3,"Sep 12, 2026",3:30 PM,Sat,Colorado,52,,Weber State,21,,colorado,
+122,3,"Sep 12, 2026",7:00 PM,Sat,Colorado State,58,,Southern Utah,24,,colorado-state,
+123,3,"Sep 12, 2026",3:30 PM,Sat,Duke,31,@,Illinois,27,,duke,illinois
+124,3,"Sep 12, 2026",5:30 PM,Sat,Florida,52,,Campbell,3,,florida,
+125,3,"Sep 12, 2026",7:30 PM,Sat,Florida Atlantic,38,,Navy,30,,florida-atlantic,navy
+126,3,"Sep 12, 2026",6:00 PM,Sat,Florida International,33,,Buffalo,20,,florida-international,buffalo
+127,3,"Sep 12, 2026",10:30 PM,Sat,Fresno State,49,,Sacramento State,3,,fresno-state,sacramento-state
+128,3,"Sep 12, 2026",12:45 PM,Sat,(2) Georgia,70,,Western Kentucky,20,,georgia,western-kentucky
+129,3,"Sep 12, 2026",7:00 PM,Sat,Georgia State,31,@,Kennesaw State,17,,georgia-state,kennesaw-state
+130,3,"Sep 12, 2026",7:00 PM,Sat,(22) Houston,77,,Southern,6,,houston,
+131,3,"Sep 12, 2026",7:00 PM,Sat,Illinois State,28,@,Northern Illinois,24,,,northern-illinois
+132,3,"Sep 12, 2026",12:00 PM,Sat,(5) Indiana,55,,Howard,0,,indiana,
+133,3,"Sep 12, 2026",7:36 PM,Sat,(21) Iowa,16,,Iowa State,13,,iowa,iowa-state
+134,3,"Sep 12, 2026",12:00 PM,Sat,James Madison,87,,Wagner,3,,james-madison,
+135,3,"Sep 12, 2026",12:00 PM,Sat,Kansas State,34,,Washington State,7,,kansas-state,washington-state
+136,3,"Sep 12, 2026",12:00 PM,Sat,Kent State,36,,Wofford,15,,kent-state,
+137,3,"Sep 12, 2026",12:00 PM,Sat,Liberty,24,,Gardner-Webb,23,,liberty,
+138,3,"Sep 12, 2026",7:30 PM,Sat,(8) Louisiana State,45,,Louisiana Tech,14,,louisiana-state,louisiana-tech
+139,3,"Sep 12, 2026",7:00 PM,Sat,Marshall,28,,Middle Tennessee State,26,,marshall,middle-tennessee-state
+140,3,"Sep 12, 2026",3:30 PM,Sat,Maryland,38,@,Connecticut,14,,maryland,connecticut
+141,3,"Sep 12, 2026",3:30 PM,Sat,Massachusetts,37,,Sacred Heart,10,,massachusetts,
+142,3,"Sep 12, 2026",1:00 PM,Sat,Miami (OH),45,,Holy Cross,7,,miami-oh,
+143,3,"Sep 12, 2026",12:00 PM,Sat,Michigan,17,,(11) Oklahoma,10,,michigan,oklahoma
+144,3,"Sep 12, 2026",3:30 PM,Sat,Michigan State,35,,Eastern Michigan,7,,michigan-state,eastern-michigan
+145,3,"Sep 12, 2026",7:45 PM,Sat,(9) Mississippi,41,,Charlotte,9,,mississippi,charlotte
+146,3,"Sep 12, 2026",3:30 PM,Sat,Mississippi State,38,@,Minnesota,13,,mississippi-state,minnesota
+147,3,"Sep 12, 2026",7:00 PM,Sat,Missouri State,48,,Lindenwood,14,,missouri-state,
+148,3,"Sep 12, 2026",10:30 PM,Sat,Montana State,20,@,Nevada,7,,,nevada
+149,3,"Sep 12, 2026",7:00 PM,Sat,Nebraska,56,,Bowling Green,7,,nebraska,bowling-green-state
+150,3,"Sep 12, 2026",4:00 PM,Sat,New Mexico,70,,Mercyhurst,7,,new-mexico,
+151,3,"Sep 12, 2026",12:00 PM,Sat,North Carolina,35,,East Tennessee State,3,,north-carolina,
+152,3,"Sep 12, 2026",10:00 PM,Sat,North Dakota State,38,@,Air Force,32,,north-dakota-state,air-force
+153,3,"Sep 12, 2026",3:45 PM,Sat,North Texas,44,,Nevada-Las Vegas,6,,north-texas,nevada-las-vegas
+154,3,"Sep 12, 2026",3:30 PM,Sat,(3) Notre Dame,52,,Rice,0,,notre-dame,rice
+155,3,"Sep 12, 2026",6:00 PM,Sat,Ohio,29,,Jacksonville State,27,,ohio,jacksonville-state
+156,3,"Sep 12, 2026",12:00 PM,Sat,Oklahoma State,39,,(6) Oregon,31,,oklahoma-state,oregon
+157,3,"Sep 12, 2026",12:00 PM,Sat,(16) Penn State,27,@,Temple,9,,penn-state,temple
+158,3,"Sep 12, 2026",3:30 PM,Sat,Pittsburgh,12,,Central Florida,7,,pittsburgh,central-florida
+159,3,"Sep 12, 2026",9:00 PM,Sat,San Jose State,30,,Cal Poly,20,,san-jose-state,
+160,3,"Sep 12, 2026",7:00 PM,Sat,South Carolina,45,,Towson,9,,south-carolina,
+161,3,"Sep 12, 2026",12:00 PM,Sat,South Florida,28,@,Army,24,,south-florida,army
+162,3,"Sep 12, 2026",11:00 PM,Sat,(14) Southern California,49,,Louisiana,30,,southern-california,louisiana-lafayette
+163,3,"Sep 12, 2026",4:00 PM,Sat,(17) Southern Methodist,56,,California-Davis,10,,southern-methodist,
+164,3,"Sep 12, 2026",7:00 PM,Sat,(18) Tennessee,45,@,Georgia Tech,24,,tennessee,georgia-tech
+165,3,"Sep 12, 2026",7:30 PM,Sat,(4) Texas,24,,(1) Ohio State,23,,texas,ohio-state
+166,3,"Sep 12, 2026",12:00 PM,Sat,(10) Texas A&M,48,,Arizona State,20,,texas-am,arizona-state
+167,3,"Sep 12, 2026",8:00 PM,Sat,Texas Christian,63,,Grambling State,7,,texas-christian,
+168,3,"Sep 12, 2026",7:30 PM,Sat,(13) Texas Tech,35,@,Oregon State,24,,texas-tech,oregon-state
+169,3,"Sep 12, 2026",9:00 PM,Sat,Texas-El Paso,51,,Texas Southern,10,,texas-el-paso,
+170,3,"Sep 12, 2026",3:30 PM,Sat,Texas-San Antonio,31,@,Texas State,26,,texas-san-antonio,texas-state
+171,3,"Sep 12, 2026",3:30 PM,Sat,Toledo,63,,Central Connecticut State,10,,toledo,
+172,3,"Sep 12, 2026",4:00 PM,Sat,Troy,34,,Alabama State,17,,troy,
+173,3,"Sep 12, 2026",7:00 PM,Sat,Tulane,28,,South Alabama,24,,tulane,south-alabama
+174,3,"Sep 12, 2026",7:00 PM,Sat,Tulsa,23,@,Sam Houston,17,,tulsa,sam-houston-state
+175,3,"Sep 12, 2026",7:15 PM,Sat,UCLA,28,,San Diego State,10,,ucla,san-diego-state
+176,3,"Sep 12, 2026",10:15 PM,Sat,(20) Utah,43,,Arkansas,10,,utah,arkansas
+177,3,"Sep 12, 2026",4:15 PM,Sat,Vanderbilt,35,,Delaware,26,,vanderbilt,delaware
+178,3,"Sep 12, 2026",12:00 PM,Sat,Virginia Tech,44,,Old Dominion,21,,virginia-tech,old-dominion
+179,3,"Sep 12, 2026",12:00 PM,Sat,Wake Forest,38,@,Purdue,36,,wake-forest,purdue
+180,3,"Sep 12, 2026",3:30 PM,Sat,(19) Washington,16,,Utah State,14,,washington,utah-state
+181,3,"Sep 12, 2026",1:00 PM,Sat,West Virginia,52,,Tennessee-Martin,7,,west-virginia,
+182,3,"Sep 12, 2026",6:30 PM,Sat,Western Michigan,49,,Monmouth,14,,western-michigan,
+183,3,"Sep 12, 2026",7:15 PM,Sat,Wisconsin,36,,Western Illinois,9,,wisconsin,
+184,3,"Sep 12, 2026",4:00 PM,Sat,Wyoming,21,,Northern Colorado,13,,wyoming,
+185,3,"Sep 13, 2026",12:00 AM,Sun,Hawaii,29,,New Mexico State,19,,hawaii,new-mexico-state
+186,4,"Sep 17, 2026",7:30 PM,Thu,Pittsburgh,27,,Syracuse,13,,pittsburgh,syracuse
+187,4,"Sep 18, 2026",7:30 PM,Fri,(5) Miami (FL),33,@,Wake Forest,20,,miami-fl,wake-forest
+188,4,"Sep 18, 2026",10:30 PM,Fri,(21) Oregon,84,,Portland State,0,,oregon,
+189,4,"Sep 18, 2026",8:00 PM,Fri,(13) Texas Tech,28,,(22) Houston,26,,texas-tech,houston
+190,4,"Sep 19, 2026",3:30 PM,Sat,(10) Alabama,50,,Florida State,36,,alabama,florida-state
+191,4,"Sep 19, 2026",6:00 PM,Sat,Appalachian State,26,,Charlotte,21,,appalachian-state,charlotte
+192,4,"Sep 19, 2026",10:30 PM,Sat,Arizona,42,,Northern Illinois,17,,arizona,northern-illinois
+193,4,"Sep 19, 2026",12:00 PM,Sat,Arizona State,24,N,Kansas,17,,arizona-state,kansas
+194,4,"Sep 19, 2026",4:00 PM,Sat,Baylor,36,,Louisiana Tech,19,,baylor,louisiana-tech
+195,4,"Sep 19, 2026",10:00 PM,Sat,Boise State,38,,South Dakota,24,,boise-state,
+196,4,"Sep 19, 2026",2:00 PM,Sat,Boston College,22,,Maine,16,,boston-college,
+197,4,"Sep 19, 2026",7:30 PM,Sat,(11) Brigham Young,41,@,Colorado State,23,,brigham-young,colorado-state
+198,4,"Sep 19, 2026",3:30 PM,Sat,California,49,,Wagner,7,,california,
+199,4,"Sep 19, 2026",7:00 PM,Sat,Central Florida,44,,Georgia State,30,,central-florida,georgia-state
+200,4,"Sep 19, 2026",1:00 PM,Sat,Central Michigan,24,,Wyoming,10,,central-michigan,wyoming
+201,4,"Sep 19, 2026",3:30 PM,Sat,Cincinnati,35,N,Miami (OH),31,,cincinnati,miami-oh
+202,4,"Sep 19, 2026",12:00 PM,Sat,Clemson,28,,North Carolina,20,,clemson,north-carolina
+203,4,"Sep 19, 2026",7:00 PM,Sat,Connecticut,48,@,Southern Mississippi,20,,connecticut,southern-mississippi
+204,4,"Sep 19, 2026",11:30 AM,Sat,Delaware,22,,Coastal Carolina,14,,delaware,coastal-carolina
+205,4,"Sep 19, 2026",4:00 PM,Sat,Duke,35,,Stanford,7,,duke,stanford
+206,4,"Sep 19, 2026",6:00 PM,Sat,East Carolina,20,@,Old Dominion,17,,east-carolina,old-dominion
+207,4,"Sep 19, 2026",7:00 PM,Sat,Florida,44,@,Auburn,39,,florida,auburn
+208,4,"Sep 19, 2026",6:00 PM,Sat,Florida Atlantic,16,,Florida International,10,,florida-atlantic,florida-international
+209,4,"Sep 19, 2026",11:00 PM,Sat,Fresno State,26,@,San Jose State,10,,fresno-state,san-jose-state
+210,4,"Sep 19, 2026",12:00 PM,Sat,(2) Georgia,45,@,Arkansas,17,,georgia,arkansas
+211,4,"Sep 19, 2026",12:00 PM,Sat,Georgia Tech,44,,Mercer,11,,georgia-tech,
+212,4,"Sep 19, 2026",2:00 PM,Sat,Illinois,48,,Southern Illinois,10,,illinois,
+213,4,"Sep 19, 2026",4:00 PM,Sat,(4) Indiana,38,,Western Kentucky,0,,indiana,western-kentucky
+214,4,"Sep 19, 2026",4:00 PM,Sat,(18) Iowa,55,,Northern Iowa,0,,iowa,
+215,4,"Sep 19, 2026",12:00 PM,Sat,Iowa State,55,,Bowling Green,7,,iowa-state,bowling-green-state
+216,4,"Sep 19, 2026",7:00 PM,Sat,Jacksonville State,31,,Georgia Southern,27,,jacksonville-state,georgia-southern
+217,4,"Sep 19, 2026",10:00 PM,Sat,James Madison,26,@,San Diego State,13,,james-madison,san-diego-state
+218,4,"Sep 19, 2026",12:00 PM,Sat,Kansas State,31,,Tulane,20,,kansas-state,tulane
+219,4,"Sep 19, 2026",3:30 PM,Sat,Kentucky,31,@,(9) Texas A&M,21,,kentucky,texas-am
+220,4,"Sep 19, 2026",4:00 PM,Sat,Liberty,51,,Ball State,15,,liberty,ball-state
+221,4,"Sep 19, 2026",8:00 PM,Sat,Louisiana,21,,Alabama-Birmingham,14,,louisiana-lafayette,alabama-birmingham
+222,4,"Sep 19, 2026",3:30 PM,Sat,(23) Louisville,41,,(16) Southern Methodist,31,,louisville,southern-methodist
+223,4,"Sep 19, 2026",6:30 PM,Sat,Marshall,30,@,Missouri State,24,,marshall,missouri-state
+224,4,"Sep 19, 2026",3:30 PM,Sat,Massachusetts,36,,Stonehill,14,,massachusetts,
+225,4,"Sep 19, 2026",7:00 PM,Sat,Memphis,45,,Tennessee-Martin,21,,memphis,
+226,4,"Sep 19, 2026",3:30 PM,Sat,(19) Michigan,52,,Texas-El Paso,17,,michigan,texas-el-paso
+227,4,"Sep 19, 2026",7:00 PM,Sat,Middle Tennessee State,27,,Nevada,20,,middle-tennessee-state,nevada
+228,4,"Sep 19, 2026",12:00 PM,Sat,Minnesota,41,,Akron,7,,minnesota,akron
+229,4,"Sep 19, 2026",7:30 PM,Sat,(8) Mississippi,32,,(7) Louisiana State,24,,mississippi,louisiana-state
+230,4,"Sep 19, 2026",4:15 PM,Sat,Mississippi State,41,@,South Carolina,34,,mississippi-state,south-carolina
+231,4,"Sep 19, 2026",7:00 PM,Sat,(20) Missouri,27,,Troy,17,,missouri,troy
+232,4,"Sep 19, 2026",7:15 PM,Sat,Nebraska,34,,North Dakota,7,,nebraska,
+233,4,"Sep 19, 2026",10:30 PM,Sat,North Dakota State,31,@,Sacramento State,10,,north-dakota-state,sacramento-state
+234,4,"Sep 19, 2026",7:30 PM,Sat,Northwestern,41,,Colorado,7,,northwestern,colorado
+235,4,"Sep 19, 2026",7:30 PM,Sat,(3) Notre Dame,27,,Michigan State,10,,notre-dame,michigan-state
+236,4,"Sep 19, 2026",12:00 PM,Sat,(6) Ohio State,59,,Kent State,3,,ohio-state,kent-state
+237,4,"Sep 19, 2026",7:30 PM,Sat,(24) Oklahoma,14,,New Mexico,6,,oklahoma,new-mexico
+238,4,"Sep 19, 2026",7:00 PM,Sat,Oklahoma State,59,,Murray State,0,,oklahoma-state,
+239,4,"Sep 19, 2026",11:00 PM,Sat,Oregon State,52,,Montana,17,,oregon-state,
+240,4,"Sep 19, 2026",12:00 PM,Sat,(14) Penn State,55,,Buffalo,13,,penn-state,buffalo
+241,4,"Sep 19, 2026",7:00 PM,Sat,Sam Houston,59,,Nicholls State,0,,sam-houston-state,
+242,4,"Sep 19, 2026",7:00 PM,Sat,South Alabama,41,,Ohio,36,,south-alabama,ohio
+243,4,"Sep 19, 2026",7:00 PM,Sat,South Florida,59,,Delaware State,17,,south-florida,
+244,4,"Sep 19, 2026",4:30 PM,Sat,Southeastern Louisiana,38,@,Louisiana-Monroe,35,,,louisiana-monroe
+245,4,"Sep 19, 2026",3:30 PM,Sat,(12) Southern California,42,@,Rutgers,35,,southern-california,rutgers
+246,4,"Sep 19, 2026",7:45 PM,Sat,(15) Tennessee,42,,Kennesaw State,9,,tennessee,kennesaw-state
+247,4,"Sep 19, 2026",8:00 PM,Sat,(1) Texas,30,,Texas-San Antonio,6,,texas,texas-san-antonio
+248,4,"Sep 19, 2026",8:00 PM,Sat,Texas Christian,31,,Arkansas State,7,,texas-christian,arkansas-state
+249,4,"Sep 19, 2026",12:00 PM,Sat,Texas State,49,,North Texas,35,,texas-state,north-texas
+250,4,"Sep 19, 2026",3:00 PM,Sat,Toledo,49,,Temple,48,,toledo,temple
+251,4,"Sep 19, 2026",8:00 PM,Sat,Tulsa,42,,East Texas A&M,0,,tulsa,
+252,4,"Sep 19, 2026",11:00 PM,Sat,UCLA,52,,Purdue,38,,ucla,purdue
+253,4,"Sep 19, 2026",3:30 PM,Sat,(17) Utah,33,,Utah State,0,,utah,utah-state
+254,4,"Sep 19, 2026",12:45 PM,Sat,Vanderbilt,35,,North Carolina State,31,,vanderbilt,north-carolina-state
+255,4,"Sep 19, 2026",7:30 PM,Sat,Virginia Tech,35,@,Maryland,26,,virginia-tech,maryland
+256,4,"Sep 19, 2026",7:15 PM,Sat,Washington,48,,Eastern Washington,16,,washington,
+257,4,"Sep 19, 2026",3:30 PM,Sat,Washington State,48,,Duquesne,7,,washington-state,
+258,4,"Sep 19, 2026",7:30 PM,Sat,West Virginia,38,N,(25) Virginia,27,,west-virginia,virginia
+259,4,"Sep 19, 2026",7:00 PM,Sat,Western Michigan,28,@,Rice,21,,western-michigan,rice
+260,4,"Sep 19, 2026",12:30 PM,Sat,Wisconsin,54,,Eastern Michigan,10,,wisconsin,eastern-michigan
+261,5,"Sep 24, 2026",7:30 PM,Thu,Liberty,34,@,Coastal Carolina,17,,liberty,coastal-carolina
+262,5,"Sep 25, 2026",7:00 PM,Fri,Alabama-Birmingham,24,,Navy,20,,alabama-birmingham,navy
+263,5,"Sep 25, 2026",4:00 PM,Fri,Army,21,@,Temple,17,,army,temple
+264,5,"Sep 25, 2026",10:30 PM,Fri,Clemson,24,@,California,10,,clemson,california
+265,5,"Sep 25, 2026",8:00 PM,Fri,(5) Indiana,29,,Northwestern,23,,indiana,northwestern
+266,5,"Sep 25, 2026",7:00 PM,Fri,Rutgers,58,,Howard,7,,rutgers,
+267,5,"Sep 26, 2026",10:30 PM,Sat,Air Force,36,@,Nevada,33,,air-force,nevada
+268,5,"Sep 26, 2026",7:00 PM,Sat,(8) Alabama,49,,South Carolina,18,,alabama,south-carolina
+269,5,"Sep 26, 2026",7:30 PM,Sat,Arizona,34,@,Washington State,24,,arizona,washington-state
+270,5,"Sep 26, 2026",8:00 PM,Sat,Arkansas,34,,Tulsa,6,,arkansas,tulsa
+271,5,"Sep 26, 2026",7:00 PM,Sat,Arkansas State,17,,Kennesaw State,14,,arkansas-state,kennesaw-state
+272,5,"Sep 26, 2026",4:15 PM,Sat,Auburn,21,,Vanderbilt,15,,auburn,vanderbilt
+273,5,"Sep 26, 2026",12:00 PM,Sat,Baylor,23,,Colorado,13,,baylor,colorado
+274,5,"Sep 26, 2026",3:30 PM,Sat,Boise State,32,@,Western Michigan,7,,boise-state,western-michigan
+275,5,"Sep 26, 2026",3:30 PM,Sat,Buffalo,31,,Robert Morris,28,,buffalo,
+276,5,"Sep 26, 2026",3:30 PM,Sat,Central Florida,21,,Texas Christian,13,,central-florida,texas-christian
+277,5,"Sep 26, 2026",7:00 PM,Sat,Cincinnati,31,,Kansas State,26,,cincinnati,kansas-state
+278,5,"Sep 26, 2026",3:30 PM,Sat,Duke,62,,William & Mary,7,,duke,
+279,5,"Sep 26, 2026",4:00 PM,Sat,East Carolina,42,,North Carolina Central,9,,east-carolina,
+280,5,"Sep 26, 2026",1:00 PM,Sat,Eastern Michigan,29,,Lindenwood,3,,eastern-michigan,
+281,5,"Sep 26, 2026",3:30 PM,Sat,(21) Florida,52,,(4) Mississippi,28,,florida,mississippi
+282,5,"Sep 26, 2026",8:00 PM,Sat,Florida Atlantic,45,@,Louisiana-Monroe,17,,florida-atlantic,louisiana-monroe
+283,5,"Sep 26, 2026",6:00 PM,Sat,Florida International,20,,Long Island,3,,florida-international,
+284,5,"Sep 26, 2026",3:00 PM,Sat,Florida State,34,,Central Arkansas,7,,florida-state,
+285,5,"Sep 26, 2026",10:00 PM,Sat,Fresno State,38,,Rice,24,,fresno-state,rice
+286,5,"Sep 26, 2026",3:30 PM,Sat,(2) Georgia,41,,Oklahoma,13,,georgia,oklahoma
+287,5,"Sep 26, 2026",2:00 PM,Sat,Georgia State,35,,Northern Illinois,14,,georgia-state,northern-illinois
+288,5,"Sep 26, 2026",4:00 PM,Sat,(25) Houston,42,@,Georgia Southern,28,,houston,georgia-southern
+289,5,"Sep 26, 2026",3:30 PM,Sat,(17) Iowa,20,@,(18) Michigan,19,,iowa,michigan
+290,5,"Sep 26, 2026",7:00 PM,Sat,Jacksonville State,23,,Middle Tennessee State,13,,jacksonville-state,middle-tennessee-state
+291,5,"Sep 26, 2026",6:00 PM,Sat,James Madison,46,@,Old Dominion,20,,james-madison,old-dominion
+292,5,"Sep 26, 2026",12:00 PM,Sat,Kent State,26,,Ball State,13,,kent-state,ball-state
+293,5,"Sep 26, 2026",12:45 PM,Sat,Kentucky,45,,South Alabama,21,,kentucky,south-alabama
+294,5,"Sep 26, 2026",6:30 PM,Sat,Louisiana,34,@,Charlotte,7,,louisiana-lafayette,charlotte
+295,5,"Sep 26, 2026",7:30 PM,Sat,(10) Louisiana State,35,,(23) Texas A&M,6,,louisiana-state,texas-am
+296,5,"Sep 26, 2026",3:30 PM,Sat,Marshall,36,,Gardner-Webb,35,,marshall,
+297,5,"Sep 26, 2026",9:00 PM,Sat,Massachusetts,35,@,Sacramento State,6,,massachusetts,sacramento-state
+298,5,"Sep 26, 2026",6:30 PM,Sat,(6) Miami (FL),52,,Central Michigan,3,,miami-fl,central-michigan
+299,5,"Sep 26, 2026",3:30 PM,Sat,Miami (OH),24,,Connecticut,21,,miami-oh,connecticut
+300,5,"Sep 26, 2026",11:00 PM,Sat,Minnesota,27,@,Washington,24,,minnesota,washington
+301,5,"Sep 26, 2026",7:45 PM,Sat,(24) Mississippi State,31,,(19) Missouri,24,,mississippi-state,missouri
+302,5,"Sep 26, 2026",5:00 PM,Sat,Nebraska,31,@,Michigan State,13,,nebraska,michigan-state
+303,5,"Sep 26, 2026",12:00 PM,Sat,Nevada-Las Vegas,38,@,Akron,10,,nevada-las-vegas,akron
+304,5,"Sep 26, 2026",3:30 PM,Sat,New Mexico,42,@,New Mexico State,18,,new-mexico,new-mexico-state
+305,5,"Sep 26, 2026",7:30 PM,Sat,North Carolina State,41,,Appalachian State,31,,north-carolina-state,appalachian-state
+306,5,"Sep 26, 2026",7:30 PM,Sat,North Texas,63,,Houston Baptist,14,,north-texas,
+307,5,"Sep 26, 2026",2:00 PM,Sat,(3) Notre Dame,49,@,Purdue,10,,notre-dame,purdue
+308,5,"Sep 26, 2026",3:30 PM,Sat,Ohio,35,,Stonehill,7,,ohio,
+309,5,"Sep 26, 2026",12:00 PM,Sat,(7) Ohio State,42,,Illinois,19,,ohio-state,illinois
+310,5,"Sep 26, 2026",7:00 PM,Sat,Oklahoma State,41,@,West Virginia,24,,oklahoma-state,west-virginia
+311,5,"Sep 26, 2026",7:30 PM,Sat,(20) Oregon,41,@,(12) Southern California,27,,oregon,southern-california
+312,5,"Sep 26, 2026",9:00 PM,Sat,Oregon State,33,@,Texas-El Paso,7,,oregon-state,texas-el-paso
+313,5,"Sep 26, 2026",12:00 PM,Sat,Pittsburgh,59,,Bucknell,0,,pittsburgh,
+314,5,"Sep 26, 2026",5:00 PM,Sat,South Florida,14,@,Bowling Green,6,,south-florida,bowling-green-state
+315,5,"Sep 26, 2026",9:00 PM,Sat,(22) Southern Methodist,34,,Missouri State,24,,southern-methodist,missouri-state
+316,5,"Sep 26, 2026",10:30 PM,Sat,Stanford,34,,Georgia Tech,27,,stanford,georgia-tech
+317,5,"Sep 26, 2026",12:00 PM,Sat,(1) Texas,20,@,(14) Tennessee,17,,texas,tennessee
+318,5,"Sep 26, 2026",6:00 PM,Sat,Texas State,63,,Incarnate Word,10,,texas-state,
+319,5,"Sep 26, 2026",12:00 PM,Sat,(11) Texas Tech,49,,Sam Houston,14,,texas-tech,sam-houston-state
+320,5,"Sep 26, 2026",12:00 PM,Sat,Texas-San Antonio,59,,Colorado State,45,,texas-san-antonio,colorado-state
+321,5,"Sep 26, 2026",12:00 PM,Sat,Toledo,41,,San Diego State,16,,toledo,san-diego-state
+322,5,"Sep 26, 2026",7:00 PM,Sat,Tulane,24,,Southern Mississippi,21,,tulane,southern-mississippi
+323,5,"Sep 26, 2026",1:30 PM,Sat,UCLA,54,@,Maryland,3,,ucla,maryland
+324,5,"Sep 26, 2026",3:30 PM,Sat,(15) Utah,31,@,Iowa State,17,,utah,iowa-state
+325,5,"Sep 26, 2026",7:30 PM,Sat,Utah State,21,,Troy,10,,utah-state,troy
+326,5,"Sep 26, 2026",6:00 PM,Sat,Virginia,42,,Delaware,3,,virginia,delaware
+327,5,"Sep 26, 2026",12:00 PM,Sat,Virginia Tech,21,@,Boston College,14,,virginia-tech,boston-college
+328,5,"Sep 26, 2026",12:00 PM,Sat,Wake Forest,30,@,(16) Louisville,27,,wake-forest,louisville
+329,5,"Sep 26, 2026",7:00 PM,Sat,Western Kentucky,52,,Mercyhurst,7,,western-kentucky,
+330,5,"Sep 26, 2026",5:00 PM,Sat,Wisconsin,24,@,(13) Penn State,20,,wisconsin,penn-state
+331,5,"Sep 26, 2026",3:00 PM,Sat,Wyoming,27,,Hawaii,10,,wyoming,hawaii
+332,6,"Oct 1, 2026",8:00 PM,Thu,New Mexico State,34,,Western Kentucky,13,,new-mexico-state,western-kentucky
+333,6,"Oct 1, 2026",9:00 PM,Thu,North Texas,45,@,Tulsa,44,,north-texas,tulsa
+334,6,"Oct 2, 2026",7:00 PM,Fri,Liberty,30,@,Delaware,14,,liberty,delaware
+335,6,"Oct 2, 2026",8:00 PM,Fri,Northwestern,34,,Penn State,13,,northwestern,penn-state
+336,6,"Oct 2, 2026",7:00 PM,Fri,Pittsburgh,35,@,Virginia Tech,33,,pittsburgh,virginia-tech
+337,6,"Oct 3, 2026",12:00 PM,Sat,Air Force,14,,Navy,9,,air-force,navy
+338,6,"Oct 3, 2026",12:00 PM,Sat,(7) Alabama,56,@,(16) Mississippi State,23,,alabama,mississippi-state
+339,6,"Oct 3, 2026",3:30 PM,Sat,Alabama-Birmingham,33,,Samford,14,,alabama-birmingham,
+340,6,"Oct 3, 2026",11:00 PM,Sat,Arizona,34,,Cincinnati,7,,arizona,cincinnati
+341,6,"Oct 3, 2026",10:30 PM,Sat,Baylor,55,@,Arizona State,19,,baylor,arizona-state
+342,6,"Oct 3, 2026",7:30 PM,Sat,(22) Boise State,37,,Utah State,18,,boise-state,utah-state
+343,6,"Oct 3, 2026",3:30 PM,Sat,Bowling Green,24,@,Miami (OH),20,,bowling-green-state,miami-oh
+344,6,"Oct 3, 2026",7:00 PM,Sat,(10) Brigham Young,17,@,Texas Christian,10,,brigham-young,texas-christian
+345,6,"Oct 3, 2026",3:30 PM,Sat,Central Michigan,41,,Akron,17,,central-michigan,akron
+346,6,"Oct 3, 2026",3:30 PM,Sat,Eastern Michigan,38,@,Massachusetts,14,,eastern-michigan,massachusetts
+347,6,"Oct 3, 2026",6:00 PM,Sat,Florida Atlantic,66,,Texas Southern,10,,florida-atlantic,
+348,6,"Oct 3, 2026",3:30 PM,Sat,Florida State,38,,Virginia,7,,florida-state,virginia
+349,6,"Oct 3, 2026",9:30 PM,Sat,Fresno State,26,@,Washington State,6,,fresno-state,washington-state
+350,6,"Oct 3, 2026",12:45 PM,Sat,(2) Georgia,38,,Vanderbilt,14,,georgia,vanderbilt
+351,6,"Oct 3, 2026",7:00 PM,Sat,Georgia Southern,31,@,Coastal Carolina,24,,georgia-southern,coastal-carolina
+352,6,"Oct 3, 2026",3:30 PM,Sat,Georgia State,42,,Old Dominion,10,,georgia-state,old-dominion
+353,6,"Oct 3, 2026",12:00 PM,Sat,(20) Houston,27,,Central Florida,17,,houston,central-florida
+354,6,"Oct 3, 2026",8:00 PM,Sat,(6) Indiana,47,@,Rutgers,15,,indiana,rutgers
+355,6,"Oct 3, 2026",12:00 PM,Sat,Iowa State,45,,West Virginia,42,,iowa-state,west-virginia
+356,6,"Oct 3, 2026",3:45 PM,Sat,James Madison,45,,Marshall,17,,james-madison,marshall
+357,6,"Oct 3, 2026",12:00 PM,Sat,Kansas,55,,Middle Tennessee State,0,,kansas,middle-tennessee-state
+358,6,"Oct 3, 2026",4:15 PM,Sat,(24) Kentucky,35,@,South Carolina,34,,kentucky,south-carolina
+359,6,"Oct 3, 2026",8:00 PM,Sat,Louisiana,23,,Arkansas State,20,,louisiana-lafayette,arkansas-state
+360,6,"Oct 3, 2026",7:45 PM,Sat,(11) Louisiana State,63,,McNeese State,14,,louisiana-state,
+361,6,"Oct 3, 2026",7:30 PM,Sat,Louisiana Tech,31,,Army,29,,louisiana-tech,army
+362,6,"Oct 3, 2026",11:00 AM,Sat,Memphis,59,@,Charlotte,8,,memphis,charlotte
+363,6,"Oct 3, 2026",7:30 PM,Sat,(4) Miami (FL),41,@,Clemson,13,,miami-fl,clemson
+364,6,"Oct 3, 2026",12:00 PM,Sat,Minnesota,20,,Michigan,14,,minnesota,michigan
+365,6,"Oct 3, 2026",3:30 PM,Sat,(25) Missouri,45,,(8) Florida,17,,missouri,florida
+366,6,"Oct 3, 2026",4:00 PM,Sat,Nebraska,48,,Maryland,23,,nebraska,maryland
+367,6,"Oct 3, 2026",3:30 PM,Sat,Nevada-Las Vegas,39,,California,31,,nevada-las-vegas,california
+368,6,"Oct 3, 2026",4:00 PM,Sat,New Mexico,61,,Texas-El Paso,7,,new-mexico,texas-el-paso
+369,6,"Oct 3, 2026",3:30 PM,Sat,North Carolina State,31,,Louisville,28,,north-carolina-state,louisville
+370,6,"Oct 3, 2026",3:30 PM,Sat,North Dakota State,28,,Wyoming,0,,north-dakota-state,wyoming
+371,6,"Oct 3, 2026",12:00 PM,Sat,(3) Notre Dame,37,@,North Carolina,26,,notre-dame,north-carolina
+372,6,"Oct 3, 2026",3:30 PM,Sat,Ohio,13,@,Kent State,10,,ohio,kent-state
+373,6,"Oct 3, 2026",3:30 PM,Sat,(5) Ohio State,31,@,(14) Iowa,14,,ohio-state,iowa
+374,6,"Oct 3, 2026",6:00 PM,Sat,Oregon State,56,@,Colorado State,26,,oregon-state,colorado-state
+375,6,"Oct 3, 2026",4:15 PM,Sat,Purdue,24,@,Illinois,17,,purdue,illinois
+376,6,"Oct 3, 2026",10:30 PM,Sat,San Diego State,31,,Texas State,29,,san-diego-state,texas-state
+377,6,"Oct 3, 2026",7:00 PM,Sat,South Alabama,52,,Louisiana-Monroe,35,,south-alabama,louisiana-monroe
+378,6,"Oct 3, 2026",7:30 PM,Sat,(18) Southern California,25,,Washington,21,,southern-california,washington
+379,6,"Oct 3, 2026",12:00 PM,Sat,(21) Southern Methodist,25,,Boston College,16,,southern-methodist,boston-college
+380,6,"Oct 3, 2026",12:00 PM,Sat,Syracuse,42,@,Connecticut,41,,syracuse,connecticut
+381,6,"Oct 3, 2026",7:30 PM,Sat,Temple,17,@,South Florida,13,,temple,south-florida
+382,6,"Oct 3, 2026",3:30 PM,Sat,(17) Tennessee,24,,Auburn,14,,tennessee,auburn
+383,6,"Oct 3, 2026",7:00 PM,Sat,Texas A&M,34,,Arkansas,7,,texas-am,arkansas
+384,6,"Oct 3, 2026",7:30 PM,Sat,(12) Texas Tech,29,@,Colorado,7,,texas-tech,colorado
+385,6,"Oct 3, 2026",7:00 PM,Sat,Texas-San Antonio,16,@,Rice,14,,texas-san-antonio,rice
+386,6,"Oct 3, 2026",2:00 PM,Sat,Toledo,39,@,Ball State,24,,toledo,ball-state
+387,6,"Oct 3, 2026",12:00 PM,Sat,Wake Forest,57,,Stanford,3,,wake-forest,stanford
+388,6,"Oct 3, 2026",1:00 PM,Sat,Western Michigan,20,@,Buffalo,17,,western-michigan,buffalo
+389,6,"Oct 3, 2026",12:30 PM,Sat,Wisconsin,31,,Michigan State,3,,wisconsin,michigan-state
+390,6,"Oct 4, 2026",12:00 AM,Sun,San Jose State,20,@,Hawaii,16,,san-jose-state,hawaii
+391,7,"Oct 6, 2026",8:00 PM,Tue,Troy,55,,Southern Mississippi,34,,troy,southern-mississippi
+392,7,"Oct 7, 2026",7:30 PM,Wed,Florida International,22,,New Mexico State,3,,florida-international,new-mexico-state
+393,7,"Oct 7, 2026",7:00 PM,Wed,Jacksonville State,27,@,Kennesaw State,26,,jacksonville-state,kennesaw-state
+394,7,"Oct 8, 2026",7:00 PM,Thu,Liberty,35,,Sam Houston,3,,liberty,sam-houston-state
+395,7,"Oct 8, 2026",7:30 PM,Thu,South Alabama,56,@,Arkansas State,49,,south-alabama,arkansas-state
+396,7,"Oct 8, 2026",7:30 PM,Thu,Texas-San Antonio,31,,South Florida,24,,texas-san-antonio,south-florida
+397,7,"Oct 8, 2026",7:00 PM,Thu,Western Kentucky,34,,Missouri State,13,,western-kentucky,missouri-state
+398,7,"Oct 9, 2026",10:15 PM,Fri,(8) Brigham Young,24,,Iowa State,10,,brigham-young,iowa-state
+399,7,"Oct 9, 2026",9:00 PM,Fri,(20) Iowa,41,@,Washington,24,,iowa,washington
+400,7,"Oct 9, 2026",7:00 PM,Fri,Louisville,44,,Florida State,20,,louisville,florida-state
+401,7,"Oct 9, 2026",9:00 PM,Fri,Utah State,17,,Washington State,16,,utah-state,washington-state
+402,7,"Oct 9, 2026",9:00 PM,Fri,Wyoming,16,@,San Jose State,13,,wyoming,san-jose-state
+403,7,"Oct 10, 2026",7:30 PM,Sat,Air Force,28,@,Northern Illinois,7,,air-force,northern-illinois
+404,7,"Oct 10, 2026",12:00 PM,Sat,Arizona,52,@,West Virginia,31,,arizona,west-virginia
+405,7,"Oct 10, 2026",10:30 PM,Sat,Arizona State,30,,Hawaii,12,,arizona-state,hawaii
+406,7,"Oct 10, 2026",12:00 PM,Sat,Army,20,,Tulane,17,,army,tulane
+407,7,"Oct 10, 2026",10:30 PM,Sat,(23) Boise State,38,@,Fresno State,31,,boise-state,fresno-state
+408,7,"Oct 10, 2026",12:00 PM,Sat,Bowling Green,38,,Sacramento State,10,,bowling-green-state,sacramento-state
+409,7,"Oct 10, 2026",3:30 PM,Sat,Buffalo,23,@,Toledo,8,,buffalo,toledo
+410,7,"Oct 10, 2026",3:30 PM,Sat,California,25,,Virginia Tech,20,,california,virginia-tech
+411,7,"Oct 10, 2026",7:00 PM,Sat,Coastal Carolina,27,@,Marshall,21,,coastal-carolina,marshall
+412,7,"Oct 10, 2026",3:45 PM,Sat,Connecticut,34,@,Temple,20,,connecticut,temple
+413,7,"Oct 10, 2026",1:00 PM,Sat,East Carolina,28,,Rice,12,,east-carolina,rice
+414,7,"Oct 10, 2026",3:30 PM,Sat,Eastern Michigan,25,@,Akron,23,,eastern-michigan,akron
+415,7,"Oct 10, 2026",7:30 PM,Sat,(2) Georgia,20,@,(6) Alabama,17,,georgia,alabama
+416,7,"Oct 10, 2026",3:30 PM,Sat,Georgia Tech,28,,Duke,25,,georgia-tech,duke
+417,7,"Oct 10, 2026",3:30 PM,Sat,(22) Houston,35,@,Kansas State,16,,houston,kansas-state
+418,7,"Oct 10, 2026",3:30 PM,Sat,Illinois,38,@,Michigan State,37,,illinois,michigan-state
+419,7,"Oct 10, 2026",12:00 PM,Sat,(7) Indiana,20,@,Nebraska,17,,indiana,nebraska
+420,7,"Oct 10, 2026",7:30 PM,Sat,James Madison,27,@,Georgia Southern,24,,james-madison,georgia-southern
+421,7,"Oct 10, 2026",7:00 PM,Sat,Kentucky,35,,(10) Louisiana State,34,,kentucky,louisiana-state
+422,7,"Oct 10, 2026",7:30 PM,Sat,Louisiana Tech,32,,Louisiana,31,,louisiana-tech,louisiana-lafayette
+423,7,"Oct 10, 2026",7:00 PM,Sat,Memphis,38,,Alabama-Birmingham,13,,memphis,alabama-birmingham
+424,7,"Oct 10, 2026",2:00 PM,Sat,Miami (OH),20,@,Massachusetts,19,,miami-oh,massachusetts
+425,7,"Oct 10, 2026",3:30 PM,Sat,(9) Mississippi,52,@,Vanderbilt,17,,mississippi,vanderbilt
+426,7,"Oct 10, 2026",12:00 PM,Sat,(14) Missouri,27,,Texas A&M,6,,missouri,texas-am
+427,7,"Oct 10, 2026",3:30 PM,Sat,Navy,34,,Tulsa,26,,navy,tulsa
+428,7,"Oct 10, 2026",7:00 PM,Sat,Nevada,30,@,Texas-El Paso,13,,nevada,texas-el-paso
+429,7,"Oct 10, 2026",7:00 PM,Sat,Nevada-Las Vegas,13,,North Dakota State,7,,nevada-las-vegas,north-dakota-state
+430,7,"Oct 10, 2026",12:00 PM,Sat,North Carolina,21,@,(25) Pittsburgh,17,,north-carolina,pittsburgh
+431,7,"Oct 10, 2026",3:30 PM,Sat,North Texas,50,,Charlotte,10,,north-texas,charlotte
+432,7,"Oct 10, 2026",12:30 PM,Sat,Northwestern,45,,Ball State,14,,northwestern,ball-state
+433,7,"Oct 10, 2026",3:30 PM,Sat,(3) Notre Dame,58,,Stanford,7,,notre-dame,stanford
+434,7,"Oct 10, 2026",3:30 PM,Sat,Ohio,31,,Central Michigan,14,,ohio,central-michigan
+435,7,"Oct 10, 2026",4:15 PM,Sat,(5) Ohio State,45,,Maryland,16,,ohio-state,maryland
+436,7,"Oct 10, 2026",3:30 PM,Sat,Oklahoma,27,N,(1) Texas,24,,oklahoma,texas
+437,7,"Oct 10, 2026",12:00 PM,Sat,(18) Oklahoma State,42,,Central Florida,28,,oklahoma-state,central-florida
+438,7,"Oct 10, 2026",1:00 PM,Sat,Old Dominion,10,@,Appalachian State,3,,old-dominion,appalachian-state
+439,7,"Oct 10, 2026",6:00 PM,Sat,Oregon State,66,,San Diego State,14,,oregon-state,san-diego-state
+440,7,"Oct 10, 2026",8:00 PM,Sat,Purdue,41,,Minnesota,13,,purdue,minnesota
+441,7,"Oct 10, 2026",12:47 PM,Sat,South Carolina,38,@,(16) Florida,19,,south-carolina,florida
+442,7,"Oct 10, 2026",7:30 PM,Sat,(19) Southern California,31,@,Penn State,23,,southern-california,penn-state
+443,7,"Oct 10, 2026",4:15 PM,Sat,(15) Tennessee,24,@,Arkansas,17,,tennessee,arkansas
+444,7,"Oct 10, 2026",3:30 PM,Sat,(21) UCLA,17,@,(13) Oregon,15,,ucla,oregon
+445,7,"Oct 10, 2026",8:00 PM,Sat,(12) Utah,41,,Kansas,24,,utah,kansas
+446,7,"Oct 10, 2026",7:30 PM,Sat,Virginia,28,,Syracuse,25,,virginia,syracuse
+447,7,"Oct 10, 2026",12:00 PM,Sat,Wake Forest,38,@,North Carolina State,14,,wake-forest,north-carolina-state
+448,7,"Oct 10, 2026",3:30 PM,Sat,Western Michigan,38,,Kent State,7,,western-michigan,kent-state
+449,8,"Oct 13, 2026",8:00 PM,Tue,Jacksonville State,27,,Florida International,24,,jacksonville-state,florida-international
+450,8,"Oct 13, 2026",7:00 PM,Tue,Middle Tennessee State,33,,Delaware,30,,middle-tennessee-state,delaware
+451,8,"Oct 14, 2026",7:30 PM,Wed,Missouri State,24,,Kennesaw State,21,,missouri-state,kennesaw-state
+452,8,"Oct 14, 2026",8:00 PM,Wed,Western Kentucky,16,@,Sam Houston,3,,western-kentucky,sam-houston-state
+453,8,"Oct 15, 2026",7:30 PM,Thu,Alabama-Birmingham,30,,East Carolina,17,,alabama-birmingham,east-carolina
+454,8,"Oct 15, 2026",7:30 PM,Thu,Georgia Southern,23,@,Old Dominion,15,,georgia-southern,old-dominion
+455,8,"Oct 15, 2026",8:00 PM,Thu,Texas State,66,,Colorado State,27,,texas-state,colorado-state
+456,8,"Oct 16, 2026",8:00 PM,Fri,Appalachian State,35,@,Coastal Carolina,32,,appalachian-state,coastal-carolina
+457,8,"Oct 16, 2026",7:30 PM,Fri,Tulane,31,,Memphis,17,,tulane,memphis
+458,8,"Oct 16, 2026",8:00 PM,Fri,Washington,38,@,Purdue,26,,washington,purdue
+459,8,"Oct 17, 2026",3:30 PM,Sat,Air Force,41,,Nevada-Las Vegas,31,,air-force,nevada-las-vegas
+460,8,"Oct 17, 2026",7:00 PM,Sat,Arkansas,31,@,Vanderbilt,21,,arkansas,vanderbilt
+461,8,"Oct 17, 2026",7:00 PM,Sat,Arkansas State,23,@,Southern Mississippi,13,,arkansas-state,southern-mississippi
+462,8,"Oct 17, 2026",12:00 PM,Sat,Army,56,,Florida Atlantic,24,,army,florida-atlantic
+463,8,"Oct 17, 2026",3:30 PM,Sat,Auburn,27,@,(1) Georgia,24,,auburn,georgia
+464,8,"Oct 17, 2026",12:00 PM,Sat,Ball State,32,@,Bowling Green,31,,ball-state,bowling-green-state
+465,8,"Oct 17, 2026",12:00 PM,Sat,Boston College,27,,Pittsburgh,21,,boston-college,pittsburgh
+466,8,"Oct 17, 2026",7:30 PM,Sat,(8) Brigham Young,28,,(2) Notre Dame,24,,brigham-young,notre-dame
+467,8,"Oct 17, 2026",1:00 PM,Sat,Buffalo,25,,Massachusetts,18,,buffalo,massachusetts
+468,8,"Oct 17, 2026",1:00 PM,Sat,Charlotte,38,@,Temple,31,,charlotte,temple
+469,8,"Oct 17, 2026",12:00 PM,Sat,Clemson,37,,Charleston Southern,0,,clemson,
+470,8,"Oct 17, 2026",12:00 PM,Sat,Florida,27,@,(7) Texas,24,,florida,texas
+471,8,"Oct 17, 2026",7:30 PM,Sat,(20) Houston,35,,(18) Oklahoma State,32,,houston,oklahoma-state
+472,8,"Oct 17, 2026",12:00 PM,Sat,James Madison,49,,Georgia State,22,,james-madison,georgia-state
+473,8,"Oct 17, 2026",12:00 PM,Sat,Kansas State,35,,Kansas,24,,kansas-state,kansas
+474,8,"Oct 17, 2026",7:30 PM,Sat,(15) Kentucky,21,@,Oklahoma,13,,kentucky,oklahoma
+475,8,"Oct 17, 2026",5:00 PM,Sat,Louisiana,33,,Troy,6,,louisiana-lafayette,troy
+476,8,"Oct 17, 2026",12:00 PM,Sat,(22) Louisiana State,31,,(16) Mississippi State,0,,louisiana-state,mississippi-state
+477,8,"Oct 17, 2026",8:00 PM,Sat,Louisiana Tech,24,@,Louisiana-Monroe,0,,louisiana-tech,louisiana-monroe
+478,8,"Oct 17, 2026",7:30 PM,Sat,Louisville,34,@,Syracuse,26,,louisville,syracuse
+479,8,"Oct 17, 2026",7:00 PM,Sat,(3) Miami (FL),43,,Florida State,35,,miami-fl,florida-state
+480,8,"Oct 17, 2026",3:30 PM,Sat,Miami (OH),34,,Akron,14,,miami-oh,akron
+481,8,"Oct 17, 2026",3:30 PM,Sat,Michigan,21,,Penn State,18,,michigan,penn-state
+482,8,"Oct 17, 2026",3:30 PM,Sat,(9) Mississippi,31,,(13) Missouri,3,,mississippi,missouri
+483,8,"Oct 17, 2026",10:30 PM,Sat,New Mexico,21,@,Hawaii,10,,new-mexico,hawaii
+484,8,"Oct 17, 2026",3:30 PM,Sat,North Carolina,24,@,Duke,20,,north-carolina,duke
+485,8,"Oct 17, 2026",7:00 PM,Sat,North Dakota State,31,,Nevada,17,,north-dakota-state,nevada
+486,8,"Oct 17, 2026",12:00 PM,Sat,(25) Northwestern,24,@,Michigan State,21,,northwestern,michigan-state
+487,8,"Oct 17, 2026",10:00 PM,Sat,Ohio,48,@,Sacramento State,7,,ohio,sacramento-state
+488,8,"Oct 17, 2026",12:00 PM,Sat,(4) Ohio State,19,@,(5) Indiana,15,,ohio-state,indiana
+489,8,"Oct 17, 2026",11:00 PM,Sat,Oregon,17,,Nebraska,14,,oregon,nebraska
+490,8,"Oct 17, 2026",6:00 PM,Sat,Oregon State,48,,Washington State,30,,oregon-state,washington-state
+491,8,"Oct 17, 2026",12:30 PM,Sat,Rutgers,37,@,Maryland,30,,rutgers,maryland
+492,8,"Oct 17, 2026",10:30 PM,Sat,San Diego State,26,,Fresno State,23,,san-diego-state,fresno-state
+493,8,"Oct 17, 2026",9:00 PM,Sat,San Jose State,24,@,Texas-El Paso,11,,san-jose-state,texas-el-paso
+494,8,"Oct 17, 2026",7:00 PM,Sat,South Florida,29,,Kent State,2,,south-florida,kent-state
+495,8,"Oct 17, 2026",12:00 PM,Sat,(24) Southern Methodist,23,,Virginia,13,,southern-methodist,virginia
+496,8,"Oct 17, 2026",7:30 PM,Sat,Stanford,34,,Elon,7,,stanford,
+497,8,"Oct 17, 2026",3:30 PM,Sat,(14) Tennessee,26,,(6) Alabama,10,,tennessee,alabama
+498,8,"Oct 17, 2026",1:00 PM,Sat,Texas A&M,41,,Citadel,0,,texas-am,
+499,8,"Oct 17, 2026",7:00 PM,Sat,Texas Christian,17,@,Baylor,6,,texas-christian,baylor
+500,8,"Oct 17, 2026",3:30 PM,Sat,(10) Texas Tech,53,,Arizona State,25,,texas-tech,arizona-state
+501,8,"Oct 17, 2026",8:00 PM,Sat,Texas-San Antonio,38,,Navy,34,,texas-san-antonio,navy
+502,8,"Oct 17, 2026",3:30 PM,Sat,Toledo,34,@,Eastern Michigan,14,,toledo,eastern-michigan
+503,8,"Oct 17, 2026",4:30 PM,Sat,Tulsa,38,@,Rice,17,,tulsa,rice
+504,8,"Oct 17, 2026",7:30 PM,Sat,(12) UCLA,17,,Wisconsin,7,,ucla,wisconsin
+505,8,"Oct 17, 2026",10:15 PM,Sat,(11) Utah,27,@,Colorado,24,,utah,colorado
+506,8,"Oct 17, 2026",3:30 PM,Sat,Virginia Tech,34,,Georgia Tech,24,,virginia-tech,georgia-tech
+507,8,"Oct 17, 2026",10:30 PM,Sat,(21) Wake Forest,41,@,California,7,,wake-forest,california
+508,8,"Oct 17, 2026",12:00 PM,Sat,West Virginia,45,,Cincinnati,42,,west-virginia,cincinnati
+509,8,"Oct 17, 2026",1:30 PM,Sat,Western Michigan,21,@,Central Michigan,14,,western-michigan,central-michigan
+510,8,"Oct 17, 2026",3:30 PM,Sat,Wyoming,41,,Northern Illinois,23,,wyoming,northern-illinois
+511,9,"Oct 20, 2026",7:00 PM,Tue,Delaware,61,,Missouri State,38,,delaware,missouri-state
+512,9,"Oct 20, 2026",7:30 PM,Tue,Marshall,20,,South Alabama,13,,marshall,south-alabama
+513,9,"Oct 20, 2026",7:00 PM,Tue,Middle Tennessee State,26,@,Florida International,23,,middle-tennessee-state,florida-international
+514,9,"Oct 21, 2026",8:00 PM,Wed,New Mexico State,30,@,Sam Houston,24,,new-mexico-state,sam-houston-state
+515,9,"Oct 22, 2026",7:00 PM,Thu,Appalachian State,34,,James Madison,31,,appalachian-state,james-madison
+516,9,"Oct 22, 2026",7:00 PM,Thu,Liberty,34,@,Kennesaw State,6,,liberty,kennesaw-state
+517,9,"Oct 22, 2026",7:30 PM,Thu,Memphis,41,,East Carolina,34,,memphis,east-carolina
+518,9,"Oct 23, 2026",8:30 PM,Fri,Army,38,@,Tulsa,35,,army,tulsa
+519,9,"Oct 23, 2026",7:00 PM,Fri,Connecticut,35,,Massachusetts,16,,connecticut,massachusetts
+520,9,"Oct 23, 2026",7:00 PM,Fri,Duke,19,@,Virginia,16,,duke,virginia
+521,9,"Oct 23, 2026",10:30 PM,Fri,Stanford,31,,North Carolina State,28,,stanford,north-carolina-state
+522,9,"Oct 23, 2026",9:00 PM,Fri,Wyoming,28,,Air Force,14,,wyoming,air-force
+523,9,"Oct 24, 2026",3:30 PM,Sat,(13) Alabama,31,,Texas A&M,20,,alabama,texas-am
+524,9,"Oct 24, 2026",7:30 PM,Sat,(25) Arizona,39,,Iowa State,3,,arizona,iowa-state
+525,9,"Oct 24, 2026",3:45 PM,Sat,Arizona State,28,,Kansas State,17,,arizona-state,kansas-state
+526,9,"Oct 24, 2026",7:00 PM,Sat,Arkansas State,38,,Georgia State,32,,arkansas-state,georgia-state
+527,9,"Oct 24, 2026",3:30 PM,Sat,Ball State,34,,Sacramento State,17,,ball-state,sacramento-state
+528,9,"Oct 24, 2026",6:00 PM,Sat,(21) Boise State,31,@,Washington State,10,,boise-state,washington-state
+529,9,"Oct 24, 2026",3:30 PM,Sat,Boston College,49,@,Georgia Tech,27,,boston-college,georgia-tech
+530,9,"Oct 24, 2026",3:30 PM,Sat,Buffalo,31,,Bowling Green,24,,buffalo,bowling-green-state
+531,9,"Oct 24, 2026",3:30 PM,Sat,Central Florida,39,,(2) Brigham Young,31,,central-florida,brigham-young
+532,9,"Oct 24, 2026",12:00 PM,Sat,Cincinnati,37,,(8) Texas Tech,24,,cincinnati,texas-tech
+533,9,"Oct 24, 2026",6:30 PM,Sat,Colorado State,56,,San Diego State,49,,colorado-state,san-diego-state
+534,9,"Oct 24, 2026",12:00 PM,Sat,Florida Atlantic,51,,Rice,49,,florida-atlantic,rice
+535,9,"Oct 24, 2026",3:30 PM,Sat,Hawaii,56,@,Northern Illinois,21,,hawaii,northern-illinois
+536,9,"Oct 24, 2026",3:00 PM,Sat,Illinois,21,,Oregon,10,,illinois,oregon
+537,9,"Oct 24, 2026",12:00 PM,Sat,(6) Indiana,13,@,Michigan,6,,indiana,michigan
+538,9,"Oct 24, 2026",1:00 PM,Sat,Kansas,25,,Baylor,24,,kansas,baylor
+539,9,"Oct 24, 2026",1:00 PM,Sat,Kent State,35,,Akron,20,,kent-state,akron
+540,9,"Oct 24, 2026",7:30 PM,Sat,(12) Kentucky,34,,Vanderbilt,17,,kentucky,vanderbilt
+541,9,"Oct 24, 2026",12:00 PM,Sat,(18) Louisiana State,38,@,Auburn,17,,louisiana-state,auburn
+542,9,"Oct 24, 2026",5:00 PM,Sat,Louisiana Tech,26,,Old Dominion,0,,louisiana-tech,old-dominion
+543,9,"Oct 24, 2026",4:00 PM,Sat,Louisiana-Monroe,21,@,Troy,14,,louisiana-monroe,troy
+544,9,"Oct 24, 2026",12:00 PM,Sat,(1) Miami (FL),52,,Pittsburgh,23,,miami-fl,pittsburgh
+545,9,"Oct 24, 2026",1:00 PM,Sat,Miami (OH),28,@,Central Michigan,27,,miami-oh,central-michigan
+546,9,"Oct 24, 2026",3:30 PM,Sat,Minnesota,13,,(15) Iowa,10,,minnesota,iowa
+547,9,"Oct 24, 2026",5:00 PM,Sat,Nevada,28,,San Jose State,13,,nevada,san-jose-state
+548,9,"Oct 24, 2026",10:00 PM,Sat,New Mexico,21,,North Dakota State,16,,new-mexico,north-dakota-state
+549,9,"Oct 24, 2026",3:30 PM,Sat,North Texas,49,@,Navy,39,,north-texas,navy
+550,9,"Oct 24, 2026",12:00 PM,Sat,(24) Northwestern,42,,Rutgers,14,,northwestern,rutgers
+551,9,"Oct 24, 2026",4:00 PM,Sat,Ohio,24,,Eastern Michigan,20,,ohio,eastern-michigan
+552,9,"Oct 24, 2026",3:30 PM,Sat,Oklahoma,23,@,Mississippi State,15,,oklahoma,mississippi-state
+553,9,"Oct 24, 2026",7:00 PM,Sat,Oklahoma State,57,,Colorado,24,,oklahoma-state,colorado
+554,9,"Oct 24, 2026",3:30 PM,Sat,South Carolina,27,,(11) Tennessee,24,,south-carolina,tennessee
+555,9,"Oct 24, 2026",12:00 PM,Sat,(23) Southern Methodist,59,,California,20,,southern-methodist,california
+556,9,"Oct 24, 2026",5:00 PM,Sat,Southern Mississippi,35,,Louisiana,31,,southern-mississippi,louisiana-lafayette
+557,9,"Oct 24, 2026",7:30 PM,Sat,Syracuse,31,@,North Carolina,30,,syracuse,north-carolina
+558,9,"Oct 24, 2026",7:30 PM,Sat,(19) Texas,34,,(7) Mississippi,27,,texas,mississippi
+559,9,"Oct 24, 2026",7:30 PM,Sat,Texas State,20,,Utah State,17,,texas-state,utah-state
+560,9,"Oct 24, 2026",8:00 PM,Sat,Texas-San Antonio,42,@,Tulane,19,,texas-san-antonio,tulane
+561,9,"Oct 24, 2026",12:00 PM,Sat,Toledo,45,,Western Michigan,38,,toledo,western-michigan
+562,9,"Oct 24, 2026",3:30 PM,Sat,(9) UCLA,28,,Michigan State,10,,ucla,michigan-state
+563,9,"Oct 24, 2026",10:15 PM,Sat,(10) Utah,21,,(14) Houston,13,,utah,houston
+564,9,"Oct 24, 2026",7:00 PM,Sat,Virginia Tech,20,@,Clemson,16,,virginia-tech,clemson
+565,9,"Oct 24, 2026",12:00 PM,Sat,West Virginia,24,@,Texas Christian,20,,west-virginia,texas-christian
+566,9,"Oct 24, 2026",7:30 PM,Sat,Wisconsin,24,,(16) Southern California,7,,wisconsin,southern-california
+567,10,"Oct 27, 2026",7:00 PM,Tue,Delaware,35,@,Western Kentucky,21,,delaware,western-kentucky
+568,10,"Oct 27, 2026",8:00 PM,Tue,Missouri State,24,,Sam Houston,3,,missouri-state,sam-houston-state
+569,10,"Oct 28, 2026",8:00 PM,Wed,Jacksonville State,24,@,New Mexico State,0,,jacksonville-state,new-mexico-state
+570,10,"Oct 28, 2026",7:00 PM,Wed,Kennesaw State,44,@,Middle Tennessee State,28,,kennesaw-state,middle-tennessee-state
+571,10,"Oct 29, 2026",7:30 PM,Thu,North Texas,48,,Florida Atlantic,41,,north-texas,florida-atlantic
+572,10,"Oct 29, 2026",7:30 PM,Thu,Troy,24,@,James Madison,21,,troy,james-madison
+573,10,"Oct 30, 2026",7:30 PM,Fri,Baylor,41,@,Central Florida,9,,baylor,central-florida
+574,10,"Oct 30, 2026",10:30 PM,Fri,Sacramento State,31,,Kent State,10,,sacramento-state,kent-state
+575,10,"Oct 30, 2026",7:00 PM,Fri,Tulane,38,@,Charlotte,31,,tulane,charlotte
+576,10,"Oct 31, 2026",3:00 PM,Sat,Air Force,35,,Connecticut,26,,air-force,connecticut
+577,10,"Oct 31, 2026",10:00 PM,Sat,(20) Boise State,46,,Texas State,45,,boise-state,texas-state
+578,10,"Oct 31, 2026",3:30 PM,Sat,(8) Brigham Young,27,,Arizona State,20,,brigham-young,arizona-state
+579,10,"Oct 31, 2026",7:00 PM,Sat,Clemson,36,@,Florida State,24,,clemson,florida-state
+580,10,"Oct 31, 2026",2:00 PM,Sat,Coastal Carolina,31,@,Georgia State,20,,coastal-carolina,georgia-state
+581,10,"Oct 31, 2026",2:00 PM,Sat,Colorado,27,,Kansas State,24,,colorado,kansas-state
+582,10,"Oct 31, 2026",12:00 PM,Sat,Duke,47,,Boston College,2,,duke,boston-college
+583,10,"Oct 31, 2026",3:00 PM,Sat,East Carolina,17,,Temple,9,,east-carolina,temple
+584,10,"Oct 31, 2026",11:00 PM,Sat,Fresno State,38,,Oregon State,22,,fresno-state,oregon-state
+585,10,"Oct 31, 2026",3:30 PM,Sat,(3) Georgia,27,N,(17) Florida,8,,georgia,florida
+586,10,"Oct 31, 2026",6:30 PM,Sat,Georgia Southern,19,,Appalachian State,3,,georgia-southern,appalachian-state
+587,10,"Oct 31, 2026",12:00 PM,Sat,Illinois,20,@,Maryland,17,,illinois,maryland
+588,10,"Oct 31, 2026",3:30 PM,Sat,(4) Indiana,23,,Minnesota,16,,indiana,minnesota
+589,10,"Oct 31, 2026",12:10 PM,Sat,Iowa,30,,(25) Wisconsin,0,,iowa,wisconsin
+590,10,"Oct 31, 2026",7:00 PM,Sat,Iowa State,51,,(24) Oklahoma State,49,,iowa-state,oklahoma-state
+591,10,"Oct 31, 2026",3:30 PM,Sat,Liberty,49,,Florida International,10,,liberty,florida-international
+592,10,"Oct 31, 2026",3:00 PM,Sat,Louisiana Tech,35,@,South Alabama,20,,louisiana-tech,south-alabama
+593,10,"Oct 31, 2026",3:15 PM,Sat,Louisville,52,,Stanford,24,,louisville,stanford
+594,10,"Oct 31, 2026",1:00 PM,Sat,Marshall,36,@,Old Dominion,23,,marshall,old-dominion
+595,10,"Oct 31, 2026",8:00 PM,Sat,Memphis,49,,Army,22,,memphis,army
+596,10,"Oct 31, 2026",7:30 PM,Sat,(1) Miami (FL),38,@,North Carolina,35,,miami-fl,north-carolina
+597,10,"Oct 31, 2026",12:30 PM,Sat,Michigan,28,@,Rutgers,21,,michigan,rutgers
+598,10,"Oct 31, 2026",12:45 PM,Sat,(12) Mississippi,45,,Auburn,15,,mississippi,auburn
+599,10,"Oct 31, 2026",7:45 PM,Sat,(23) Missouri,34,@,Arkansas,10,,missouri,arkansas
+600,10,"Oct 31, 2026",10:30 PM,Sat,Nevada-Las Vegas,31,,Northern Illinois,24,,nevada-las-vegas,northern-illinois
+601,10,"Oct 31, 2026",4:00 PM,Sat,New Mexico,21,@,San Jose State,16,,new-mexico,san-jose-state
+602,10,"Oct 31, 2026",12:00 PM,Sat,North Carolina State,31,,California,10,,north-carolina-state,california
+603,10,"Oct 31, 2026",3:30 PM,Sat,North Dakota State,31,,Texas-El Paso,7,,north-dakota-state,texas-el-paso
+604,10,"Oct 31, 2026",12:00 PM,Sat,(5) Notre Dame,35,N,Navy,13,,notre-dame,navy
+605,10,"Oct 31, 2026",3:30 PM,Sat,Oregon,34,,(20) Northwestern,26,,oregon,northwestern
+606,10,"Oct 31, 2026",4:15 PM,Sat,Penn State,31,,Purdue,17,,penn-state,purdue
+607,10,"Oct 31, 2026",7:30 PM,Sat,Pittsburgh,34,,Georgia Tech,11,,pittsburgh,georgia-tech
+608,10,"Oct 31, 2026",7:00 PM,Sat,San Diego State,26,,Washington State,20,,san-diego-state,washington-state
+609,10,"Oct 31, 2026",4:15 PM,Sat,South Carolina,42,@,Oklahoma,25,,south-carolina,oklahoma
+610,10,"Oct 31, 2026",12:00 PM,Sat,South Florida,30,,Alabama-Birmingham,10,,south-florida,alabama-birmingham
+611,10,"Oct 31, 2026",7:30 PM,Sat,Southern California,30,,(2) Ohio State,18,,southern-california,ohio-state
+612,10,"Oct 31, 2026",3:30 PM,Sat,Southern Mississippi,35,@,Louisiana-Monroe,21,,southern-mississippi,louisiana-monroe
+613,10,"Oct 31, 2026",12:00 PM,Sat,Syracuse,30,,(19) Southern Methodist,27,,syracuse,southern-methodist
+614,10,"Oct 31, 2026",7:30 PM,Sat,(11) Texas,31,,Mississippi State,3,,texas,mississippi-state
+615,10,"Oct 31, 2026",3:30 PM,Sat,Texas Christian,22,,Kansas,16,,texas-christian,kansas
+616,10,"Oct 31, 2026",12:00 PM,Sat,(13) Texas Tech,34,,(22) Arizona,26,,texas-tech,arizona
+617,10,"Oct 31, 2026",4:15 PM,Sat,(7) UCLA,27,,Nevada,0,,ucla,nevada
+618,10,"Oct 31, 2026",3:45 PM,Sat,(6) Utah,49,@,Cincinnati,25,,utah,cincinnati
+619,10,"Oct 31, 2026",3:30 PM,Sat,Utah State,31,,Colorado State,14,,utah-state,colorado-state
+620,10,"Oct 31, 2026",3:45 PM,Sat,(14) Wake Forest,51,,Virginia,7,,wake-forest,virginia
+621,10,"Oct 31, 2026",8:00 PM,Sat,Washington,17,@,Nebraska,10,,washington,nebraska
+622,10,"Oct 31, 2026",12:00 PM,Sat,Western Michigan,23,,Bowling Green,10,,western-michigan,bowling-green-state
+623,11,"Nov 3, 2026",8:00 PM,Tue,Buffalo,34,@,Miami (OH),31,,buffalo,miami-oh
+624,11,"Nov 3, 2026",7:00 PM,Tue,Ohio,28,@,Akron,20,,ohio,akron
+625,11,"Nov 4, 2026",7:30 PM,Wed,Central Michigan,35,N,Eastern Michigan,7,,central-michigan,eastern-michigan
+626,11,"Nov 4, 2026",7:00 PM,Wed,Massachusetts,31,,Ball State,30,,massachusetts,ball-state
+627,11,"Nov 4, 2026",7:00 PM,Wed,Toledo,20,@,Sacramento State,17,,toledo,sacramento-state
+628,11,"Nov 5, 2026",7:30 PM,Thu,Florida Atlantic,60,,Texas-San Antonio,29,,florida-atlantic,texas-san-antonio
+629,11,"Nov 5, 2026",8:00 PM,Thu,James Madison,54,@,Southern Mississippi,23,,james-madison,southern-mississippi
+630,11,"Nov 6, 2026",10:15 PM,Fri,(24) Arizona,29,,Texas Christian,28,,arizona,texas-christian
+631,11,"Nov 6, 2026",7:30 PM,Fri,East Carolina,20,,South Florida,17,,east-carolina,south-florida
+632,11,"Nov 6, 2026",8:00 PM,Fri,Illinois,24,,Nebraska,13,,illinois,nebraska
+633,11,"Nov 6, 2026",9:00 PM,Fri,(22) New Mexico,31,@,Nevada,3,,new-mexico,nevada
+634,11,"Nov 6, 2026",7:00 PM,Fri,Southern Methodist,51,,Virginia Tech,28,,southern-methodist,virginia-tech
+635,11,"Nov 7, 2026",7:30 PM,Sat,Air Force,24,@,Army,21,,air-force,army
+636,11,"Nov 7, 2026",3:30 PM,Sat,(9) Alabama,31,@,(15) Louisiana State,13,,alabama,louisiana-state
+637,11,"Nov 7, 2026",3:30 PM,Sat,Alabama-Birmingham,23,,Charlotte,12,,alabama-birmingham,charlotte
+638,11,"Nov 7, 2026",7:30 PM,Sat,Arizona State,20,,Colorado,10,,arizona-state,colorado
+639,11,"Nov 7, 2026",12:45 PM,Sat,Auburn,26,,Arkansas,23,,auburn,arkansas
+640,11,"Nov 7, 2026",12:00 PM,Sat,Baylor,42,,Iowa State,31,,baylor,iowa-state
+641,11,"Nov 7, 2026",6:00 PM,Sat,(20) Boise State,64,@,Colorado State,38,,boise-state,colorado-state
+642,11,"Nov 7, 2026",3:45 PM,Sat,Central Florida,33,@,Kansas,32,,central-florida,kansas
+643,11,"Nov 7, 2026",12:00 PM,Sat,Clemson,18,@,Syracuse,13,,clemson,syracuse
+644,11,"Nov 7, 2026",12:30 PM,Sat,Duke,41,@,North Carolina State,3,,duke,north-carolina-state
+645,11,"Nov 7, 2026",4:00 PM,Sat,Florida International,23,,Missouri State,20,,florida-international,missouri-state
+646,11,"Nov 7, 2026",12:00 PM,Sat,Florida State,31,@,Boston College,24,,florida-state,boston-college
+647,11,"Nov 7, 2026",7:30 PM,Sat,(2) Georgia,42,@,(12) Mississippi,7,,georgia,mississippi
+648,11,"Nov 7, 2026",3:30 PM,Sat,Georgia Southern,49,,Marshall,13,,georgia-southern,marshall
+649,11,"Nov 7, 2026",2:30 PM,Sat,Georgia State,39,@,Appalachian State,23,,georgia-state,appalachian-state
+650,11,"Nov 7, 2026",9:30 PM,Sat,Hawaii,17,@,Texas-El Paso,14,,hawaii,texas-el-paso
+651,11,"Nov 7, 2026",3:30 PM,Sat,(17) Houston,31,,Cincinnati,24,,houston,cincinnati
+652,11,"Nov 7, 2026",7:30 PM,Sat,(21) Iowa,24,@,Northwestern,10,,iowa,northwestern
+653,11,"Nov 7, 2026",7:00 PM,Sat,Jacksonville State,47,,Sam Houston,14,,jacksonville-state,sam-houston-state
+654,11,"Nov 7, 2026",3:00 PM,Sat,Kennesaw State,42,,Delaware,40,,kennesaw-state,delaware
+655,11,"Nov 7, 2026",5:00 PM,Sat,Liberty,30,@,New Mexico State,14,,liberty,new-mexico-state
+656,11,"Nov 7, 2026",5:00 PM,Sat,Louisiana,28,,South Alabama,26,,louisiana-lafayette,south-alabama
+657,11,"Nov 7, 2026",4:00 PM,Sat,Louisiana Tech,41,@,Troy,17,,louisiana-tech,troy
+658,11,"Nov 7, 2026",3:00 PM,Sat,Louisiana-Monroe,19,@,Arkansas State,17,,louisiana-monroe,arkansas-state
+659,11,"Nov 7, 2026",7:30 PM,Sat,Louisville,44,@,Georgia Tech,17,,louisville,georgia-tech
+660,11,"Nov 7, 2026",12:30 PM,Sat,Maryland,34,@,Purdue,29,,maryland,purdue
+661,11,"Nov 7, 2026",7:30 PM,Sat,Michigan State,15,@,Michigan,6,,michigan-state,michigan
+662,11,"Nov 7, 2026",3:30 PM,Sat,Middle Tennessee State,51,,Western Kentucky,42,,middle-tennessee-state,western-kentucky
+663,11,"Nov 7, 2026",3:30 PM,Sat,Navy,42,,Temple,35,,navy,temple
+664,11,"Nov 7, 2026",12:00 PM,Sat,North Carolina,38,@,Connecticut,21,,north-carolina,connecticut
+665,11,"Nov 7, 2026",4:00 PM,Sat,North Texas,52,,Rice,23,,north-texas,rice
+666,11,"Nov 7, 2026",7:30 PM,Sat,(4) Notre Dame,31,,(1) Miami (FL),24,,notre-dame,miami-fl
+667,11,"Nov 7, 2026",7:55 PM,Sat,Oklahoma,23,@,(25) Florida,7,,oklahoma,florida
+668,11,"Nov 7, 2026",1:00 PM,Sat,Oklahoma State,66,@,Kansas State,28,,oklahoma-state,kansas-state
+669,11,"Nov 7, 2026",1:00 PM,Sat,Old Dominion,21,@,Coastal Carolina,8,,old-dominion,coastal-carolina
+670,11,"Nov 7, 2026",3:30 PM,Sat,Oregon,41,@,(11) Ohio State,28,,oregon,ohio-state
+671,11,"Nov 7, 2026",3:30 PM,Sat,Penn State,28,@,Washington,25,,penn-state,washington
+672,11,"Nov 7, 2026",4:00 PM,Sat,San Jose State,30,,Northern Illinois,19,,san-jose-state,northern-illinois
+673,11,"Nov 7, 2026",3:00 PM,Sat,(23) South Carolina,17,,Texas A&M,9,,south-carolina,texas-am
+674,11,"Nov 7, 2026",6:15 PM,Sat,(16) Tennessee,34,,(8) Kentucky,6,,tennessee,kentucky
+675,11,"Nov 7, 2026",12:00 PM,Sat,(10) Texas,34,@,(19) Missouri,20,,texas,missouri
+676,11,"Nov 7, 2026",10:30 PM,Sat,Texas State,42,@,Oregon State,21,,texas-state,oregon-state
+677,11,"Nov 7, 2026",9:30 PM,Sat,(13) Texas Tech,53,,West Virginia,48,,texas-tech,west-virginia
+678,11,"Nov 7, 2026",12:00 PM,Sat,Tulsa,60,@,Tulane,10,,tulsa,tulane
+679,11,"Nov 7, 2026",12:00 PM,Sat,(5) UCLA,34,@,Minnesota,20,,ucla,minnesota
+680,11,"Nov 7, 2026",12:00 PM,Sat,(3) Utah,28,,(7) Brigham Young,20,,utah,brigham-young
+681,11,"Nov 7, 2026",9:30 PM,Sat,Utah State,17,,Fresno State,10,,utah-state,fresno-state
+682,11,"Nov 7, 2026",4:15 PM,Sat,Vanderbilt,25,@,Mississippi State,23,,vanderbilt,mississippi-state
+683,11,"Nov 7, 2026",3:30 PM,Sat,(14) Wake Forest,77,,Merrimack,0,,wake-forest,
+684,11,"Nov 7, 2026",4:15 PM,Sat,Wisconsin,31,,Rutgers,10,,wisconsin,rutgers
+685,11,"Nov 7, 2026",10:30 PM,Sat,Wyoming,41,@,Nevada-Las Vegas,35,,wyoming,nevada-las-vegas
+686,12,"Nov 10, 2026",7:00 PM,Tue,Bowling Green,33,,Kent State,28,,bowling-green-state,kent-state
+687,12,"Nov 10, 2026",8:00 PM,Tue,Miami (OH),34,,Ohio,17,,miami-oh,ohio
+688,12,"Nov 10, 2026",7:00 PM,Tue,Western Michigan,42,@,Akron,14,,western-michigan,akron
+689,12,"Nov 11, 2026",7:30 PM,Wed,Buffalo,28,@,Ball State,7,,buffalo,ball-state
+690,12,"Nov 11, 2026",7:30 PM,Wed,Central Michigan,28,,Sacramento State,7,,central-michigan,sacramento-state
+691,12,"Nov 11, 2026",7:30 PM,Wed,Toledo,24,,Massachusetts,0,,toledo,massachusetts
+692,12,"Nov 12, 2026",9:00 PM,Thu,Louisiana,42,@,Louisiana-Monroe,21,,louisiana-lafayette,louisiana-monroe
+693,12,"Nov 12, 2026",8:00 PM,Thu,Memphis,52,@,South Florida,41,,memphis,south-florida
+694,12,"Nov 13, 2026",10:15 PM,Fri,Colorado,42,,(14) Houston,32,,colorado,houston
+695,12,"Nov 13, 2026",7:00 PM,Fri,Florida State,16,@,Pittsburgh,10,,florida-state,pittsburgh
+696,12,"Nov 13, 2026",9:00 PM,Fri,(4) UCLA,22,,Illinois,14,,ucla,illinois
+697,12,"Nov 14, 2026",7:00 PM,Sat,Air Force,24,,San Jose State,3,,air-force,san-jose-state
+698,12,"Nov 14, 2026",12:45 PM,Sat,(7) Alabama,21,@,Vanderbilt,6,,alabama,vanderbilt
+699,12,"Nov 14, 2026",1:00 PM,Sat,Alabama-Birmingham,36,@,Temple,10,,alabama-birmingham,temple
+700,12,"Nov 14, 2026",6:00 PM,Sat,Appalachian State,20,@,Marshall,16,,appalachian-state,marshall
+701,12,"Nov 14, 2026",5:30 PM,Sat,Arizona State,26,@,Central Florida,13,,arizona-state,central-florida
+702,12,"Nov 14, 2026",7:45 PM,Sat,Arkansas,34,,(20) South Carolina,6,,arkansas,south-carolina
+703,12,"Nov 14, 2026",4:15 PM,Sat,Auburn,41,@,Mississippi State,9,,auburn,mississippi-state
+704,12,"Nov 14, 2026",6:00 PM,Sat,(17) Boise State,46,,Oregon State,41,,boise-state,oregon-state
+705,12,"Nov 14, 2026",7:00 PM,Sat,(12) Brigham Young,28,,Baylor,7,,brigham-young,baylor
+706,12,"Nov 14, 2026",1:00 PM,Sat,Coastal Carolina,28,,Arkansas State,21,,coastal-carolina,arkansas-state
+707,12,"Nov 14, 2026",12:00 PM,Sat,Connecticut,46,,James Madison,22,,connecticut,james-madison
+708,12,"Nov 14, 2026",3:00 PM,Sat,Delaware,24,,Florida International,16,,delaware,florida-international
+709,12,"Nov 14, 2026",1:00 PM,Sat,East Carolina,17,@,Charlotte,16,,east-carolina,charlotte
+710,12,"Nov 14, 2026",6:15 PM,Sat,Florida,21,@,(13) Kentucky,14,,florida,kentucky
+711,12,"Nov 14, 2026",3:30 PM,Sat,(1) Georgia,48,,Missouri,21,,georgia,missouri
+712,12,"Nov 14, 2026",3:30 PM,Sat,Georgia Southern,34,@,Georgia State,17,,georgia-southern,georgia-state
+713,12,"Nov 14, 2026",12:30 PM,Sat,Georgia Tech,20,@,Clemson,6,,georgia-tech,clemson
+714,12,"Nov 14, 2026",3:30 PM,Sat,(6) Indiana,27,,(15) Southern California,13,,indiana,southern-california
+715,12,"Nov 14, 2026",7:30 PM,Sat,(16) Iowa,28,,Purdue,7,,iowa,purdue
+716,12,"Nov 14, 2026",12:00 PM,Sat,Iowa State,41,,Cincinnati,13,,iowa-state,cincinnati
+717,12,"Nov 14, 2026",3:30 PM,Sat,Kansas,37,@,West Virginia,14,,kansas,west-virginia
+718,12,"Nov 14, 2026",2:00 PM,Sat,Kennesaw State,26,@,Sam Houston,7,,kennesaw-state,sam-houston-state
+719,12,"Nov 14, 2026",3:30 PM,Sat,Liberty,28,,Middle Tennessee State,23,,liberty,middle-tennessee-state
+720,12,"Nov 14, 2026",5:00 PM,Sat,Louisiana Tech,63,,Southern Mississippi,31,,louisiana-tech,southern-mississippi
+721,12,"Nov 14, 2026",7:00 PM,Sat,Louisville,16,@,North Carolina,14,,louisville,north-carolina
+722,12,"Nov 14, 2026",12:00 PM,Sat,Maryland,24,,Wisconsin,21,,maryland,wisconsin
+723,12,"Nov 14, 2026",12:00 PM,Sat,(5) Miami (FL),36,,Duke,25,,miami-fl,duke
+724,12,"Nov 14, 2026",3:00 PM,Sat,Missouri State,27,,New Mexico State,21,,missouri-state,new-mexico-state
+725,12,"Nov 14, 2026",12:30 PM,Sat,Nebraska,31,@,Rutgers,0,,nebraska,rutgers
+726,12,"Nov 14, 2026",3:30 PM,Sat,Nevada,28,@,Northern Illinois,7,,nevada,northern-illinois
+727,12,"Nov 14, 2026",7:30 PM,Sat,Nevada-Las Vegas,21,@,(23) New Mexico,17,,nevada-las-vegas,new-mexico
+728,12,"Nov 14, 2026",11:00 PM,Sat,North Dakota State,21,@,Hawaii,13,,north-dakota-state,hawaii
+729,12,"Nov 14, 2026",3:30 PM,Sat,(3) Notre Dame,41,,Boston College,7,,notre-dame,boston-college
+730,12,"Nov 14, 2026",12:00 PM,Sat,(21) Ohio State,28,,Northwestern,19,,ohio-state,northwestern
+731,12,"Nov 14, 2026",3:30 PM,Sat,(18) Oregon,31,,Michigan,7,,oregon,michigan
+732,12,"Nov 14, 2026",7:00 PM,Sat,Penn State,42,,Minnesota,14,,penn-state,minnesota
+733,12,"Nov 14, 2026",9:30 PM,Sat,San Diego State,30,,Utah State,13,,san-diego-state,utah-state
+734,12,"Nov 14, 2026",7:00 PM,Sat,South Alabama,27,,Troy,14,,south-alabama,troy
+735,12,"Nov 14, 2026",7:30 PM,Sat,Stanford,40,@,Virginia Tech,22,,stanford,virginia-tech
+736,12,"Nov 14, 2026",12:00 PM,Sat,Syracuse,34,@,North Carolina State,31,,syracuse,north-carolina-state
+737,12,"Nov 14, 2026",3:00 PM,Sat,(9) Tennessee,22,@,Texas A&M,7,,tennessee,texas-am
+738,12,"Nov 14, 2026",7:30 PM,Sat,(8) Texas,22,@,(24) Louisiana State,21,,texas,louisiana-state
+739,12,"Nov 14, 2026",2:00 PM,Sat,Texas Christian,20,,Kansas State,10,,texas-christian,kansas-state
+740,12,"Nov 14, 2026",4:00 PM,Sat,Texas State,37,,Fresno State,35,,texas-state,fresno-state
+741,12,"Nov 14, 2026",9:30 PM,Sat,(10) Texas Tech,52,@,Oklahoma State,27,,texas-tech,oklahoma-state
+742,12,"Nov 14, 2026",9:00 PM,Sat,Texas-San Antonio,35,,North Texas,16,,texas-san-antonio,north-texas
+743,12,"Nov 14, 2026",4:30 PM,Sat,Tulane,20,@,Rice,17,,tulane,rice
+744,12,"Nov 14, 2026",7:15 PM,Sat,Tulsa,38,,Florida Atlantic,21,,tulsa,florida-atlantic
+745,12,"Nov 14, 2026",10:30 PM,Sat,(2) Utah,40,@,(22) Arizona,39,,utah,arizona
+746,12,"Nov 14, 2026",3:30 PM,Sat,Virginia,36,,California,7,,virginia,california
+747,12,"Nov 14, 2026",12:00 PM,Sat,(11) Wake Forest,49,@,(25) Southern Methodist,7,,wake-forest,southern-methodist
+748,12,"Nov 14, 2026",5:30 PM,Sat,Washington,21,@,Michigan State,14,,washington,michigan-state
+749,12,"Nov 14, 2026",10:30 PM,Sat,Washington State,73,,Colorado State,7,,washington-state,colorado-state
+750,12,"Nov 14, 2026",3:30 PM,Sat,Western Kentucky,34,,Jacksonville State,24,,western-kentucky,jacksonville-state
+751,12,"Nov 14, 2026",10:00 PM,Sat,Wyoming,27,@,Texas-El Paso,15,,wyoming,texas-el-paso
+752,12,"Nov 15, 2026",1:00 PM,Sun,Oklahoma,24,,(19) Mississippi,17,,oklahoma,mississippi
+753,13,"Nov 17, 2026",7:00 PM,Tue,Miami (OH),20,@,Kent State,3,,miami-oh,kent-state
+754,13,"Nov 17, 2026",7:00 PM,Tue,Ohio,35,,Ball State,28,,ohio,ball-state
+755,13,"Nov 17, 2026",6:00 PM,Tue,Western Michigan,34,,Eastern Michigan,27,,western-michigan,eastern-michigan
+756,13,"Nov 18, 2026",7:00 PM,Wed,Akron,34,@,Massachusetts,33,,akron,massachusetts
+757,13,"Nov 18, 2026",7:30 PM,Wed,Buffalo,40,,Central Michigan,21,,buffalo,central-michigan
+758,13,"Nov 19, 2026",7:30 PM,Thu,Rice,31,@,Temple,27,,rice,temple
+759,13,"Nov 20, 2026",8:00 PM,Fri,Air Force,52,,Texas-El Paso,3,,air-force,texas-el-paso
+760,13,"Nov 20, 2026",6:00 PM,Fri,Central Florida,48,,Iowa State,17,,central-florida,iowa-state
+761,13,"Nov 20, 2026",7:30 PM,Fri,Clemson,20,@,Duke,10,,clemson,duke
+762,13,"Nov 20, 2026",9:00 PM,Fri,New Mexico,24,@,Wyoming,17,,new-mexico,wyoming
+763,13,"Nov 20, 2026",8:00 PM,Fri,(14) Oregon,45,@,Michigan State,7,,oregon,michigan-state
+764,13,"Nov 20, 2026",7:30 PM,Fri,Toledo,19,,Bowling Green,0,,toledo,bowling-green-state
+765,13,"Nov 21, 2026",2:00 PM,Sat,(7) Alabama,47,,Chattanooga,0,,alabama,
+766,13,"Nov 21, 2026",2:30 PM,Sat,Appalachian State,17,,Louisiana-Monroe,16,,appalachian-state,louisiana-monroe
+767,13,"Nov 21, 2026",7:00 PM,Sat,(19) Arizona,35,@,Kansas State,28,,arizona,kansas-state
+768,13,"Nov 21, 2026",3:30 PM,Sat,Auburn,59,,Samford,17,,auburn,
+769,13,"Nov 21, 2026",12:00 PM,Sat,Boston College,27,,Syracuse,15,,boston-college,syracuse
+770,13,"Nov 21, 2026",12:00 PM,Sat,(12) Brigham Young,31,@,Kansas,29,,brigham-young,kansas
+771,13,"Nov 21, 2026",12:00 PM,Sat,Cincinnati,35,,Colorado,28,,cincinnati,colorado
+772,13,"Nov 21, 2026",3:30 PM,Sat,Connecticut,29,,Old Dominion,21,,connecticut,old-dominion
+773,13,"Nov 21, 2026",3:00 PM,Sat,Delaware,42,@,New Mexico State,30,,delaware,new-mexico-state
+774,13,"Nov 21, 2026",12:00 PM,Sat,East Carolina,10,@,Army,6,,east-carolina,army
+775,13,"Nov 21, 2026",12:02 PM,Sat,(23) Florida,34,,Vanderbilt,27,,florida,vanderbilt
+776,13,"Nov 21, 2026",2:30 PM,Sat,Florida Atlantic,35,,South Florida,14,,florida-atlantic,south-florida
+777,13,"Nov 21, 2026",7:30 PM,Sat,Fresno State,49,,Colorado State,42,,fresno-state,colorado-state
+778,13,"Nov 21, 2026",7:30 PM,Sat,(1) Georgia,34,@,South Carolina,6,,georgia,south-carolina
+779,13,"Nov 21, 2026",4:00 PM,Sat,Georgia Southern,45,@,Troy,7,,georgia-southern,troy
+780,13,"Nov 21, 2026",1:00 PM,Sat,(20) Houston,34,@,West Virginia,31,,houston,west-virginia
+781,13,"Nov 21, 2026",2:30 PM,Sat,(13) Iowa,34,@,Illinois,17,,iowa,illinois
+782,13,"Nov 21, 2026",2:00 PM,Sat,Jacksonville State,25,,Missouri State,20,,jacksonville-state,missouri-state
+783,13,"Nov 21, 2026",3:00 PM,Sat,Kennesaw State,35,,Florida International,24,,kennesaw-state,florida-international
+784,13,"Nov 21, 2026",1:00 PM,Sat,(22) Liberty,45,,Western Kentucky,14,,liberty,western-kentucky
+785,13,"Nov 21, 2026",3:00 PM,Sat,Louisiana,38,,Coastal Carolina,24,,louisiana-lafayette,coastal-carolina
+786,13,"Nov 21, 2026",7:00 PM,Sat,Louisiana Tech,48,,Arkansas State,3,,louisiana-tech,arkansas-state
+787,13,"Nov 21, 2026",7:30 PM,Sat,(21) Louisville,42,,Pittsburgh,10,,louisville,pittsburgh
+788,13,"Nov 21, 2026",4:00 PM,Sat,Marshall,28,,Georgia State,27,,marshall,georgia-state
+789,13,"Nov 21, 2026",7:00 PM,Sat,(5) Miami (FL),28,,Virginia Tech,20,,miami-fl,virginia-tech
+790,13,"Nov 21, 2026",3:30 PM,Sat,Michigan,18,,(4) UCLA,16,,michigan,ucla
+791,13,"Nov 21, 2026",2:00 PM,Sat,Middle Tennessee State,31,@,Sam Houston,28,,middle-tennessee-state,sam-houston-state
+792,13,"Nov 21, 2026",12:00 PM,Sat,Minnesota,20,,Northwestern,17,,minnesota,northwestern
+793,13,"Nov 21, 2026",12:00 PM,Sat,(25) Mississippi,59,,Wofford,17,,mississippi,
+794,13,"Nov 21, 2026",1:00 PM,Sat,Mississippi State,34,,Tennessee Tech,16,,mississippi-state,
+795,13,"Nov 21, 2026",7:30 PM,Sat,Missouri,28,,(17) Kentucky,14,,missouri,kentucky
+796,13,"Nov 21, 2026",12:00 PM,Sat,Navy,38,,(24) Memphis,34,,navy,memphis
+797,13,"Nov 21, 2026",12:00 PM,Sat,Nebraska,31,,(16) Ohio State,28,,nebraska,ohio-state
+798,13,"Nov 21, 2026",10:30 PM,Sat,Nevada,16,,Hawaii,8,,nevada,hawaii
+799,13,"Nov 21, 2026",7:00 PM,Sat,Nevada-Las Vegas,24,@,San Jose State,22,,nevada-las-vegas,san-jose-state
+800,13,"Nov 21, 2026",3:30 PM,Sat,North Carolina State,28,@,Florida State,10,,north-carolina-state,florida-state
+801,13,"Nov 21, 2026",4:00 PM,Sat,North Dakota State,31,,Northern Illinois,25,,north-dakota-state,northern-illinois
+802,13,"Nov 21, 2026",7:30 PM,Sat,(3) Notre Dame,24,,Southern Methodist,3,,notre-dame,southern-methodist
+803,13,"Nov 21, 2026",3:45 PM,Sat,Oklahoma,28,,Texas A&M,7,,oklahoma,texas-am
+804,13,"Nov 21, 2026",10:15 PM,Sat,Oklahoma State,30,@,Arizona State,27,,oklahoma-state,arizona-state
+805,13,"Nov 21, 2026",10:30 PM,Sat,Oregon State,31,,Utah State,24,,oregon-state,utah-state
+806,13,"Nov 21, 2026",3:30 PM,Sat,Rutgers,25,@,Penn State,24,,rutgers,penn-state
+807,13,"Nov 21, 2026",9:30 PM,Sat,San Diego State,22,@,(15) Boise State,20,,san-diego-state,boise-state
+808,13,"Nov 21, 2026",4:00 PM,Sat,South Alabama,40,@,Southern Mississippi,35,,south-alabama,southern-mississippi
+809,13,"Nov 21, 2026",6:15 PM,Sat,(18) Southern California,35,,Maryland,21,,southern-california,maryland
+810,13,"Nov 21, 2026",7:30 PM,Sat,Stanford,44,@,California,28,,stanford,california
+811,13,"Nov 21, 2026",3:30 PM,Sat,(9) Tennessee,27,,Louisiana State,13,,tennessee,louisiana-state
+812,13,"Nov 21, 2026",3:30 PM,Sat,(8) Texas,45,,Arkansas,3,,texas,arkansas
+813,13,"Nov 21, 2026",6:00 PM,Sat,Texas State,42,,Washington State,14,,texas-state,washington-state
+814,13,"Nov 21, 2026",3:30 PM,Sat,(11) Texas Tech,20,@,Baylor,10,,texas-tech,baylor
+815,13,"Nov 21, 2026",8:00 PM,Sat,Texas-San Antonio,19,@,Alabama-Birmingham,17,,texas-san-antonio,alabama-birmingham
+816,13,"Nov 21, 2026",12:00 PM,Sat,Tulane,28,,North Texas,24,,tulane,north-texas
+817,13,"Nov 21, 2026",2:00 PM,Sat,Tulsa,42,,Charlotte,14,,tulsa,charlotte
+818,13,"Nov 21, 2026",9:00 PM,Sat,(2) Utah,38,@,Texas Christian,17,,utah,texas-christian
+819,13,"Nov 21, 2026",12:30 PM,Sat,Virginia,41,,North Carolina,24,,virginia,north-carolina
+820,13,"Nov 21, 2026",12:00 PM,Sat,(10) Wake Forest,50,@,Georgia Tech,29,,wake-forest,georgia-tech
+821,13,"Nov 21, 2026",3:30 PM,Sat,Washington,27,,(6) Indiana,24,,washington,indiana
+822,13,"Nov 21, 2026",12:00 PM,Sat,Wisconsin,42,@,Purdue,10,,wisconsin,purdue
+823,14,"Nov 24, 2026",7:00 PM,Tue,Eastern Michigan,17,,Kent State,12,,eastern-michigan,kent-state
+824,14,"Nov 24, 2026",7:00 PM,Tue,Miami (OH),28,@,Western Michigan,24,,miami-oh,western-michigan
+825,14,"Nov 26, 2026",8:00 PM,Thu,(9) Texas Tech,48,,Texas Christian,27,,texas-tech,texas-christian
+826,14,"Nov 27, 2026",12:00 PM,Fri,Buffalo,17,@,Akron,9,,buffalo,akron
+827,14,"Nov 27, 2026",3:30 PM,Fri,(20) Florida,26,@,Florida State,10,,florida,florida-state
+828,14,"Nov 27, 2026",12:00 PM,Fri,(13) Iowa,31,,Nebraska,7,,iowa,nebraska
+829,14,"Nov 27, 2026",12:00 PM,Fri,(23) Mississippi,41,,Mississippi State,17,,mississippi,mississippi-state
+830,14,"Nov 27, 2026",4:30 PM,Fri,New Mexico,42,,Air Force,19,,new-mexico,air-force
+831,14,"Nov 27, 2026",3:30 PM,Fri,North Dakota State,38,@,San Jose State,31,,north-dakota-state,san-jose-state
+832,14,"Nov 27, 2026",3:00 PM,Fri,South Alabama,20,,Appalachian State,13,,south-alabama,appalachian-state
+833,14,"Nov 27, 2026",3:30 PM,Fri,Temple,35,@,Memphis,31,,temple,memphis
+834,14,"Nov 27, 2026",7:30 PM,Fri,(5) Texas,16,@,Texas A&M,6,,texas,texas-am
+835,14,"Nov 27, 2026",12:00 PM,Fri,Texas-San Antonio,28,,Tulsa,22,,texas-san-antonio,tulsa
+836,14,"Nov 27, 2026",12:00 PM,Fri,Toledo,34,@,Ohio,31,,toledo,ohio
+837,14,"Nov 27, 2026",9:00 PM,Fri,(2) Utah,52,,West Virginia,28,,utah,west-virginia
+838,14,"Nov 27, 2026",7:30 PM,Fri,Wisconsin,28,,Minnesota,5,,wisconsin,minnesota
+839,14,"Nov 28, 2026",9:00 PM,Sat,(16) Arizona,42,,Arizona State,21,,arizona,arizona-state
+840,14,"Nov 28, 2026",3:00 PM,Sat,Arkansas State,21,,Troy,7,,arkansas-state,troy
+841,14,"Nov 28, 2026",2:00 PM,Sat,Army,35,@,Rice,17,,army,rice
+842,14,"Nov 28, 2026",7:30 PM,Sat,Auburn,30,@,(6) Alabama,23,,auburn,alabama
+843,14,"Nov 28, 2026",6:00 PM,Sat,(22) Boise State,49,@,Colorado State,28,,boise-state,colorado-state
+844,14,"Nov 28, 2026",3:30 PM,Sat,(11) Brigham Young,42,,Cincinnati,10,,brigham-young,cincinnati
+845,14,"Nov 28, 2026",7:30 PM,Sat,California,41,,Pittsburgh,17,,california,pittsburgh
+846,14,"Nov 28, 2026",12:00 PM,Sat,Central Michigan,17,@,Ball State,10,,central-michigan,ball-state
+847,14,"Nov 28, 2026",3:00 PM,Sat,Clemson,21,,South Carolina,17,,clemson,south-carolina
+848,14,"Nov 28, 2026",2:00 PM,Sat,Colorado,47,,Central Florida,28,,colorado,central-florida
+849,14,"Nov 28, 2026",12:00 PM,Sat,Connecticut,17,@,Wyoming,10,,connecticut,wyoming
+850,14,"Nov 28, 2026",1:00 PM,Sat,Florida Atlantic,42,@,East Carolina,16,,florida-atlantic,east-carolina
+851,14,"Nov 28, 2026",2:00 PM,Sat,Florida International,28,,Sam Houston,16,,florida-international,sam-houston-state
+852,14,"Nov 28, 2026",3:30 PM,Sat,(1) Georgia,63,,Georgia Tech,0,,georgia,georgia-tech
+853,14,"Nov 28, 2026",12:00 PM,Sat,Georgia Southern,41,,Louisiana Tech,3,,georgia-southern,louisiana-tech
+854,14,"Nov 28, 2026",11:00 PM,Sat,Hawaii,16,,Sacramento State,13,,hawaii,sacramento-state
+855,14,"Nov 28, 2026",9:30 PM,Sat,(17) Houston,30,,Baylor,27,,houston,baylor
+856,14,"Nov 28, 2026",7:00 PM,Sat,(12) Indiana,41,,Purdue,14,,indiana,purdue
+857,14,"Nov 28, 2026",2:00 PM,Sat,Iowa State,38,,Kansas State,20,,iowa-state,kansas-state
+858,14,"Nov 28, 2026",3:30 PM,Sat,Jacksonville State,28,@,Delaware,14,,jacksonville-state,delaware
+859,14,"Nov 28, 2026",2:00 PM,Sat,James Madison,66,,Coastal Carolina,10,,james-madison,coastal-carolina
+860,14,"Nov 28, 2026",1:00 PM,Sat,Kennesaw State,35,@,Western Kentucky,31,,kennesaw-state,western-kentucky
+861,14,"Nov 28, 2026",12:00 PM,Sat,Kentucky,24,,(18) Louisville,21,,kentucky,louisville
+862,14,"Nov 28, 2026",2:00 PM,Sat,(21) Liberty,52,@,Missouri State,29,,liberty,missouri-state
+863,14,"Nov 28, 2026",2:00 PM,Sat,Louisiana,40,@,Georgia State,38,,louisiana-lafayette,georgia-state
+864,14,"Nov 28, 2026",12:45 PM,Sat,Louisiana State,25,@,Arkansas,10,,louisiana-state,arkansas
+865,14,"Nov 28, 2026",1:00 PM,Sat,Marshall,27,@,Louisiana-Monroe,17,,marshall,louisiana-monroe
+866,14,"Nov 28, 2026",3:30 PM,Sat,Massachusetts,16,@,Bowling Green,13,,massachusetts,bowling-green-state
+867,14,"Nov 28, 2026",12:00 PM,Sat,(4) Miami (FL),45,,Boston College,11,,miami-fl,boston-college
+868,14,"Nov 28, 2026",4:15 PM,Sat,Michigan State,25,@,Rutgers,21,,michigan-state,rutgers
+869,14,"Nov 28, 2026",2:00 PM,Sat,Middle Tennessee State,49,,New Mexico State,35,,middle-tennessee-state,new-mexico-state
+870,14,"Nov 28, 2026",12:00 PM,Sat,Navy,28,@,Charlotte,26,,navy,charlotte
+871,14,"Nov 28, 2026",9:00 PM,Sat,Nevada-Las Vegas,34,,Nevada,14,,nevada-las-vegas,nevada
+872,14,"Nov 28, 2026",12:00 PM,Sat,North Carolina,35,,North Carolina State,6,,north-carolina,north-carolina-state
+873,14,"Nov 28, 2026",4:00 PM,Sat,North Texas,23,,Alabama-Birmingham,8,,north-texas,alabama-birmingham
+874,14,"Nov 28, 2026",3:30 PM,Sat,Northern Illinois,31,,Texas-El Paso,24,,northern-illinois,texas-el-paso
+875,14,"Nov 28, 2026",12:30 PM,Sat,Northwestern,31,,Illinois,17,,northwestern,illinois
+876,14,"Nov 28, 2026",12:00 PM,Sat,(3) Notre Dame,52,@,Syracuse,17,,notre-dame,syracuse
+877,14,"Nov 28, 2026",12:00 PM,Sat,(25) Ohio State,45,,Michigan,0,,ohio-state,michigan
+878,14,"Nov 28, 2026",4:15 PM,Sat,(19) Oklahoma,34,@,(24) Missouri,31,,oklahoma,missouri
+879,14,"Nov 28, 2026",6:15 PM,Sat,Oklahoma State,49,,Kansas,47,,oklahoma-state,kansas
+880,14,"Nov 28, 2026",10:00 PM,Sat,Oregon State,38,@,Fresno State,10,,oregon-state,fresno-state
+881,14,"Nov 28, 2026",3:30 PM,Sat,Penn State,27,@,Maryland,26,,penn-state,maryland
+882,14,"Nov 28, 2026",3:30 PM,Sat,South Florida,34,,Tulane,24,,south-florida,tulane
+883,14,"Nov 28, 2026",3:30 PM,Sat,(15) Southern California,45,@,(10) UCLA,10,,southern-california,ucla
+884,14,"Nov 28, 2026",1:00 PM,Sat,Southern Mississippi,27,@,Old Dominion,10,,southern-mississippi,old-dominion
+885,14,"Nov 28, 2026",3:30 PM,Sat,Stanford,35,,Southern Methodist,34,,stanford,southern-methodist
+886,14,"Nov 28, 2026",7:00 PM,Sat,(7) Tennessee,26,@,Vanderbilt,12,,tennessee,vanderbilt
+887,14,"Nov 28, 2026",9:30 PM,Sat,Utah State,37,,Texas State,31,,utah-state,texas-state
+888,14,"Nov 28, 2026",3:00 PM,Sat,Virginia,37,@,Virginia Tech,13,,virginia,virginia-tech
+889,14,"Nov 28, 2026",3:30 PM,Sat,(8) Wake Forest,31,,Duke,7,,wake-forest,duke
+890,14,"Nov 28, 2026",7:30 PM,Sat,Washington,33,@,(14) Oregon,27,,washington,oregon
+891,14,"Nov 28, 2026",6:30 PM,Sat,Washington State,20,,San Diego State,14,,washington-state,san-diego-state
+892,15,"Dec 4, 2026",8:00 PM,Fri,(23) Boise State,28,,San Diego State,17,,boise-state,san-diego-state
+893,15,"Dec 4, 2026",7:00 PM,Fri,Georgia Southern,41,,Louisiana Tech,17,,georgia-southern,louisiana-tech
+894,15,"Dec 4, 2026",6:00 PM,Fri,Jacksonville State,20,@,(22) Liberty,17,,jacksonville-state,liberty
+895,15,"Dec 4, 2026",9:00 PM,Fri,New Mexico,30,,North Dakota State,27,,new-mexico,north-dakota-state
+896,15,"Dec 4, 2026",8:00 PM,Fri,(2) Utah,34,N,(8) Texas Tech,33,,utah,texas-tech
+897,15,"Dec 5, 2026",8:00 PM,Sat,North Texas,0,@,Texas-San Antonio,0,,north-texas,texas-san-antonio
+898,15,"Dec 5, 2026",4:00 PM,Sat,(5) Texas,0,N,(1) Georgia,0,,texas,georgia
+899,15,"Dec 5, 2026",12:00 PM,Sat,Toledo,0,N,Buffalo,0,,toledo,buffalo
+900,15,"Dec 5, 2026",8:00 PM,Sat,(15) UCLA,0,N,(10) Indiana,0,,ucla,indiana
+901,15,"Dec 5, 2026",12:00 PM,Sat,(7) Wake Forest,0,N,(4) Miami (FL),0,,wake-forest,miami-fl
+902,16,"Dec 12, 2026",3:00 PM,Sat,Navy,,N,Army,,,navy,army

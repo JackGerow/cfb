@@ -1,0 +1,126 @@
+Wk,Date,Rk,School,Prev,Chng,Conf,This Week,School-additional,Conf-additional
+14,2026-12-01,1,Georgia (11-1),1,,SEC,W 63-0 vs. Georgia Tech,georgia,sec
+14,2026-12-01,2,Utah (12-0),2,,Big 12,W 52-28 vs. West Virginia,utah,big-12
+14,2026-12-01,3,Texas (10-2),3,,SEC,W 16-6 vs. Texas A&M,texas,sec
+14,2026-12-01,4,Notre Dame (11-1),4,,Ind,W 52-17 vs. Syracuse,notre-dame,independent
+14,2026-12-01,5,Tennessee (10-2),5,,SEC,W 26-12 vs. Vanderbilt,tennessee,sec
+14,2026-12-01,6,Miami (FL) (11-1),7,1,ACC,W 45-11 vs. Boston College,miami-fl,acc
+14,2026-12-01,7,Wake Forest (11-1),8,1,ACC,W 31-7 vs. Duke,wake-forest,acc
+14,2026-12-01,8,BYU (10-2),10,2,Big 12,W 42-10 vs. Cincinnati,brigham-young,big-12
+14,2026-12-01,9,Texas Tech (11-1),11,2,Big 12,W 48-27 vs. Texas Christian,texas-tech,big-12
+14,2026-12-01,10,Iowa (10-2),13,3,Big Ten,W 31-7 vs. #25 Nebraska,iowa,big-ten
+14,2026-12-01,11,Indiana (10-2),14,3,Big Ten,W 41-14 vs. Purdue,indiana,big-ten
+14,2026-12-01,12,USC (9-3),15,3,Big Ten,W 45-10 vs. #9 UCLA,southern-california,big-ten
+14,2026-12-01,13,Alabama (9-3),6,7,SEC,L 23-30 vs. Auburn,alabama,sec
+14,2026-12-01,14,UCLA (10-2),9,5,Big Ten,L 10-45 vs. #15 USC,ucla,big-ten
+14,2026-12-01,15,Oklahoma (8-4),17,2,SEC,W 34-31 vs. #23 Missouri,oklahoma,sec
+14,2026-12-01,16,Arizona (9-3),16,,Big 12,W 42-21 vs. Arizona State,arizona,big-12
+14,2026-12-01,17,Oregon (8-4),12,5,Big Ten,L 27-33 vs. #24 Washington,oregon,big-ten
+14,2026-12-01,18,Houston (9-3),18,,Big 12,W 30-27 vs. Baylor,houston,big-12
+14,2026-12-01,19,Florida (8-4),20,1,SEC,W 26-10 vs. Florida State,florida,sec
+14,2026-12-01,20,Ohio State (8-4),21,1,Big Ten,W 45-0 vs. Michigan,ohio-state,big-ten
+14,2026-12-01,21,Ole Miss (8-4),22,1,SEC,W 41-17 vs. Mississippi State,mississippi,sec
+14,2026-12-01,22,Washington (8-4),24,2,Big Ten,W 33-27 vs. #12 Oregon,washington,big-ten
+14,2026-12-01,23,Auburn (8-4),,,SEC,W 30-23 vs. #6 Alabama,auburn,sec
+14,2026-12-01,24,Kentucky (8-4),,,SEC,W 24-21 vs. #19 Louisville,kentucky,sec
+14,2026-12-01,25,Wisconsin (8-4),,,Big Ten,W 28-5 vs. Minnesota,wisconsin,big-ten
+13,2026-11-24,1,Georgia (10-1),1,,SEC,,georgia,sec
+13,2026-11-24,2,Utah (11-0),2,,Big 12,,utah,big-12
+13,2026-11-24,3,Texas (9-2),5,2,SEC,,texas,sec
+13,2026-11-24,4,Notre Dame (10-1),6,2,Ind,,notre-dame,independent
+13,2026-11-24,5,Tennessee (9-2),9,4,SEC,,tennessee,sec
+13,2026-11-24,6,Alabama (9-2),3,3,SEC,,alabama,sec
+13,2026-11-24,7,Miami (FL) (10-1),7,,ACC,,miami-fl,acc
+13,2026-11-24,8,Wake Forest (10-1),11,3,ACC,,wake-forest,acc
+13,2026-11-24,9,UCLA (10-1),4,5,Big Ten,,ucla,big-ten
+13,2026-11-24,10,BYU (9-2),10,,Big 12,,brigham-young,big-12
+13,2026-11-24,11,Texas Tech (10-1),12,1,Big 12,,texas-tech,big-12
+13,2026-11-24,12,Oregon (8-3),13,1,Big Ten,,oregon,big-ten
+13,2026-11-24,13,Iowa (9-2),15,2,Big Ten,,iowa,big-ten
+13,2026-11-24,14,Indiana (9-2),8,6,Big Ten,,indiana,big-ten
+13,2026-11-24,15,USC (8-3),18,3,Big Ten,,southern-california,big-ten
+13,2026-11-24,16,Arizona (8-3),19,3,Big 12,,arizona,big-12
+13,2026-11-24,17,Oklahoma (7-4),22,5,SEC,,oklahoma,sec
+13,2026-11-24,18,Houston (8-3),20,2,Big 12,,houston,big-12
+13,2026-11-24,19,Louisville (8-3),23,4,ACC,,louisville,acc
+13,2026-11-24,20,Florida (7-4),24,4,SEC,,florida,sec
+13,2026-11-24,21,Ohio State (7-4),14,7,Big Ten,,ohio-state,big-ten
+13,2026-11-24,22,Ole Miss (7-4),25,3,SEC,,mississippi,sec
+13,2026-11-24,23,Missouri (7-4),,,SEC,,missouri,sec
+13,2026-11-24,24,Washington (7-4),,,Big Ten,,washington,big-ten
+13,2026-11-24,25,Nebraska (7-4),,,Big Ten,,nebraska,big-ten
+12,2026-11-17,1,Georgia (9-1),1,,SEC,,georgia,sec
+12,2026-11-17,2,Utah (10-0),2,,Big 12,,utah,big-12
+12,2026-11-17,3,Alabama (8-2),3,,SEC,,alabama,sec
+12,2026-11-17,4,UCLA (10-0),4,,Big Ten,,ucla,big-ten
+12,2026-11-17,5,Texas (8-2),6,1,SEC,,texas,sec
+12,2026-11-17,6,Notre Dame (9-1),5,1,Ind,,notre-dame,independent
+12,2026-11-17,7,Miami (FL) (9-1),7,,ACC,,miami-fl,acc
+12,2026-11-17,8,Indiana (9-1),9,1,Big Ten,,indiana,big-ten
+12,2026-11-17,9,Tennessee (8-2),8,1,SEC,,tennessee,sec
+12,2026-11-17,10,BYU (8-2),10,,Big 12,,brigham-young,big-12
+12,2026-11-17,11,Wake Forest (9-1),13,2,ACC,,wake-forest,acc
+12,2026-11-17,12,Texas Tech (9-1),12,,Big 12,,texas-tech,big-12
+12,2026-11-17,13,Oregon (7-3),16,3,Big Ten,,oregon,big-ten
+12,2026-11-17,14,Ohio State (7-3),20,6,Big Ten,,ohio-state,big-ten
+12,2026-11-17,15,Iowa (8-2),15,,Big Ten,,iowa,big-ten
+12,2026-11-17,16,Kentucky (7-3),11,5,SEC,,kentucky,sec
+12,2026-11-17,17,Boise State (9-1),24,7,Pac-12,,boise-state,pac-12
+12,2026-11-17,18,USC (7-3),18,,Big Ten,,southern-california,big-ten
+12,2026-11-17,19,Arizona (7-3),23,4,Big 12,,arizona,big-12
+12,2026-11-17,20,Houston (7-3),14,6,Big 12,,houston,big-12
+12,2026-11-17,21,South Carolina (6-4),17,4,SEC,,south-carolina,sec
+12,2026-11-17,22,Oklahoma (6-4),,,SEC,,oklahoma,sec
+12,2026-11-17,23,Louisville (7-3),,,ACC,,louisville,acc
+12,2026-11-17,24,Florida (6-4),,,SEC,,florida,sec
+12,2026-11-17,25,Ole Miss (6-4),19,6,SEC,,mississippi,sec
+11,2026-11-10,1,Georgia (8-1),2,1,SEC,,georgia,sec
+11,2026-11-10,2,Utah (9-0),3,1,Big 12,,utah,big-12
+11,2026-11-10,3,Alabama (7-2),5,2,SEC,,alabama,sec
+11,2026-11-10,4,UCLA (9-0),8,4,Big Ten,,ucla,big-ten
+11,2026-11-10,5,Notre Dame (8-1),11,6,Ind,,notre-dame,independent
+11,2026-11-10,6,Texas (7-2),7,1,SEC,,texas,sec
+11,2026-11-10,7,Miami (FL) (8-1),1,6,ACC,,miami-fl,acc
+11,2026-11-10,8,Tennessee (7-2),13,5,SEC,,tennessee,sec
+11,2026-11-10,9,Indiana (8-1),4,5,Big Ten,,indiana,big-ten
+11,2026-11-10,10,BYU (7-2),9,1,Big 12,,brigham-young,big-12
+11,2026-11-10,11,Kentucky (7-2),6,5,SEC,,kentucky,sec
+11,2026-11-10,12,Texas Tech (8-1),15,3,Big 12,,texas-tech,big-12
+11,2026-11-10,13,Wake Forest (8-1),16,3,ACC,,wake-forest,acc
+11,2026-11-10,14,Houston (7-2),17,3,Big 12,,houston,big-12
+11,2026-11-10,15,Iowa (7-2),19,4,Big Ten,,iowa,big-ten
+11,2026-11-10,16,Oregon (6-3),23,7,Big Ten,,oregon,big-ten
+11,2026-11-10,17,South Carolina (6-3),21,4,SEC,,south-carolina,sec
+11,2026-11-10,18,USC (7-2),20,2,Big Ten,,southern-california,big-ten
+11,2026-11-10,19,Ole Miss (6-3),10,9,SEC,,mississippi,sec
+11,2026-11-10,20,Ohio State (6-3),12,8,Big Ten,,ohio-state,big-ten
+11,2026-11-10,21,LSU (6-3),14,7,SEC,,louisiana-state,sec
+11,2026-11-10,22,Missouri (6-3),18,4,SEC,,missouri,sec
+11,2026-11-10,23,Arizona (7-2),22,1,Big 12,,arizona,big-12
+11,2026-11-10,24,Boise State (8-1),25,1,Pac-12,,boise-state,pac-12
+11,2026-11-10,25,Oklahoma State (6-3),,,Big 12,,oklahoma-state,big-12
+10,2026-11-03,1,Miami (FL) (8-0),,,ACC,,miami-fl,acc
+10,2026-11-03,2,Georgia (7-1),,,SEC,,georgia,sec
+10,2026-11-03,3,Utah (8-0),,,Big 12,,utah,big-12
+10,2026-11-03,4,Indiana (8-1),,,Big Ten,,indiana,big-ten
+10,2026-11-03,5,Alabama (6-2),,,SEC,,alabama,sec
+10,2026-11-03,6,Kentucky (7-1),,,SEC,,kentucky,sec
+10,2026-11-03,7,Texas (6-2),,,SEC,,texas,sec
+10,2026-11-03,8,UCLA (8-0),,,Big Ten,,ucla,big-ten
+10,2026-11-03,9,BYU (7-1),,,Big 12,,brigham-young,big-12
+10,2026-11-03,10,Ole Miss (6-2),,,SEC,,mississippi,sec
+10,2026-11-03,11,Notre Dame (7-1),,,Ind,,notre-dame,independent
+10,2026-11-03,12,Ohio State (6-2),,,Big Ten,,ohio-state,big-ten
+10,2026-11-03,13,Tennessee (6-2),,,SEC,,tennessee,sec
+10,2026-11-03,14,LSU (6-2),,,SEC,,louisiana-state,sec
+10,2026-11-03,15,Texas Tech (7-1),,,Big 12,,texas-tech,big-12
+10,2026-11-03,16,Wake Forest (7-1),,,ACC,,wake-forest,acc
+10,2026-11-03,17,Houston (6-2),,,Big 12,,houston,big-12
+10,2026-11-03,18,Missouri (6-2),,,SEC,,missouri,sec
+10,2026-11-03,19,Iowa (6-2),,,Big Ten,,iowa,big-ten
+10,2026-11-03,20,USC (7-2),,,Big Ten,,southern-california,big-ten
+10,2026-11-03,21,South Carolina (5-3),,,SEC,,south-carolina,sec
+10,2026-11-03,22,Arizona (6-2),,,Big 12,,arizona,big-12
+10,2026-11-03,23,Oregon (5-3),,,Big Ten,,oregon,big-ten
+10,2026-11-03,24,Florida (5-3),,,SEC,,florida,sec
+10,2026-11-03,25,Boise State (7-1),,,Pac-12,,boise-state,pac-12
