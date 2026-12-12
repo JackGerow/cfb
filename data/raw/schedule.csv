@@ -895,9 +895,49 @@ Rk,Wk,Date,Time,Day,Winner,Winner Pts,game_location,Loser,Loser Pts,Notes,Winner
 894,15,"Dec 4, 2026",6:00 PM,Fri,Jacksonville State,20,@,(22) Liberty,17,,jacksonville-state,liberty
 895,15,"Dec 4, 2026",9:00 PM,Fri,New Mexico,30,,North Dakota State,27,,new-mexico,north-dakota-state
 896,15,"Dec 4, 2026",8:00 PM,Fri,(2) Utah,34,N,(8) Texas Tech,33,,utah,texas-tech
-897,15,"Dec 5, 2026",8:00 PM,Sat,North Texas,0,@,Texas-San Antonio,0,,north-texas,texas-san-antonio
-898,15,"Dec 5, 2026",4:00 PM,Sat,(5) Texas,0,N,(1) Georgia,0,,texas,georgia
-899,15,"Dec 5, 2026",12:00 PM,Sat,Toledo,0,N,Buffalo,0,,toledo,buffalo
-900,15,"Dec 5, 2026",8:00 PM,Sat,(15) UCLA,0,N,(10) Indiana,0,,ucla,indiana
-901,15,"Dec 5, 2026",12:00 PM,Sat,(7) Wake Forest,0,N,(4) Miami (FL),0,,wake-forest,miami-fl
-902,16,"Dec 12, 2026",3:00 PM,Sat,Navy,,N,Army,,,navy,army
+897,15,"Dec 5, 2026",4:00 PM,Sat,(1) Georgia,34,N,(5) Texas,17,,georgia,texas
+898,15,"Dec 5, 2026",8:00 PM,Sat,(10) Indiana,31,N,(15) UCLA,21,,indiana,ucla
+899,15,"Dec 5, 2026",8:00 PM,Sat,Texas-San Antonio,39,,North Texas,38,,texas-san-antonio,north-texas
+900,15,"Dec 5, 2026",12:00 PM,Sat,Toledo,17,N,Buffalo,16,,toledo,buffalo
+901,15,"Dec 5, 2026",12:00 PM,Sat,(7) Wake Forest,34,N,(4) Miami (FL),31,,wake-forest,miami-fl
+902,16,"Dec 12, 2026",3:00 PM,Sat,Navy,0,N,Army,0,,navy,army
+903,17,"Dec 15, 2026",9:00 PM,Tue,Buffalo,,N,North Texas,,Frisco Football Classic,buffalo,north-texas
+904,17,"Dec 15, 2026",5:30 PM,Tue,Kennesaw State,,N,Tulsa,,Salute to Veterans Bowl,kennesaw-state,tulsa
+905,17,"Dec 16, 2026",7:30 PM,Wed,South Alabama,,N,Fresno State,,San Juan Bowl,south-alabama,fresno-state
+906,17,"Dec 18, 2026",2:30 PM,Fri,Cincinnati,,N,(13) Alabama,,Gasparilla Bowl,cincinnati,alabama
+907,17,"Dec 18, 2026",11:00 AM,Fri,Connecticut,,@,Florida Atlantic,,Boca Raton Bowl,connecticut,florida-atlantic
+908,17,"Dec 18, 2026",8:00 PM,Fri,(8) Indiana,,@,(10) Brigham Young,,College Football Playoff - First Round,indiana,brigham-young
+909,17,"Dec 19, 2026",3:30 PM,Sat,(21) Boise State,,@,(5) Texas,,College Football Playoff - First Round,boise-state,texas
+910,17,"Dec 19, 2026",12:00 PM,Sat,(11) Iowa,,@,(7) Tennessee,,College Football Playoff - First Round,iowa,tennessee
+911,17,"Dec 19, 2026",7:30 PM,Sat,(9) Texas Tech,,@,(6) Miami (FL),,College Football Playoff - First Round,texas-tech,miami-fl
+912,17,"Dec 21, 2026",11:00 AM,Mon,Appalachian State,,N,Middle Tennessee State,,Myrtle Beach Bowl,appalachian-state,middle-tennessee-state
+913,17,"Dec 21, 2026",2:30 PM,Mon,Western Michigan,,N,Texas State,,Famous Idaho Potato Bowl,western-michigan,texas-state
+914,18,"Dec 22, 2026",8:30 PM,Tue,Arizona State,,N,(19) Washington,,Independence Bowl,arizona-state,washington
+915,18,"Dec 22, 2026",1:30 PM,Tue,Delaware,,N,Miami (OH),,Puerto Rico Bowl,delaware,miami-oh
+916,18,"Dec 22, 2026",5:00 PM,Tue,Toledo,,N,Georgia Southern,,Cure Bowl,toledo,georgia-southern
+917,18,"Dec 23, 2026",9:00 PM,Wed,Liberty,,N,(25) New Mexico,,Frisco Bowl,liberty,new-mexico
+918,18,"Dec 23, 2026",2:00 PM,Wed,Louisiana,,N,Jacksonville State,,New Orleans Bowl,louisiana-lafayette,jacksonville-state
+919,18,"Dec 23, 2026",7:30 PM,Wed,Stanford,,N,Oregon State,,Poinsettia Bowl,stanford,oregon-state
+920,18,"Dec 23, 2026",5:30 PM,Wed,Texas-San Antonio,,N,Air Force,,Armed Forces Bowl,texas-san-antonio,air-force
+921,18,"Dec 24, 2026",7:00 PM,Thu,San Diego State,,N,Nevada-Las Vegas,,Hawaii Bowl,san-diego-state,nevada-las-vegas
+922,18,"Dec 24, 2026",2:30 PM,Thu,Wyoming,,N,Tulane,,New Mexico Bowl,wyoming,tulane
+923,18,"Dec 26, 2026",3:30 PM,Sat,Illinois,,N,North Carolina,,Duke's Mayo Bowl,illinois,north-carolina
+924,18,"Dec 26, 2026",2:00 PM,Sat,James Madison,,N,Pittsburgh,,Fenway Bowl,james-madison,pittsburgh
+925,18,"Dec 26, 2026",5:30 PM,Sat,Marshall,,N,Central Michigan,,68 Ventures Bowl,marshall,central-michigan
+926,18,"Dec 26, 2026",7:30 PM,Sat,Minnesota,,N,Central Florida,,Cactus Bowl,minnesota,central-florida
+927,18,"Dec 26, 2026",12:00 PM,Sat,Virginia,,N,Northwestern,,Pinstripe Bowl,virginia,northwestern
+928,18,"Dec 28, 2026",2:00 PM,Mon,Army,,N,Virginia Tech,,Military Bowl,army,virginia-tech
+929,18,"Dec 28, 2026",5:00 PM,Mon,Duke,,N,(14) Arizona,,Holiday Bowl,duke,arizona
+930,19,"Dec 29, 2026",2:00 PM,Tue,East Carolina,,N,South Carolina,,Birmingham Bowl,east-carolina,south-carolina
+931,19,"Dec 29, 2026",9:00 PM,Tue,(16) Houston,,N,(20) Oregon,,Alamo Bowl,houston,oregon
+932,19,"Dec 29, 2026",5:30 PM,Tue,Oklahoma State,,N,Clemson,,Pop-Tarts Bowl,oklahoma-state,clemson
+933,19,"Dec 30, 2026",11:30 AM,Wed,Louisville,,N,(23) Auburn,,Gator Bowl,louisville,auburn
+934,19,"Dec 30, 2026",3:00 PM,Wed,Penn State,,N,Kentucky,,Music City Bowl,penn-state,kentucky
+935,19,"Dec 31, 2026",7:30 PM,Thu,Baylor,,N,Missouri,,Texas Bowl,baylor,missouri
+936,19,"Dec 31, 2026",12:00 PM,Thu,(18) Florida,,N,Nebraska,,ReliaQuest Bowl,florida,nebraska
+937,19,"Dec 31, 2026",3:45 PM,Thu,(12) Southern California,,N,(24) Mississippi,,Las Vegas Bowl,southern-california,mississippi
+938,19,"Dec 31, 2026",2:00 PM,Thu,Southern Methodist,,N,(15) UCLA,,Sun Bowl,southern-methodist,ucla
+939,19,"Jan 2, 2027",7:30 PM,Sat,Iowa State,,N,Louisiana State,,Liberty Bowl,iowa-state,louisiana-state
+940,19,"Jan 2, 2027",3:30 PM,Sat,Memphis,,N,Louisiana Tech,,First Responder Bowl,memphis,louisiana-tech
+941,19,"Jan 2, 2027",4:30 PM,Sat,Ohio,,N,North Dakota State,,Arizona Bowl,ohio,north-dakota-state
+942,19,"Jan 2, 2027",12:00 PM,Sat,(17) Oklahoma,,N,Wisconsin,,Citrus Bowl,oklahoma,wisconsin

@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-12",
+  "homeField": 3.9,
+  "sigma": 13.6,
+  "mae": 10.5,
+  "games": [
+    {
+      "slug": "navy-at-army",
+      "time": "3:00 PM",
+      "neutral": true,
+      "spread": "Army -3.0",
+      "total": 65.0,
+      "notes": "",
+      "visitor": {
+        "id": "navy",
+        "school": "Navy",
+        "conference": "American",
+        "wins": 5,
+        "losses": 6,
+        "srs": -1.77,
+        "osrs": 3.82,
+        "dsrs": -5.58,
+        "pointsFor": 29.9,
+        "pointsAllowed": 30.4,
+        "ypp": 6.2,
+        "yppAllowed": 6.3,
+        "plays": 66.8,
+        "giveaways": 1.3,
+        "takeaways": 0.8,
+        "special": 5.4,
+        "projected": 31.1,
+        "moneyline": "+138",
+        "build": {
+          "rating": 31.4,
+          "ypp": 0.1,
+          "pace": -0.3,
+          "turnovers": 0.2,
+          "special": -0.1,
+          "injuries": -0.3,
+          "opponentDefense": 0.0,
+          "homeField": 0.0
+        },
+        "absences": [
+          {
+            "name": "Barlow",
+            "position": "TE",
+            "offense": 0.2,
+            "defense": 0.0
+          }
+        ]
+      },
+      "home": {
+        "id": "army",
+        "school": "Army",
+        "conference": "American",
+        "wins": 6,
+        "losses": 5,
+        "srs": -0.4,
+        "osrs": 0.34,
+        "dsrs": -0.73,
+        "pointsFor": 30.1,
+        "pointsAllowed": 23.2,
+        "ypp": 5.9,
+        "yppAllowed": 6.3,
+        "plays": 63.1,
+        "giveaways": 0.5,
+        "takeaways": 0.8,
+        "special": 6.1,
+        "projected": 33.9,
+        "moneyline": "-138",
+        "build": {
+          "rating": 32.8,
+          "ypp": 0.4,
+          "pace": 0.3,
+          "turnovers": 0.2,
+          "special": 0.1,
+          "injuries": -0.0,
+          "opponentDefense": 0.0,
+          "homeField": 0.0
+        },
+        "absences": []
+      }
+    }
+  ]
+}
