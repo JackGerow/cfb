@@ -900,16 +900,16 @@ Rk,Wk,Date,Time,Day,Winner,Winner Pts,game_location,Loser,Loser Pts,Notes,Winner
 899,15,"Dec 5, 2026",8:00 PM,Sat,Texas-San Antonio,39,,North Texas,38,,texas-san-antonio,north-texas
 900,15,"Dec 5, 2026",12:00 PM,Sat,Toledo,17,N,Buffalo,16,,toledo,buffalo
 901,15,"Dec 5, 2026",12:00 PM,Sat,(7) Wake Forest,34,N,(4) Miami (FL),31,,wake-forest,miami-fl
-902,16,"Dec 12, 2026",3:00 PM,Sat,Navy,0,N,Army,0,,navy,army
-903,17,"Dec 15, 2026",9:00 PM,Tue,Buffalo,,N,North Texas,,Frisco Football Classic,buffalo,north-texas
-904,17,"Dec 15, 2026",5:30 PM,Tue,Kennesaw State,,N,Tulsa,,Salute to Veterans Bowl,kennesaw-state,tulsa
-905,17,"Dec 16, 2026",7:30 PM,Wed,South Alabama,,N,Fresno State,,San Juan Bowl,south-alabama,fresno-state
-906,17,"Dec 18, 2026",2:30 PM,Fri,Cincinnati,,N,(13) Alabama,,Gasparilla Bowl,cincinnati,alabama
-907,17,"Dec 18, 2026",11:00 AM,Fri,Connecticut,,@,Florida Atlantic,,Boca Raton Bowl,connecticut,florida-atlantic
-908,17,"Dec 18, 2026",8:00 PM,Fri,(8) Indiana,,@,(10) Brigham Young,,College Football Playoff - First Round,indiana,brigham-young
-909,17,"Dec 19, 2026",3:30 PM,Sat,(21) Boise State,,@,(5) Texas,,College Football Playoff - First Round,boise-state,texas
-910,17,"Dec 19, 2026",12:00 PM,Sat,(11) Iowa,,@,(7) Tennessee,,College Football Playoff - First Round,iowa,tennessee
-911,17,"Dec 19, 2026",7:30 PM,Sat,(9) Texas Tech,,@,(6) Miami (FL),,College Football Playoff - First Round,texas-tech,miami-fl
+902,16,"Dec 12, 2026",3:00 PM,Sat,Army,27,N,Navy,24,,army,navy
+903,17,"Dec 15, 2026",9:00 PM,Tue,North Texas,44,N,Buffalo,35,Frisco Football Classic,north-texas,buffalo
+904,17,"Dec 15, 2026",5:30 PM,Tue,Tulsa,29,N,Kennesaw State,23,Salute to Veterans Bowl,tulsa,kennesaw-state
+905,17,"Dec 16, 2026",7:30 PM,Wed,Fresno State,38,N,South Alabama,7,San Juan Bowl,fresno-state,south-alabama
+906,17,"Dec 18, 2026",2:30 PM,Fri,(13) Alabama,37,N,Cincinnati,27,Gasparilla Bowl,alabama,cincinnati
+907,17,"Dec 18, 2026",8:00 PM,Fri,(10) Brigham Young,31,,(8) Indiana,21,College Football Playoff - First Round,brigham-young,indiana
+908,17,"Dec 18, 2026",11:00 AM,Fri,Connecticut,42,@,Florida Atlantic,17,Boca Raton Bowl,connecticut,florida-atlantic
+909,17,"Dec 19, 2026",3:30 PM,Sat,(21) Boise State,0,@,(5) Texas,0,College Football Playoff - First Round,boise-state,texas
+910,17,"Dec 19, 2026",12:00 PM,Sat,(11) Iowa,0,@,(7) Tennessee,0,College Football Playoff - First Round,iowa,tennessee
+911,17,"Dec 19, 2026",7:30 PM,Sat,(9) Texas Tech,0,@,(6) Miami (FL),0,College Football Playoff - First Round,texas-tech,miami-fl
 912,17,"Dec 21, 2026",11:00 AM,Mon,Appalachian State,,N,Middle Tennessee State,,Myrtle Beach Bowl,appalachian-state,middle-tennessee-state
 913,17,"Dec 21, 2026",2:30 PM,Mon,Western Michigan,,N,Texas State,,Famous Idaho Potato Bowl,western-michigan,texas-state
 914,18,"Dec 22, 2026",8:30 PM,Tue,Arizona State,,N,(19) Washington,,Independence Bowl,arizona-state,washington
@@ -937,7 +937,8 @@ Rk,Wk,Date,Time,Day,Winner,Winner Pts,game_location,Loser,Loser Pts,Notes,Winner
 936,19,"Dec 31, 2026",12:00 PM,Thu,(18) Florida,,N,Nebraska,,ReliaQuest Bowl,florida,nebraska
 937,19,"Dec 31, 2026",3:45 PM,Thu,(12) Southern California,,N,(24) Mississippi,,Las Vegas Bowl,southern-california,mississippi
 938,19,"Dec 31, 2026",2:00 PM,Thu,Southern Methodist,,N,(15) UCLA,,Sun Bowl,southern-methodist,ucla
-939,19,"Jan 2, 2027",7:30 PM,Sat,Iowa State,,N,Louisiana State,,Liberty Bowl,iowa-state,louisiana-state
-940,19,"Jan 2, 2027",3:30 PM,Sat,Memphis,,N,Louisiana Tech,,First Responder Bowl,memphis,louisiana-tech
-941,19,"Jan 2, 2027",4:30 PM,Sat,Ohio,,N,North Dakota State,,Arizona Bowl,ohio,north-dakota-state
-942,19,"Jan 2, 2027",12:00 PM,Sat,(17) Oklahoma,,N,Wisconsin,,Citrus Bowl,oklahoma,wisconsin
+939,19,"Jan 1, 2027",4:00 PM,Fri,(10) Brigham Young,,N,(1) Georgia,,,brigham-young,georgia
+940,19,"Jan 2, 2027",7:30 PM,Sat,Iowa State,,N,Louisiana State,,Liberty Bowl,iowa-state,louisiana-state
+941,19,"Jan 2, 2027",3:30 PM,Sat,Memphis,,N,Louisiana Tech,,First Responder Bowl,memphis,louisiana-tech
+942,19,"Jan 2, 2027",4:30 PM,Sat,Ohio,,N,North Dakota State,,Arizona Bowl,ohio,north-dakota-state
+943,19,"Jan 2, 2027",12:00 PM,Sat,(17) Oklahoma,,N,Wisconsin,,Citrus Bowl,oklahoma,wisconsin
